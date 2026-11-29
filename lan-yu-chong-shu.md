@@ -1,12 +1,12 @@
 [热点索引](README.md)
 
-# 多地机关干部体验送外卖开网约车
+# 意大利总理怼泽连斯基：我受够了
 
-> 来源：今日头条热榜 · 排名：第 10 位 · 热度：5398656 · 更新：2026-11-30T00:53:31+08:00
+> 来源：今日头条热榜 · 排名：第 10 位 · 热度：8326920 · 更新：2026-11-30T06:59:40+08:00
 
 ## 热点正文
 
-根据今日头条热榜当前公开榜单，“多地机关干部体验送外卖开网约车”位列第 10 位，公开热度指标为 5398656。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据今日头条热榜当前公开榜单，“意大利总理怼泽连斯基：我受够了”位列第 10 位，公开热度指标为 8326920。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
 今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [新一代小米 SU7Ultra 完成工信部申报，三电机最大功率超 1100kW，该车型市场竞争力如何？](zi-xiang-mao-dun.md)
-- [星临者，一起来探寻这世间的因缘吧！](bei-gong-she-ying.md)
+- [A股重要调整30日起实施，融资保证金比例下限从100%降低至80%，调整落地后将为市场带来哪些变量？](zi-xiang-mao-dun.md)
+- [学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！](bei-gong-she-ying.md)
 - [猛灌水能排毒养身体系谣言](jing-gong-zhi-niao.md)
-- [王子璇评论区](hu-jia-hu-wei.md)
+- [今年是暖冬前冬冷后冬暖](hu-jia-hu-wei.md)
 
 ## 站内推荐
 
-- [女子双腿绑21条活蛇过海关被拦](https://github.com/vlo808155/hua-she-tian-zu/blob/main/feng-he-ri-li.md)
-- [李在明登山时鞋底突然开裂脱落](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-gu-zuo-qi.md)
+- [全国数学“学霸榜”出炉](https://github.com/vlo808155/hua-she-tian-zu/blob/main/feng-he-ri-li.md)
+- [女子买保险发现两平台金额不一样](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-gu-zuo-qi.md)
 - [新教材错字连篇？官方辟谣](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/dui-niu-tan-qin.md)
-- [网传游泳运动员徐嘉余已经和王冰冰结婚两年，中国游泳协会称运动员个人生活应当得到尊重，对此你怎么看？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/shi-shi-qiu-shi.md)
-- [《顶蜂作案》](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/sheng-dong-huo-po.md)
+- [巴基斯坦宣布向沙特阿拉伯派遣部队](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/shi-shi-qiu-shi.md)
+- [缅甸天灯节烟花提前引爆至少16人烧伤](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/sheng-dong-huo-po.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [如何评价 2027 年度国考行测的题型和难度？你考得怎么样？](http://www.play.hengshemaoyi.cn/kongbu/6518667.htm)
+- [全国高铁里程排名洗牌](http://www.play.hengshemaoyi.cn/kongbu/6518667.htm)
 - [韦东奕因攻克百年难题，荣获2025年度北京市杰出青年中关村奖，其相关数学研究成果含金量有多高？](http://www.daogukj.com/axnomarx/)
 - [国常会明确稳市“子弹不限量”](http://www.movie.hkepx.cn/movie/5482900.htm)
-- [我最后问一遍，这照片是你吗？](http://www.play.hengshemaoyi.cn/xiju/7414885.htm)
-- [江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？](http://www.play.hengshemaoyi.cn/kongbu/7959561.htm)
-- [混团世界杯国乒胜印度 迎来两连胜](http://www.movie.hkepx.cn/movie/1406118.htm)
-- [于谦墓前摆满止咳片和手写信](http://www.movie.hkepx.cn/movie/5049902.htm)
-- [曝 Elk 加入 iG，真实性如何？Elk 为何选 iG 而非 BLG？](http://www.daogukj.com/9955752)
-- [服务消费上新解锁美好生活新体验](http://www.movie.hkepx.cn/movie/6160167.htm)
-- [deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】](http://www.movie.hkepx.cn/xiju/3768366.htm)
-- [日媒民调：高市内阁不支持率创新高](http://www.movie.hkepx.cn/xiju/1512321.htm)
-- [女子一铺瑜伽垫7只猫火速霸占](http://www.play.hengshemaoyi.cn/xiju/6613315.htm)
-- [女子上班每天1杯奶茶 3年花1.7万元](http://www.play.hengshemaoyi.cn/xiju/6170799.htm)
-- [许飞说别听我说看我做什么](http://www.movie.hkepx.cn/xiju/9543845.htm)
-- [外媒关注中国经济持续向好积极信号](http://www.movie.hkepx.cn/xiju/7957312.htm)
-- [女子推购物车撞击自动泊车车辆](http://www.play.hengshemaoyi.cn/kongbu/5119213.htm)
-- [肯德基为什么总想下架吮指原味鸡？](http://www.play.hengshemaoyi.cn/kongbu/9673448.htm)
+- [胡兵称50岁后身高从 1 米 89 长到 1 米 92，为啥到了 50 岁还能长高？其他人也能做到吗？](http://www.play.hengshemaoyi.cn/xiju/7414885.htm)
+- [中国男篮半场落后黎巴嫩9分](http://www.play.hengshemaoyi.cn/kongbu/7959561.htm)
+- [地牢酒馆-36《夯克的新房间与酒桌游戏》](http://www.movie.hkepx.cn/movie/1406118.htm)
+- [混团世界杯国乒胜印度 迎来两连胜](http://www.movie.hkepx.cn/movie/5049902.htm)
+- [国内影视行业持续面临「影视寒冬」，主要原因是什么？](http://www.daogukj.com/9955752)
+- [民生服务守护“一老一小”](http://www.movie.hkepx.cn/movie/6160167.htm)
+- [【漫士】所以，到底啥是黎曼猜想？怎么解决的？](http://www.movie.hkepx.cn/xiju/3768366.htm)
+- [巴基斯坦航天员出舱了](http://www.movie.hkepx.cn/xiju/1512321.htm)
+- [沙雕新闻：11月人类抽象行为大赏（下）](http://www.play.hengshemaoyi.cn/xiju/6613315.htm)
+- [女子一铺瑜伽垫7只猫火速霸占](http://www.play.hengshemaoyi.cn/xiju/6170799.htm)
+- [国考笔试难度引热议](http://www.movie.hkepx.cn/xiju/9543845.htm)
+- [服务消费上新解锁美好生活新体验](http://www.movie.hkepx.cn/xiju/7957312.htm)
+- [影史第三！最强超英片！万字解析《蜘蛛侠4》！](http://www.play.hengshemaoyi.cn/kongbu/5119213.htm)
+- [外媒关注中国经济持续向好积极信号](http://www.play.hengshemaoyi.cn/kongbu/9673448.htm)
 - [身份证号后四位比你想的重要得多](http://www.movie.hkepx.cn/xiju/7897697.htm)
-- [青稚觉得白小纯不努力](http://www.play.hengshemaoyi.cn/xiju/5308886.htm)
-- [地牢酒馆-36《夯克的新房间与酒桌游戏》](http://www.movie.hkepx.cn/xiju/2758649.htm)
-- [白敬亭 造梗](http://www.play.hengshemaoyi.cn/kongbu/7800410.htm)
-- [珠海籍飞行员郭晓军驾驶歼-10C回家](http://www.movie.hkepx.cn/xiju/1875639.htm)
-- [歼-35A将首次静态展示释放哪些信号](http://www.play.hengshemaoyi.cn/xiju/2686558.htm)
-- [神二十三返回着陆用时约50分钟](http://www.play.hengshemaoyi.cn/kongbu/4413624.htm)
-- [网传游泳运动员徐嘉余已经和王冰冰结婚两年，中国游泳协会称运动员个人生活应当得到尊重，对此你怎么看？](http://www.daogukj.com/2395514)
-- [【漫士】所以，到底啥是黎曼猜想？怎么解决的？](http://www.daogukj.com/6574038)
-- [三明市市长陈岳峰当选福建省委常委](http://www.daogukj.com/ajcuxydy/)
-- [如何评价 2027 年度国考申论的难度？你考得怎么样？](http://www.play.hengshemaoyi.cn/xiju/0549891.htm)
-- [《顶蜂作案》](http://www.movie.hkepx.cn/movie/3635328.htm)
-- [如何评价刚播出的俄剧《斯大林》？](http://www.daogukj.com/cfeqrkjc/)
-- [李在明登山鞋底开裂脱落画面](http://www.daogukj.com/rkkegwyy/)
-- [李在明登山时鞋底突然开裂脱落](http://www.movie.hkepx.cn/xiju/5333033.htm)
+- [神23回地球](http://www.play.hengshemaoyi.cn/xiju/5308886.htm)
+- [广电要求电视不得插开机广告，小米海信海尔等电视仍有开机广告，小米回应可协助关闭，为何新规难以严格落实？](http://www.movie.hkepx.cn/xiju/2758649.htm)
+- [男子醉驾上高速 代驾司机报警](http://www.play.hengshemaoyi.cn/kongbu/7800410.htm)
+- [羊的驯化：如何同时征服人类的胃和虚荣心？](http://www.movie.hkepx.cn/xiju/1875639.htm)
+- [【STN快报第8.5季29】露西亚的杰森的恋情热度没有瓶子结婚高](http://www.play.hengshemaoyi.cn/xiju/2686558.htm)
+- [ZTALK | 挽昼设计幕后](http://www.play.hengshemaoyi.cn/kongbu/4413624.htm)
+- [巴基斯坦宣布向沙特阿拉伯派遣部队](http://www.daogukj.com/2395514)
+- [大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么？](http://www.daogukj.com/6574038)
+- [3名航天员踏上回家之旅](http://www.daogukj.com/ajcuxydy/)
+- [零跑D19成神舟二十三号搜救保障用车](http://www.play.hengshemaoyi.cn/xiju/0549891.htm)
+- [缅甸天灯节烟花提前引爆至少16人烧伤](http://www.movie.hkepx.cn/movie/3635328.htm)
+- [李在明登山时鞋底突然开裂脱落](http://www.daogukj.com/cfeqrkjc/)
+- [神二十三返回着陆用时约50分钟](http://www.daogukj.com/rkkegwyy/)
+- [女子买保险发现两平台金额不一样](http://www.movie.hkepx.cn/xiju/5333033.htm)
 - [猛灌水能排毒养身体系谣言](http://www.movie.hkepx.cn/xiju/3690191.htm)
-- [“有些缘分命中注定”](http://www.play.hengshemaoyi.cn/xiju/8310490.htm)
-- [星临者，一起来探寻这世间的因缘吧！](http://www.play.hengshemaoyi.cn/kongbu/1759028.htm)
-- [银行理财大面积回撤 网友集中晒惨](http://www.movie.hkepx.cn/movie/9556849.htm)
-- [「第一人称」真实的《狮驼岭》有多恐怖？【AI全民制作人】](http://www.play.hengshemaoyi.cn/xiju/6404221.htm)
-- [人类是否已经进入技术奇点](http://www.play.hengshemaoyi.cn/xiju/6886136.htm)
-- [两京十五日大结局](http://www.movie.hkepx.cn/xiju/5888939.htm)
-- [美国常春藤名校达特茅斯暂停数学博士招生，是 AI 发展让纯数学失去研究价值了吗？](http://www.daogukj.com/8099191)
-- [这些上过天的种子 已经端上你的餐桌](http://www.daogukj.com/vrvcskzj/)
-- [“每天一遍，防止抑郁率达99.999%！！！”](http://www.daogukj.com/lbbxrvry/)
-- [花2800万元建饮水工程却没水喝](http://www.daogukj.com/9295095)
-- [我不仅用了屏障，还修改了Minecraft](http://www.play.hengshemaoyi.cn/kongbu/4556120.htm)
-- [央媒评梁靖崑加盟俄超方博去德甲，称我国乒乓运动员职业生涯路径延展出更多可能，你认同吗？](http://www.movie.hkepx.cn/movie/6539896.htm)
-- [如果从出生就不给婴儿提供情绪价值，长大之后会不会特别容易开心？](http://www.daogukj.com/7435478)
-- [北斗导航为什么这么准](http://www.daogukj.com/kwdurrnw/)
-- [秦皇岛市委书记王曦当选河北省委常委](http://www.play.hengshemaoyi.cn/kongbu/1399731.htm)
-- [医生：早上可以不刷牙直接吃早餐](http://www.movie.hkepx.cn/movie/8077196.htm)
+- [7秒半的视频做1年？陶阿狗君的幕后有多离谱？](http://www.play.hengshemaoyi.cn/xiju/8310490.htm)
+- [学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！](http://www.play.hengshemaoyi.cn/kongbu/1759028.htm)
+- [神23返回舱着陆 五星红旗迎风飘扬](http://www.movie.hkepx.cn/movie/9556849.htm)
+- [《绝区零》挽昼EP | 妈妈](http://www.play.hengshemaoyi.cn/xiju/6404221.htm)
+- [央行26年来首次大修存贷款利率](http://www.play.hengshemaoyi.cn/xiju/6886136.htm)
+- [上海偶遇肖战](http://www.movie.hkepx.cn/xiju/5888939.htm)
+- [日本前首相为日本侵略历史道歉](http://www.daogukj.com/8099191)
+- [把宇宙对半切分，直到普朗克长度 - Quantum Slice](http://www.daogukj.com/vrvcskzj/)
+- [男篮世预赛，中国男篮 vs 黎巴嫩男篮，争夺出线权关键一战，如何评价本场比赛？](http://www.daogukj.com/lbbxrvry/)
+- [李在明登山鞋底开裂脱落画面](http://www.daogukj.com/9295095)
+- [不少家长吐槽上学太耽误学习，让孩子只上半天学自行安排学习，会催生新的教育不公吗？](http://www.play.hengshemaoyi.cn/kongbu/4556120.htm)
+- [塔克拉玛干沙漠7.38万亩沙地变良田](http://www.movie.hkepx.cn/movie/6539896.htm)
+- [医生：早上可以不刷牙直接吃早餐](http://www.daogukj.com/7435478)
+- [央媒评梁靖崑加盟俄超方博去德甲，称我国乒乓运动员职业生涯路径延展出更多可能，你认同吗？](http://www.daogukj.com/kwdurrnw/)
+- [花2800万元建饮水工程却没水喝](http://www.play.hengshemaoyi.cn/kongbu/1399731.htm)
+- [中国男篮客场不敌黎巴嫩](http://www.movie.hkepx.cn/movie/8077196.htm)
 - [新教材错字连篇？官方辟谣](http://www.play.hengshemaoyi.cn/xiju/3057969.htm)
 
 </details>
 
 ## 原始来源
 
-- [多地机关干部体验送外卖开网约车](https://www.toutiao.com/trending/7713409420814844442/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%226%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713409420814844442%22%2C%22hot_board_impr_id%22%3A%2220261130005329847A6D708448EF826D1F%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
+- [意大利总理怼泽连斯基：我受够了](https://www.toutiao.com/trending/7713488047970455103/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2213%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227713488047970455103%22%2C%22hot_board_impr_id%22%3A%2220261130065939E92C9472C7061A798DC9%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 1a7ebb89dff036230d3b -->
+<!-- content-fingerprint: 526132f3cf2f8e2cca2e -->

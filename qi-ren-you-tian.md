@@ -2,11 +2,11 @@
 
 # 小伙为女友办完后事身亡 两人已合葬
 
-> 来源：百度热搜 · 排名：第 11 位 · 热度：6755436 · 分类：热 · 更新：2026-11-30T00:53:31+08:00
+> 来源：百度热搜 · 排名：第 11 位 · 热度：6756886 · 分类：热 · 更新：2026-11-30T06:59:40+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“小伙为女友办完后事身亡 两人已合葬”位列第 11 位，公开热度指标为 6755436，榜单分类为“热”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“小伙为女友办完后事身亡 两人已合葬”位列第 11 位，公开热度指标为 6756886，榜单分类为“热”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
 来源公开摘要显示：11月29日，四川德阳27岁男子小曾母亲回应称，小曾与女友已于当天下葬并合葬在一起，相信这是孩子心愿。此前，11月16日小曾女友去世，19日小曾办完后事后失联并留言“等着，我来了”，27日其遗体在水库被找到。
 
@@ -18,74 +18,74 @@
 
 ## 相关热点
 
-- [Lisa伴舞拍Lisa屁股](chao-san-mu-si.md)
+- [大叔谎称在跑车实际刷抖音](chao-san-mu-si.md)
 - [新教材错字连篇？官方辟谣](dui-niu-tan-qin.md)
-- [如何评价Claude被发现会在机器学习相关任务中隐蔽执行破坏性操作？](mang-ren-mo-xiang.md)
-- [影史第三！最强超英片！万字解析《蜘蛛侠4》！](yuan-mu-qiu-yu.md)
+- [江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？](mang-ren-mo-xiang.md)
+- [快逃！那个动画又来了！2027年一月新番扫雷推荐【瓶子君152】](yuan-mu-qiu-yu.md)
 
 ## 站内推荐
 
-- [大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/si-hai-wei-jia.md)
-- [珠海籍飞行员郭晓军驾驶歼-10C回家](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wo-xin-chang-dan.md)
-- [塔克拉玛干沙漠7.38万亩沙地变良田](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mai-du-huan-zhu.md)
-- [于谦墓前摆满止咳片和手写信](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/nang-ying-ying-xue.md)
-- [白敬亭 造梗](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xiong-you-cheng-zhu.md)
+- [如何评价刚播出的俄剧《斯大林》？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/si-hai-wei-jia.md)
+- [羊的驯化：如何同时征服人类的胃和虚荣心？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wo-xin-chang-dan.md)
+- [商家驱车200公里发现差评床垫没拆封](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mai-du-huan-zhu.md)
+- [混团世界杯国乒胜印度 迎来两连胜](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/nang-ying-ying-xue.md)
+- [男子醉驾上高速 代驾司机报警](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xiong-you-cheng-zhu.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [曝 Elk 加入 iG，真实性如何？Elk 为何选 iG 而非 BLG？](http://www.play.hengshemaoyi.cn/kongbu/2771391.htm)
-- [王子璇评论区](http://www.play.hengshemaoyi.cn/xiju/7770753.htm)
-- [鲁豫被14岁女孩的表达惊艳到](http://www.play.hengshemaoyi.cn/kongbu/2633664.htm)
-- [如何评价刚播出的俄剧《斯大林》？](http://www.play.hengshemaoyi.cn/xiju/3428323.htm)
-- [多地机关干部体验送外卖开网约车](http://www.play.hengshemaoyi.cn/kongbu/3615114.htm)
-- [女子上班每天1杯奶茶 3年花1.7万元](http://www.movie.hkepx.cn/xiju/2772866.htm)
-- [deepseek翻唱《One Last Kiss》感谢大肥鱼来到我的世界【AI MV大赛】](http://www.movie.hkepx.cn/movie/8157133.htm)
-- [江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？](http://www.movie.hkepx.cn/movie/3703338.htm)
-- [星临者，一起来探寻这世间的因缘吧！](http://www.movie.hkepx.cn/xiju/3368241.htm)
-- [国内影视行业持续面临「影视寒冬」，主要原因是什么？](http://www.movie.hkepx.cn/movie/9040401.htm)
-- [两京十五日大结局](http://www.movie.hkepx.cn/movie/7194765.htm)
-- [央媒评梁靖崑加盟俄超方博去德甲，称我国乒乓运动员职业生涯路径延展出更多可能，你认同吗？](http://www.movie.hkepx.cn/movie/6128990.htm)
-- [白敬亭 造梗](http://www.play.hengshemaoyi.cn/kongbu/8097962.htm)
-- [《绝区零》挽昼EP | 妈妈](http://www.play.hengshemaoyi.cn/kongbu/9999661.htm)
-- [厉娜和何洁谁在说谎](http://www.play.hengshemaoyi.cn/kongbu/7662003.htm)
-- [国考笔试难度引热议](http://www.movie.hkepx.cn/movie/4858272.htm)
-- [《慌啥子嘛》歌红了争议也多了](http://www.daogukj.com/bfxepwya/)
-- [如果从出生就不给婴儿提供情绪价值，长大之后会不会特别容易开心？](http://www.movie.hkepx.cn/xiju/4024765.htm)
+- [国内影视行业持续面临「影视寒冬」，主要原因是什么？](http://www.play.hengshemaoyi.cn/kongbu/2771391.htm)
+- [今年是暖冬前冬冷后冬暖](http://www.play.hengshemaoyi.cn/xiju/7770753.htm)
+- [“我在中国过‘黑五’”为什么火了](http://www.play.hengshemaoyi.cn/kongbu/2633664.htm)
+- [李在明登山时鞋底突然开裂脱落](http://www.play.hengshemaoyi.cn/xiju/3428323.htm)
+- [意大利总理怼泽连斯基：我受够了](http://www.play.hengshemaoyi.cn/kongbu/3615114.htm)
+- [女子一铺瑜伽垫7只猫火速霸占](http://www.movie.hkepx.cn/xiju/2772866.htm)
+- [【漫士】所以，到底啥是黎曼猜想？怎么解决的？](http://www.movie.hkepx.cn/movie/8157133.htm)
+- [中国男篮半场落后黎巴嫩9分](http://www.movie.hkepx.cn/movie/3703338.htm)
+- [学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！](http://www.movie.hkepx.cn/xiju/3368241.htm)
+- [马斯克喊话拿稳SpaceX股票，称SpaceX市值有望达到全球经济100万倍，如何看待这个天文估值？](http://www.movie.hkepx.cn/movie/9040401.htm)
+- [上海偶遇肖战](http://www.movie.hkepx.cn/movie/7194765.htm)
+- [塔克拉玛干沙漠7.38万亩沙地变良田](http://www.movie.hkepx.cn/movie/6128990.htm)
+- [男子醉驾上高速 代驾司机报警](http://www.play.hengshemaoyi.cn/kongbu/8097962.htm)
+- [普通家庭，补课费一节课45分钟440元。孩子初一，英语满分140考了50分，要不要给她补课呢？](http://www.play.hengshemaoyi.cn/kongbu/9999661.htm)
+- [珠海籍飞行员郭晓军驾驶歼-10C回家](http://www.play.hengshemaoyi.cn/kongbu/7662003.htm)
+- [我最后问一遍，这照片是你吗？](http://www.movie.hkepx.cn/movie/4858272.htm)
+- [Lisa伴舞拍Lisa屁股](http://www.daogukj.com/bfxepwya/)
+- [医生：早上可以不刷牙直接吃早餐](http://www.movie.hkepx.cn/xiju/4024765.htm)
 - [公考考生为挤掉对手虚假报名700多次](http://www.movie.hkepx.cn/xiju/0737631.htm)
-- [神二十三返回着陆用时约50分钟](http://www.play.hengshemaoyi.cn/xiju/4061017.htm)
+- [ZTALK | 挽昼设计幕后](http://www.play.hengshemaoyi.cn/xiju/4061017.htm)
 - [出演《忠犬八公》的狗狗大黄去世](http://www.play.hengshemaoyi.cn/kongbu/3930271.htm)
-- [新一代小米 SU7Ultra 完成工信部申报，三电机最大功率超 1100kW，该车型市场竞争力如何？](http://www.play.hengshemaoyi.cn/xiju/4650193.htm)
-- [李在明登山时鞋底突然开裂脱落](http://www.movie.hkepx.cn/xiju/7334347.htm)
+- [A股重要调整30日起实施，融资保证金比例下限从100%降低至80%，调整落地后将为市场带来哪些变量？](http://www.play.hengshemaoyi.cn/xiju/4650193.htm)
+- [女子买保险发现两平台金额不一样](http://www.movie.hkepx.cn/xiju/7334347.htm)
 - [猛灌水能排毒养身体系谣言](http://www.daogukj.com/7849300)
-- [AI解决了黎曼猜想，为什么室温超导还没被AI解决？](http://www.daogukj.com/aozagmkd/)
-- [Lisa伴舞拍Lisa屁股](http://www.daogukj.com/ioafjlkc/)
-- [影史第三！最强超英片！万字解析《蜘蛛侠4》！](http://www.play.hengshemaoyi.cn/kongbu/7432332.htm)
-- [日本前首相为日本侵略历史道歉](http://www.movie.hkepx.cn/xiju/2137446.htm)
-- [外媒关注中国经济持续向好积极信号](http://www.daogukj.com/0166884)
-- [银行理财大面积回撤 网友集中晒惨](http://www.movie.hkepx.cn/movie/0848231.htm)
-- [为什么可复用火箭领域几乎只有中美在进取？](http://www.daogukj.com/tckpumpu/)
-- [当主角过于无敌时，如何制造戏剧张力？【叙事解析/罗小黑/芙莉莲】](http://www.daogukj.com/0292547)
-- [商家驱车200公里发现差评床垫没拆封](http://www.daogukj.com/hejavvee/)
-- [北斗导航为什么这么准](http://www.movie.hkepx.cn/xiju/2863382.htm)
-- [羊的驯化：如何同时征服人类的胃和虚荣心？](http://www.play.hengshemaoyi.cn/kongbu/7718417.htm)
+- [巴基斯坦航天员返回后会做什么](http://www.daogukj.com/aozagmkd/)
+- [大叔谎称在跑车实际刷抖音](http://www.daogukj.com/ioafjlkc/)
+- [快逃！那个动画又来了！2027年一月新番扫雷推荐【瓶子君152】](http://www.play.hengshemaoyi.cn/kongbu/7432332.htm)
+- [厉娜和何洁谁在说谎](http://www.movie.hkepx.cn/xiju/2137446.htm)
+- [服务消费上新解锁美好生活新体验](http://www.daogukj.com/0166884)
+- [神23返回舱着陆 五星红旗迎风飘扬](http://www.movie.hkepx.cn/movie/0848231.htm)
+- [国台办回应台湾“九合一”选举结果](http://www.daogukj.com/tckpumpu/)
+- [“有些缘分命中注定”](http://www.daogukj.com/0292547)
+- [女子推购物车撞击自动泊车车辆](http://www.daogukj.com/hejavvee/)
+- [央媒评梁靖崑加盟俄超方博去德甲，称我国乒乓运动员职业生涯路径延展出更多可能，你认同吗？](http://www.movie.hkepx.cn/xiju/2863382.htm)
+- [你是从什么开始卸载抖音的？](http://www.play.hengshemaoyi.cn/kongbu/7718417.htm)
 - [Kimi 高级研发工程师唐飞虎宣称将离职，如何看待他的个人选择？](http://www.daogukj.com/gurgtiup/)
-- [梁咏琪吴奇隆合唱《祝你一路顺风》](http://www.play.hengshemaoyi.cn/kongbu/2754809.htm)
-- [大夫，我肩膀冷。](http://www.daogukj.com/nlwlvqny/)
-- [【漫士】所以，到底啥是黎曼猜想？怎么解决的？](http://www.play.hengshemaoyi.cn/xiju/8917753.htm)
-- [美国常春藤名校达特茅斯暂停数学博士招生，是 AI 发展让纯数学失去研究价值了吗？](http://www.daogukj.com/4367144)
-- [全国数学“学霸榜”出炉](http://www.play.hengshemaoyi.cn/kongbu/7307323.htm)
-- [孙千完全千颂伊](http://www.play.hengshemaoyi.cn/kongbu/1161049.htm)
-- [东风着陆场首迎外籍航天员](http://www.movie.hkepx.cn/movie/3421929.htm)
+- [中国男篮跌至小组第五](http://www.play.hengshemaoyi.cn/kongbu/2754809.htm)
+- [冲破星辰大海直击人心篇开启](http://www.daogukj.com/nlwlvqny/)
+- [大众汽车与工会薪资谈判仅持续2小时就宣告失败的根本原因是什么？](http://www.play.hengshemaoyi.cn/xiju/8917753.htm)
+- [日本前首相为日本侵略历史道歉](http://www.daogukj.com/4367144)
+- [【传奇耐熬王】百日传奇💪荒野牛王🔪精讲罗兰百日生存....](http://www.play.hengshemaoyi.cn/kongbu/7307323.htm)
+- [这些上过天的种子 已经端上你的餐桌](http://www.play.hengshemaoyi.cn/kongbu/1161049.htm)
+- [歼-35A将首次静态展示释放哪些信号](http://www.movie.hkepx.cn/movie/3421929.htm)
 - [身份证号后四位比你想的重要得多](http://www.movie.hkepx.cn/xiju/7147911.htm)
-- [我不仅用了屏障，还修改了Minecraft](http://www.movie.hkepx.cn/xiju/5231443.htm)
-- [如何评价Claude被发现会在机器学习相关任务中隐蔽执行破坏性操作？](http://www.daogukj.com/hwjpoycr/)
+- [不少家长吐槽上学太耽误学习，让孩子只上半天学自行安排学习，会催生新的教育不公吗？](http://www.movie.hkepx.cn/xiju/5231443.htm)
+- [江苏人民医院一台人形仿真机器人被指吓人，网友称引发「恐怖谷效应」，你怎么看？机器人有必要这么仿真吗？](http://www.daogukj.com/hwjpoycr/)
 - [新教材错字连篇？官方辟谣](http://www.movie.hkepx.cn/movie/7786575.htm)
-- [李世石 VS AlphaGo：人类的唯一胜局！！载入史册的神之一手！](http://www.movie.hkepx.cn/movie/1630389.htm)
-- [白小纯夏决数据](http://www.daogukj.com/ijajouly/)
-- [塔克拉玛干沙漠7.38万亩沙地变良田](http://www.daogukj.com/7130534)
+- [肯德基为什么总想下架吮指原味鸡？](http://www.movie.hkepx.cn/movie/1630389.htm)
+- [北斗导航为什么这么准](http://www.daogukj.com/ijajouly/)
+- [商家驱车200公里发现差评床垫没拆封](http://www.daogukj.com/7130534)
 
 </details>
 
@@ -95,4 +95,4 @@
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 1e67a8fd951c43dea755 -->
+<!-- content-fingerprint: f7be0385dfe1d4ba6dfa -->
