@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 如何看待电视剧《两京十五日》播出后，朱亚文版的朱瞻基火了？
+# 第2期：参加综艺后导演跑路而嘉宾成了合伙人？【继续营业中】
 
-> 来源：知乎热榜 · 排名：第 10 位 · 热度：160 万热度 · 分类：问答 · 更新：2026-11-30T23:31:29+08:00
+> 来源：哔哩哔哩热门 · 排名：第 10 位 · 热度：212896 · 分类：综艺 · 更新：2026-12-01T14:04:05+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“如何看待电视剧《两京十五日》播出后，朱亚文版的朱瞻基火了？”位列第 10 位，公开热度指标为 160 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“第2期：参加综艺后导演跑路而嘉宾成了合伙人？【继续营业中】”位列第 10 位，公开热度指标为 212896，榜单分类为“综艺”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：近期《两京十五日》播出，但是多年前的《大明风华》被网友搬了出来，对比朱瞻基这个角色的演绎。
+来源公开摘要显示：-
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`知乎热榜` `实时热搜` `热点资讯` `问答`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `综艺`
 
 ## 相关热点
 
-- [学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！](hu-jia-hu-wei.md)
-- [谣言退退退！守护一老一小网上冲浪](yu-mu-hun-zhu.md)
-- [越来越多人站厉娜了](dong-shi-xiao-pin.md)
-- [北京海淀守护一老一小网上冲浪](han-dan-xue-bu.md)
+- [洗涤剂泡沫越多清洁越好？误区！](hu-jia-hu-wei.md)
+- [曝王耀庆已离婚](yu-mu-hun-zhu.md)
+- [如何看待刘炽平称腾讯ai没有达到预期会降低开支，姚顺雨等ai程序员会被裁员/降薪吗？](dong-shi-xiao-pin.md)
+- [当灭世灾异降临修仙世界，文明会如何发展？（1）](han-dan-xue-bu.md)
 
 ## 站内推荐
 
-- [法国正式陷入经济衰退，2026年第三季度GDP下降0.2%，主要原因是什么，有无复苏希望？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
-- [为什么古人相信水银、明矾、硫磺等物质可以炼出长生不老药？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
-- [花费上万！真人版弹丸论破处刑！](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
-- [“每天一遍，防止抑郁率达99.999%！！！”](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
-- [把宇宙对半切分，直到普朗克长度 - Quantum Slice](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
+- [【纪录片】蓝色星球 第三季 05 幽暗深海](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bing-tian-xue-di.md)
+- [《你大爷还是你大爷》【bilibili次元干杯】](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-ming-jing-ren.md)
+- [娃哈哈停产工厂员工发声](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/sha-ji-qu-luan.md)
+- [这轮大回暖究竟有多罕见](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zi-qiang-bu-xi.md)
+- [《毕业是你的谎言》](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/you-sheng-you-se.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [失主向迪士尼捡14万戒指者道歉](http://www.movie.hkepx.cn/movie/3685842.htm)
-- [【星铁校园篇合集1-5】校园生活，怎么全是修罗场？](http://www.movie.hkepx.cn/xiju/5670446.htm)
-- [普京听到毛主席名言会心一笑](http://www.movie.hkepx.cn/xiju/4927200.htm)
-- [小伙不抽烟不喝酒无肝炎查出肝癌](http://www.movie.hkepx.cn/movie/2410383.htm)
-- [难道大肥鱼真是天才？](http://www.movie.hkepx.cn/xiju/7011492.htm)
-- [香港航天员太空出差189天回家](http://www.daogukj.com/yuizpcez/)
-- [广东气温将逼近30℃](http://www.daogukj.com/skvkqhkp/)
-- [孙颖莎打出11比0笑了](http://www.daogukj.com/7989270)
-- [曝Diable加入BLG](http://www.movie.hkepx.cn/movie/8235826.htm)
-- [捡14万戒指女生拿到酬金 失主道歉](http://www.play.hengshemaoyi.cn/kongbu/1330395.htm)
-- [状元为什么非要挤翰林院啊？](http://www.daogukj.com/8516308)
-- [怎么看马斯克也透露，从多处听闻 RSA 2048 被 AI 攻破了，有什么影响？](http://www.movie.hkepx.cn/xiju/2845747.htm)
-- [王者孙膑玩法升级爆料](http://www.movie.hkepx.cn/xiju/4647338.htm)
-- [一元人民币上的贵州女子已66岁](http://www.movie.hkepx.cn/movie/1997691.htm)
-- [《绝区零》知更鸟角色展示 | 幕间飞行](http://www.play.hengshemaoyi.cn/kongbu/9175355.htm)
-- [“人工智能+交通运输”竞相创新](http://www.movie.hkepx.cn/xiju/1117313.htm)
-- [李靓蕾推开律师帮她挡脸的手](http://www.movie.hkepx.cn/xiju/6588524.htm)
-- [12月初全国多地将迎大回暖，湖北、湖南等地最高气温将超30℃，本轮回暖强度为何这么大？这正常吗？](http://www.daogukj.com/flcbggsu/)
-- [外交部介绍金正恩访华有关安排](http://www.movie.hkepx.cn/xiju/5851261.htm)
-- [《毕业是你的谎言》](http://www.movie.hkepx.cn/xiju/7433154.htm)
-- [8颗脐橙188元 商家称仅0.01%贵族能吃](http://www.daogukj.com/cucqvpnh/)
-- [Bin和Knight休息](http://www.daogukj.com/kpnlkbet/)
-- [王力宏李靓蕾为离婚官司出庭](http://www.movie.hkepx.cn/movie/7953455.htm)
-- [学玩这首西班牙蜘蛛歌，超越1225%的西语初学者！](http://www.play.hengshemaoyi.cn/kongbu/7679009.htm)
-- [‌河南洛宁投资2800万建饮水工程，完工却没水喝，湖南新化也有类似情况，两地成立调查组，具体情况如何？](http://www.play.hengshemaoyi.cn/xiju/8961731.htm)
-- [存款资金涌向保险](http://www.play.hengshemaoyi.cn/xiju/9796102.htm)
-- [先皇赐我勃朗宁](http://www.movie.hkepx.cn/xiju/0936500.htm)
-- [孙颖莎11比0后笑了](http://www.play.hengshemaoyi.cn/kongbu/0289669.htm)
-- [白小纯就这样被猫舍老板梭哈小号ID](http://www.daogukj.com/7886683)
-- [王楚钦孙颖莎赛后发声](http://www.play.hengshemaoyi.cn/xiju/6388803.htm)
-- [为什么赛博朋克2077的非洲成为了发达地区？](http://www.movie.hkepx.cn/movie/5203333.htm)
-- [把宇宙对半切分，直到普朗克长度 - Quantum Slice](http://www.play.hengshemaoyi.cn/kongbu/6780839.htm)
-- [花费上万！真人版弹丸论破处刑！](http://www.play.hengshemaoyi.cn/xiju/0807477.htm)
-- [既然英伟达显卡这么贵，为啥大家不买AMD？](http://www.daogukj.com/nlaxdpez/)
-- [17.7万名外卖骑手成食品安全监督员](http://www.movie.hkepx.cn/xiju/9167417.htm)
-- [年终总结奖金休息工资全不足](http://www.movie.hkepx.cn/movie/1116768.htm)
-- [人民日报评88元20只“红烧小鸡”](http://www.play.hengshemaoyi.cn/xiju/3017853.htm)
-- [法国前总统萨科齐被判5年实刑](http://www.movie.hkepx.cn/movie/4719317.htm)
-- [《两京十五日》幕后的幕后曝光](http://www.movie.hkepx.cn/xiju/0517263.htm)
-- [如何看待王楚钦赛后采访称运动员状态起伏很正常，在思想上出了些问题？你觉得他现在的状态有所好转吗？](http://www.movie.hkepx.cn/movie/9183008.htm)
-- [李靓蕾真的太瘦了](http://www.daogukj.com/hsndvgzz/)
-- [拾金不昧不是拒付酬金的理由](http://www.movie.hkepx.cn/xiju/7386231.htm)
-- [史诗级农村大片！好莱坞看了都落泪了！](http://www.movie.hkepx.cn/movie/9109944.htm)
-- [博主感慨香港餐饮冷清到令人唏嘘，直言现在澳门比香港餐饮做得好，这是香港餐饮普遍现状吗？破局点在哪？](http://www.movie.hkepx.cn/movie/9419430.htm)
-- [如何看待明星刘仪伟最近声称重庆火锅的历史只有三十多年，都是现在的人编出来的传统？](http://www.daogukj.com/ehwgmnxm/)
-- [航天员出舱为何要坐椅子](http://www.daogukj.com/2775056)
-- [近千名大学生被卷入引流黑产](http://www.daogukj.com/1395089)
-- [A股再现0跌停](http://www.daogukj.com/jlgjcofz/)
-- [被白敬亭工作室这句英文笑到](http://www.play.hengshemaoyi.cn/kongbu/1564112.htm)
-- [为什么古人相信水银、明矾、硫磺等物质可以炼出长生不老药？](http://www.movie.hkepx.cn/movie/0007962.htm)
+- [星光大赏首批阵容官宣](http://www.movie.hkepx.cn/movie/3685842.htm)
+- [误入婚宴假装同事随礼的游客发声](http://www.movie.hkepx.cn/xiju/5670446.htm)
+- [美国科技巨头高薪争抢电工、管道工，部分岗位薪资达本地分包商的三倍，背后的原因是什么？会带来哪些影响？](http://www.movie.hkepx.cn/xiju/4927200.htm)
+- [金正恩访华陪同人员、行程安排公布](http://www.movie.hkepx.cn/movie/2410383.htm)
+- [华为星芒O1 Pro首销三天激活量4700台，如何评价这款手机的市场表现，符合你的预期吗？](http://www.movie.hkepx.cn/xiju/7011492.htm)
+- [曝奈雪创始人夫妇因离岸信托个税新规，面临22亿元潜在补税且资产已无法覆盖，公司否认，具体是咋回事？](http://www.daogukj.com/yuizpcez/)
+- [贵州「猪屎坪」改名为「珠饰坪」，四川「杀人坳、屙屎梁」等多地也将改名，这背后有哪些考量？你支持改名吗？](http://www.daogukj.com/skvkqhkp/)
+- [如何看待云南瑞丽中缅跨国半程马拉松首次要求选手佩戴GPS定位，部分赛道在缅甸境内，官方称安全有保障？](http://www.daogukj.com/7989270)
+- [遗憾吗](http://www.movie.hkepx.cn/movie/8235826.htm)
+- [金正恩乘专列离开平壤 启程访问中国](http://www.play.hengshemaoyi.cn/kongbu/1330395.htm)
+- [英伟达考虑扩大、撤换董事，这是黄仁勋的「复仇」和「制衡」吗？如何理解这场商业博弈？](http://www.daogukj.com/8516308)
+- [大学生扎堆回炉读技校](http://www.movie.hkepx.cn/xiju/2845747.htm)
+- [什么样的玩法设计，官方觉得是狗屎，而玩家特别喜欢？](http://www.movie.hkepx.cn/xiju/4647338.htm)
+- [汪海林称国内电影长剧市场断崖式下跌，而美日韩泰影视持续增长，为啥会这样？影视业怎么重新吸引观众？](http://www.movie.hkepx.cn/movie/1997691.htm)
+- [潮见中国 看千年时序里的新故事](http://www.play.hengshemaoyi.cn/kongbu/9175355.htm)
+- [朝鲜劳动党总书记、国务委员长金正恩乘坐专列离开平壤，启程访问中国，哪些信息值得关注？](http://www.movie.hkepx.cn/xiju/1117313.htm)
+- [嘿！死鬼！](http://www.movie.hkepx.cn/xiju/6588524.htm)
+- [长春女子救命药被跑腿放电梯遭人偷走，药物失活后导致其发病，涉事者将面临怎样的法律责任？](http://www.daogukj.com/flcbggsu/)
+- [网红财商导师“梭哈哥”被刑拘](http://www.movie.hkepx.cn/xiju/5851261.htm)
+- [厉娜澄清后评论区](http://www.movie.hkepx.cn/xiju/7433154.htm)
+- [娃哈哈员工称工资从6000多降到400多](http://www.daogukj.com/cucqvpnh/)
+- [一元人民币上的贵州女子已66岁](http://www.daogukj.com/kpnlkbet/)
+- [「纳斯达克全天 23 小时交易」倒计时6日上线，日本被曝正在研究延长股票交易时间，如何看待这场变革？](http://www.movie.hkepx.cn/movie/7953455.htm)
+- [洗涤剂泡沫越多清洁越好？误区！](http://www.play.hengshemaoyi.cn/kongbu/7679009.htm)
+- [再 进 化，迟 早 会 出 来 上 班 （2）](http://www.play.hengshemaoyi.cn/xiju/8961731.htm)
+- [《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶](http://www.play.hengshemaoyi.cn/xiju/9796102.htm)
+- [哪些行为属于艾滋病高危暴露](http://www.movie.hkepx.cn/xiju/0936500.htm)
+- [天安门广场挂起中朝两国国旗](http://www.play.hengshemaoyi.cn/kongbu/0289669.htm)
+- [为什么牛肉片切面会发绿莹莹的光？](http://www.daogukj.com/7886683)
+- [董明珠称格力将推奢侈品级空调用满 10 年可原价转卖，这种模式可行吗？](http://www.play.hengshemaoyi.cn/xiju/6388803.htm)
+- [阿福有数&大物是也丨饮食大PK！生酮、16+8、地中海饮食，哪个才是普通人的答案？](http://www.movie.hkepx.cn/movie/5203333.htm)
+- [《毕业是你的谎言》](http://www.play.hengshemaoyi.cn/kongbu/6780839.htm)
+- [娃哈哈停产工厂员工发声](http://www.play.hengshemaoyi.cn/xiju/0807477.htm)
+- [王耀庆被曝离婚仅托人别追问](http://www.daogukj.com/nlaxdpez/)
+- [迪卡侬回应男女同款不同价](http://www.movie.hkepx.cn/xiju/9167417.htm)
+- [金正恩此前六次访华去了哪些地方](http://www.movie.hkepx.cn/movie/1116768.htm)
+- [花一个月工资，吃一只香港烧鹅，值得吗？](http://www.play.hengshemaoyi.cn/xiju/3017853.htm)
+- [小米汽车手机涨价](http://www.movie.hkepx.cn/movie/4719317.htm)
+- [iPhone18 9GB内存引吐槽](http://www.movie.hkepx.cn/xiju/0517263.htm)
+- [孩子出生没生殖器医院判赔11万](http://www.movie.hkepx.cn/movie/9183008.htm)
+- [先皇赐我勃朗宁](http://www.daogukj.com/hsndvgzz/)
+- [英伟达将在以色列部署超20万颗GPU](http://www.movie.hkepx.cn/xiju/7386231.htm)
+- [招牌写6.8元/斤 结账变16.8元/斤](http://www.movie.hkepx.cn/movie/9109944.htm)
+- [德国正面临最大危机](http://www.movie.hkepx.cn/movie/9419430.htm)
+- [郑中基宣布离婚](http://www.daogukj.com/ehwgmnxm/)
+- [辛弃疾是文人里最能打的，武将里最有文化的，为什么一生都没有得到重用？](http://www.daogukj.com/2775056)
+- [央视曝光丹水河污染后 多人被停职](http://www.daogukj.com/1395089)
+- [游客捡到14万元戒指，失主以隔夜归还为由拒付约定的5000尾款，双方终和解，事件争议点在哪？如何解读？](http://www.daogukj.com/jlgjcofz/)
+- [高市早苗花天价搞妆造挨批](http://www.play.hengshemaoyi.cn/kongbu/1564112.htm)
+- [《你大爷还是你大爷》【bilibili次元干杯】](http://www.movie.hkepx.cn/movie/0007962.htm)
 
 </details>
 
 ## 原始来源
 
-- [如何看待电视剧《两京十五日》播出后，朱亚文版的朱瞻基火了？](https://www.zhihu.com/question/2109578734303037434)
+- [第2期：参加综艺后导演跑路而嘉宾成了合伙人？【继续营业中】](https://b23.tv/BV1z9y2zZEPF)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 89bb8bb9eec21a2ad71d -->
+<!-- content-fingerprint: db78e21c5ced79ce8cea -->
