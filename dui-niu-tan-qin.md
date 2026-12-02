@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 「纳斯达克全天 23 小时交易」倒计时6日上线，日本被曝正在研究延长股票交易时间，如何看待这场变革？
+# 哈尔滨一初中2026级新生仅3人
 
-> 来源：知乎热榜 · 排名：第 12 位 · 热度：179 万热度 · 分类：问答 · 更新：2026-12-01T14:04:05+08:00
+> 来源：百度热搜 · 排名：第 12 位 · 热度：6668436 · 更新：2026-12-02T10:08:11+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“「纳斯达克全天 23 小时交易」倒计时6日上线，日本被曝正在研究延长股票交易时间，如何看待这场变革？”位列第 12 位，公开热度指标为 179 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“哈尔滨一初中2026级新生仅3人”位列第 12 位，公开热度指标为 6668436。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：财联社11月30日消息，据报道，日本交易所集团（JPX）正在研究延长股票交易时间的可能性。 该集团首席执行官表示，随着美国股市下周开始实行每天23小时交易，日本交易所集团也在为此做准备。日本交易所集团首席执行官山道裕己表示，首先必须研究延长交易时间可能给市场参与者带来哪些问题，他正在考虑与市场参与者举行会议，以便建立一种市场参与者能够适应的交易机制。 纳斯达克自1971年成立以来，美股常规交易时段长期保持在美东时间9:30至16:00，盘前、盘后交易虽已开放多年，但核心交易框架四十余年未变。今年12月，这一格局将迎来重大改变——纳斯达克将于12月6日正式
+来源公开摘要显示：11月30日，‌哈尔滨一初中公示‌2026级新生‌仅3人且‌无人同意买校服‌，决定‌不采购‌。12月1日校长回应称，此举系尊重家长意愿并执行上级规定，目前‌教学工作正常‌。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`知乎热榜` `实时热搜` `热点资讯` `问答`
+`百度热搜` `实时热搜` `热点资讯`
 
 ## 相关热点
 
-- [先皇赐我勃朗宁](mang-ren-mo-xiang.md)
-- [于谦墓前现止咳片 博物馆回应](yuan-mu-qiu-yu.md)
-- [娃哈哈停产工厂员工发声](sha-ji-qu-luan.md)
-- [网红财商导师“梭哈哥”被刑拘](yin-zhen-zhi-ke.md)
+- [王力宏子女近况惹人担忧](mang-ren-mo-xiang.md)
+- [网友称避风塘是用味精炸出来的，这一说法究竟有多少真实性？传统避风塘做法到底是什么？](yuan-mu-qiu-yu.md)
+- [天降硫酸，丧尸炸弹，尸体风火轮，当倒霉快递员遇上丧尸爆发，结局早已注定！《生化危机：爆发夜》](sha-ji-qu-luan.md)
+- [巴菲特三个孩子都没走父亲的路](yin-zhen-zhi-ke.md)
 
 ## 站内推荐
 
-- [央视曝光丹水河污染后 多人被停职](https://github.com/vlo808155/hua-she-tian-zu/blob/main/liu-shen-wu-zhu.md)
-- [迪卡侬回应男女同款不同价](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/bei-shui-yi-zhan.md)
-- [iPhone18 9GB内存引吐槽](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/lan-yu-chong-shu.md)
-- [遗憾吗](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/shou-bu-shi-juan.md)
-- [泰国最大商业财团继承人身亡 仅37岁](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/shen-mou-yuan-lv.md)
+- [巴菲特只买过2家中国公司股票](https://github.com/vlo808155/hua-she-tian-zu/blob/main/liu-shen-wu-zhu.md)
+- [美商务部长不再愿意出席英伟达听证会](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/bei-shui-yi-zhan.md)
+- [“石门桔子含致癌物”不实](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/lan-yu-chong-shu.md)
+- [段永平回应巴菲特去世：很意外](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/shou-bu-shi-juan.md)
+- [U17国足2-4塞尔维亚止步32强](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/shen-mou-yuan-lv.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [大学生扎堆回炉读技校](http://www.daogukj.com/7783346)
-- [娃哈哈员工称工资从6000多降到400多](http://www.movie.hkepx.cn/xiju/0144340.htm)
-- [王耀庆被曝离婚仅托人别追问](http://www.movie.hkepx.cn/xiju/5872465.htm)
-- [3-0！孙颖莎王楚钦横扫韩国组合](http://www.daogukj.com/xyupryli/)
-- [朝鲜劳动党总书记、国务委员长金正恩乘坐专列离开平壤，启程访问中国，哪些信息值得关注？](http://www.daogukj.com/6352765)
-- [星光大赏首批阵容官宣](http://www.play.hengshemaoyi.cn/xiju/5350210.htm)
-- [周鸿祎谈美国封锁中国AI](http://www.movie.hkepx.cn/xiju/6435292.htm)
-- [网红小马哥离世后账户仅剩2千多元](http://www.play.hengshemaoyi.cn/xiju/1558494.htm)
-- [全国大回暖！专家：非常剧烈非常极端](http://www.play.hengshemaoyi.cn/xiju/7881730.htm)
-- [⚡逆 天 擎 天 柱⚡](http://www.play.hengshemaoyi.cn/kongbu/2492488.htm)
-- [嘿！死鬼！](http://www.daogukj.com/1493456)
-- [如何看待云南瑞丽中缅跨国半程马拉松首次要求选手佩戴GPS定位，部分赛道在缅甸境内，官方称安全有保障？](http://www.play.hengshemaoyi.cn/xiju/8422071.htm)
-- [金正恩此前六次访华去了哪些地方](http://www.daogukj.com/wecagjke/)
-- [泰国最大商业财团继承人身亡 仅37岁](http://www.daogukj.com/8911687)
-- [央视曝光丹水河污染后 多人被停职](http://www.movie.hkepx.cn/movie/7897439.htm)
-- [辛弃疾是文人里最能打的，武将里最有文化的，为什么一生都没有得到重用？](http://www.movie.hkepx.cn/xiju/6645788.htm)
-- [天安门广场上挂起中朝两国国旗](http://www.movie.hkepx.cn/xiju/9394899.htm)
-- [郑中基宣布离婚](http://www.play.hengshemaoyi.cn/kongbu/9846012.htm)
-- [曝奈雪创始人夫妇因离岸信托个税新规，面临22亿元潜在补税且资产已无法覆盖，公司否认，具体是咋回事？](http://www.play.hengshemaoyi.cn/kongbu/2607422.htm)
-- [贵州「猪屎坪」改名为「珠饰坪」，四川「杀人坳、屙屎梁」等多地也将改名，这背后有哪些考量？你支持改名吗？](http://www.movie.hkepx.cn/movie/6985184.htm)
-- [杨利伟首飞26秒以为要牺牲](http://www.play.hengshemaoyi.cn/kongbu/7115027.htm)
-- [这轮大回暖究竟有多罕见](http://www.daogukj.com/sfshhzje/)
-- [一些老师认为“学生现在不理解我，以后会回来感谢我”，这种想法是自我安慰吗？](http://www.movie.hkepx.cn/xiju/2060263.htm)
-- [《毕业是你的谎言》](http://www.daogukj.com/6469340)
-- [花一个月工资，吃一只香港烧鹅，值得吗？](http://www.movie.hkepx.cn/movie/8131985.htm)
-- [再 进 化，迟 早 会 出 来 上 班 （2）](http://www.movie.hkepx.cn/xiju/6637455.htm)
+- [那我再来一次雷霆大暂停【AI整活放映厅】](http://www.daogukj.com/7783346)
+- [后会友期也到了影视寒冬](http://www.movie.hkepx.cn/xiju/0144340.htm)
+- [德国正面临最大危机](http://www.movie.hkepx.cn/xiju/5872465.htm)
+- [他看不见我们...](http://www.daogukj.com/xyupryli/)
+- [怎么评价印度最穷邦比哈尔邦的议员阿南特.辛格给自己的女儿举办婚礼，超过40万人在婚礼上争夺免费食物?](http://www.daogukj.com/6352765)
+- [巴菲特1600亿美元遗产分配](http://www.play.hengshemaoyi.cn/xiju/5350210.htm)
+- [有人不喜欢《虹猫蓝兔七侠传》里主角虹猫吗？原因是什么？](http://www.movie.hkepx.cn/xiju/6435292.htm)
+- [如何评价《星布谷地》预下载首日登顶IOS免费榜？](http://www.play.hengshemaoyi.cn/xiju/1558494.htm)
+- [如何看待 Anthropic 宣布推迟下一代 AI 模型训练至少六周，并呼吁立法限制 RSI 的速度？](http://www.play.hengshemaoyi.cn/xiju/7881730.htm)
+- [中央决定任职 省委书记为何还要选举](http://www.play.hengshemaoyi.cn/kongbu/2492488.htm)
+- [巴菲特曾重仓比亚迪获利超40倍](http://www.daogukj.com/1493456)
+- [黄渤称几乎没戏可拍，横店影视剧组供给大幅收缩，内娱演员是否进入失业时代？](http://www.play.hengshemaoyi.cn/xiju/8422071.htm)
+- [转转就「RTX5090 回收报价过低」一事道歉，承诺会全面整改回收业务，能挽回用户信任吗？](http://www.daogukj.com/wecagjke/)
+- [U17国足2-4塞尔维亚止步32强](http://www.daogukj.com/8911687)
+- [巴菲特只买过2家中国公司股票](http://www.movie.hkepx.cn/movie/7897439.htm)
+- [一条视频看11月：黄仁勋失业又上岗，欧洲掀桌难独立，中国给大家找机会【地球村月刊】](http://www.movie.hkepx.cn/xiju/6645788.htm)
+- [巴菲特最后一封股东信投资忠告](http://www.movie.hkepx.cn/xiju/9394899.htm)
+- [究竟是我们高估了黎曼猜想的难度还是低估了ai？](http://www.play.hengshemaoyi.cn/kongbu/9846012.htm)
+- [倘若我不用墨写字呢？](http://www.play.hengshemaoyi.cn/kongbu/2607422.htm)
+- [董路发声炮轰国少主帅](http://www.movie.hkepx.cn/movie/6985184.htm)
+- [金正恩访华孩童演唱《北京欢迎你》](http://www.play.hengshemaoyi.cn/kongbu/7115027.htm)
+- [珠海航展上这些新机型到底叫啥](http://www.daogukj.com/sfshhzje/)
+- [英伟达似乎在与黄仁勋松绑](http://www.movie.hkepx.cn/xiju/2060263.htm)
+- [冬天这5种澡能不洗就别洗](http://www.daogukj.com/6469340)
+- [孙坚发长文夸唐嫣值得被爱](http://www.movie.hkepx.cn/movie/8131985.htm)
+- [巴菲特曾被曝48年不喝白开水](http://www.movie.hkepx.cn/xiju/6637455.htm)
 - [【纪录片】蓝色星球 第三季 05 幽暗深海](http://www.daogukj.com/ezqthdyk/)
-- [网红财商导师“梭哈哥”被刑拘](http://www.movie.hkepx.cn/movie/8362403.htm)
-- [小米汽车手机涨价](http://www.daogukj.com/blmliwwv/)
-- [2627赛季NBA常规赛湖人 105:110 火箭，如何评价这场比赛？](http://www.play.hengshemaoyi.cn/kongbu/6600505.htm)
-- [泰国最大商业财团继承人身亡 年仅37岁](http://www.daogukj.com/6808681)
-- [英伟达将在以色列部署超20万颗GPU](http://www.daogukj.com/8913120)
-- [日本被美国敲了一笔大竹杠](http://www.daogukj.com/8931072)
-- [长春女子救命药被跑腿放电梯遭人偷走，药物失活后导致其发病，涉事者将面临怎样的法律责任？](http://www.play.hengshemaoyi.cn/kongbu/7589325.htm)
-- [美国科技巨头高薪争抢电工、管道工，部分岗位薪资达本地分包商的三倍，背后的原因是什么？会带来哪些影响？](http://www.movie.hkepx.cn/xiju/2847418.htm)
-- [高市早苗花天价搞妆造挨批](http://www.daogukj.com/nrrtwuij/)
-- [先皇赐我勃朗宁](http://www.play.hengshemaoyi.cn/xiju/6323404.htm)
-- [后会友期剪辑被曝偏袒一方，是真的吗？具体咋回事？](http://www.daogukj.com/emrfuprm/)
-- [厉娜澄清后评论区](http://www.movie.hkepx.cn/movie/7899876.htm)
-- [为什么牛肉片切面会发绿莹莹的光？](http://www.movie.hkepx.cn/xiju/7135879.htm)
-- [金正恩乘专列离开平壤 启程访问中国](http://www.daogukj.com/obfbkvuj/)
-- [于谦墓前现止咳片 博物馆回应](http://www.movie.hkepx.cn/xiju/2876935.htm)
-- [41岁HIV感染者全网征婚想生子](http://www.movie.hkepx.cn/xiju/8438607.htm)
-- [人类对大折的影像，还是缺乏了想象｜华为Mate X8 影像评测](http://www.play.hengshemaoyi.cn/kongbu/3468324.htm)
-- [天安门广场挂起中朝两国国旗](http://www.play.hengshemaoyi.cn/kongbu/4037608.htm)
-- [城市更新锻韧性](http://www.daogukj.com/8210319)
-- [德国正面临最大危机](http://www.play.hengshemaoyi.cn/xiju/5909323.htm)
-- [误入婚宴假装同事随礼的游客发声](http://www.movie.hkepx.cn/xiju/1710411.htm)
-- [第21届非遗大会开幕](http://www.play.hengshemaoyi.cn/kongbu/9601381.htm)
-- [哪些行为属于艾滋病高危暴露](http://www.play.hengshemaoyi.cn/xiju/4659714.htm)
+- [巴菲特三个孩子都没走父亲的路](http://www.movie.hkepx.cn/movie/8362403.htm)
+- [小姨得亏是干了护士](http://www.daogukj.com/blmliwwv/)
+- [我真的只是在徒步而已](http://www.play.hengshemaoyi.cn/kongbu/6600505.htm)
+- [王力宏称结婚因不愿放弃孩子](http://www.daogukj.com/6808681)
+- [世界泳联公布反兴奋剂检测数据，中国游泳队被检测次数超美俄之和，如何评价这一情况？](http://www.daogukj.com/8913120)
+- [中国大使分享美国人用三蹦子接娃视频](http://www.daogukj.com/8931072)
+- [如何看待DeepSeek 开源生产级昇腾推理代码，称国产算力已能按最高标准提供 AI 推理服务？](http://www.play.hengshemaoyi.cn/kongbu/7589325.htm)
+- [金正恩：坚定支持一个中国政策](http://www.movie.hkepx.cn/xiju/2847418.htm)
+- [曝Elk未回归BLG原因](http://www.daogukj.com/nrrtwuij/)
+- [王力宏子女近况惹人担忧](http://www.play.hengshemaoyi.cn/xiju/6323404.htm)
+- [岳雨婷说有副导给她发导演房间号](http://www.daogukj.com/emrfuprm/)
+- [都是因为漫画，才让我遇见你啊](http://www.movie.hkepx.cn/movie/7899876.htm)
+- [银行内部存款考核写进“罚单”](http://www.movie.hkepx.cn/xiju/7135879.htm)
+- [雷克萨斯卖不动了](http://www.daogukj.com/obfbkvuj/)
+- [网友称避风塘是用味精炸出来的，这一说法究竟有多少真实性？传统避风塘做法到底是什么？](http://www.movie.hkepx.cn/xiju/2876935.htm)
+- [女性心梗的典型症状不是胸痛](http://www.movie.hkepx.cn/xiju/8438607.htm)
+- [香港突发劫案 约200只劳力士手表被抢](http://www.play.hengshemaoyi.cn/kongbu/3468324.htm)
+- [⚡逆 天 擎 天 柱⚡](http://www.play.hengshemaoyi.cn/kongbu/4037608.htm)
+- [“中餐”申遗成功 带你解码中式生活](http://www.daogukj.com/8210319)
+- [多 动 症 4.0（宋老虎番外篇）](http://www.play.hengshemaoyi.cn/xiju/5909323.htm)
+- [子女需在巴菲特过世后捐1500亿美元](http://www.movie.hkepx.cn/xiju/1710411.htm)
+- [中国46项非遗位居世界第一](http://www.play.hengshemaoyi.cn/kongbu/9601381.htm)
+- [特朗普：美国已无意与伊朗达成协议](http://www.play.hengshemaoyi.cn/xiju/4659714.htm)
 
 </details>
 
 ## 原始来源
 
-- [「纳斯达克全天 23 小时交易」倒计时6日上线，日本被曝正在研究延长股票交易时间，如何看待这场变革？](https://www.zhihu.com/question/2110823753009714918)
+- [哈尔滨一初中2026级新生仅3人](https://www.baidu.com/s?wd=%E5%93%88%E5%B0%94%E6%BB%A8%E4%B8%80%E5%88%9D%E4%B8%AD2026%E7%BA%A7%E6%96%B0%E7%94%9F%E4%BB%853%E4%BA%BA&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 3f7c77724855c093562a -->
+<!-- content-fingerprint: f043f11f046ac4da0497 -->

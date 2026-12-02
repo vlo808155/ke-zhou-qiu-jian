@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 如何看待刘炽平称腾讯ai没有达到预期会降低开支，姚顺雨等ai程序员会被裁员/降薪吗？
+# 巴菲特每天喝5罐可乐
 
-> 来源：知乎热榜 · 排名：第 11 位 · 热度：181 万热度 · 分类：问答 · 更新：2026-12-01T14:04:05+08:00
+> 来源：微博热搜 · 排名：第 12 位 · 热度：425139 · 分类：财经 · 更新：2026-12-02T10:08:11+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“如何看待刘炽平称腾讯ai没有达到预期会降低开支，姚顺雨等ai程序员会被裁员/降薪吗？”位列第 11 位，公开热度指标为 181 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据微博热搜当前公开榜单，“巴菲特每天喝5罐可乐”位列第 12 位，公开热度指标为 425139，榜单分类为“财经”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：https://mp.weixin.qq.com/s/kNh2jNlq8Qgmi_8hkXxgRg 腾讯给ai花了大钱，然而成效远不及预期，刘炽平表示要减少ai开支了，那么以姚顺雨为首的ai研究员会被裁员/降薪吗？腾讯资本开支下调会造成上游半导体厂商业绩萎缩吗？
+微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`知乎热榜` `实时热搜` `热点资讯` `问答`
+`微博热搜` `实时热搜` `热点资讯` `财经`
 
 ## 相关热点
 
-- [当灭世灾异降临修仙世界，文明会如何发展？（1）](han-dan-xue-bu.md)
-- [郑中基宣布离婚](qi-ren-you-tian.md)
-- [厉娜澄清后评论区](chao-san-mu-si.md)
-- [「纳斯达克全天 23 小时交易」倒计时6日上线，日本被曝正在研究延长股票交易时间，如何看待这场变革？](dui-niu-tan-qin.md)
+- [巴菲特4大投资忠告](han-dan-xue-bu.md)
+- [究竟是我们高估了黎曼猜想的难度还是低估了ai？](qi-ren-you-tian.md)
+- [都是因为漫画，才让我遇见你啊](chao-san-mu-si.md)
+- [哈尔滨一初中2026级新生仅3人](dui-niu-tan-qin.md)
 
 ## 站内推荐
 
-- [星光大赏首批阵容官宣](https://github.com/vlo808155/hua-she-tian-zu/blob/main/yi-xin-yi-yi.md)
-- [金正恩此前六次访华去了哪些地方](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wang-mei-zhi-ke.md)
-- [高市早苗花天价搞妆造挨批](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yan-er-dao-ling.md)
-- [《少女前线：蓝蝶契约》「破茧测试」PV | 锋芒之间，裂茧成蝶](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/xuan-liang-ci-gu.md)
-- [金正恩访华陪同人员、行程安排公布](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hai-kuo-tian-kong.md)
+- [巴菲特1600亿美元遗产分配](https://github.com/vlo808155/hua-she-tian-zu/blob/main/yi-xin-yi-yi.md)
+- [转转就「RTX5090 回收报价过低」一事道歉，承诺会全面整改回收业务，能挽回用户信任吗？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wang-mei-zhi-ke.md)
+- [曝Elk未回归BLG原因](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yan-er-dao-ling.md)
+- [2026年U17世界杯，塞尔维亚队4：2轻取中国队，怎么评价本次赛事中国U17男足止步32强的表现？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/xuan-liang-ci-gu.md)
+- [海昏侯墓有10余吨铜钱和海量黄金青铜玉器，为何能完整保存两千年未被盗掘？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hai-kuo-tian-kong.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [孙俪宣布出书](http://www.play.hengshemaoyi.cn/kongbu/9638512.htm)
-- [一些老师认为“学生现在不理解我，以后会回来感谢我”，这种想法是自我安慰吗？](http://www.play.hengshemaoyi.cn/kongbu/5255973.htm)
-- [41岁HIV感染者全网征婚想生子](http://www.play.hengshemaoyi.cn/xiju/1323390.htm)
-- [Hello大家好，我是来自XLG的ZmjjKK](http://www.movie.hkepx.cn/movie/5991338.htm)
-- [宋庆龄和宋美龄是代表宋家两头下注吗?宋庆龄的一生【历史调研室111】](http://www.daogukj.com/lxoougkn/)
-- [金正恩访华陪同人员、行程安排公布](http://www.daogukj.com/8326428)
-- [招牌写6.8元/斤 结账变16.8元/斤](http://www.movie.hkepx.cn/xiju/5072880.htm)
-- [潮见中国 看千年时序里的新故事](http://www.play.hengshemaoyi.cn/kongbu/4154286.htm)
-- [先皇赐我勃朗宁](http://www.daogukj.com/1022614)
-- [辛弃疾是文人里最能打的，武将里最有文化的，为什么一生都没有得到重用？](http://www.movie.hkepx.cn/xiju/7621812.htm)
-- [2627赛季NBA常规赛湖人 105:110 火箭，如何评价这场比赛？](http://www.movie.hkepx.cn/movie/2413887.htm)
-- [华为星芒O1 Pro首销三天激活量4700台，如何评价这款手机的市场表现，符合你的预期吗？](http://www.movie.hkepx.cn/xiju/7532931.htm)
-- [厉娜澄清后评论区](http://www.daogukj.com/kbhgllhh/)
-- [什么样的玩法设计，官方觉得是狗屎，而玩家特别喜欢？](http://www.play.hengshemaoyi.cn/kongbu/9138600.htm)
-- [金正恩乘专列离开平壤 启程访问中国](http://www.daogukj.com/1222828)
-- [贵州「猪屎坪」改名为「珠饰坪」，四川「杀人坳、屙屎梁」等多地也将改名，这背后有哪些考量？你支持改名吗？](http://www.daogukj.com/ttvulxwh/)
-- [朝鲜劳动党总书记、国务委员长金正恩乘坐专列离开平壤，启程访问中国，哪些信息值得关注？](http://www.movie.hkepx.cn/xiju/9490112.htm)
-- [台北市长蒋万安连任后首次市政会议](http://www.play.hengshemaoyi.cn/kongbu/2448364.htm)
-- [迟到的性教育](http://www.play.hengshemaoyi.cn/kongbu/7077924.htm)
-- [天安门广场上挂起中朝两国国旗](http://www.daogukj.com/qxdtupzr/)
-- [德国正面临最大危机](http://www.movie.hkepx.cn/xiju/3795229.htm)
-- [如何看待云南瑞丽中缅跨国半程马拉松首次要求选手佩戴GPS定位，部分赛道在缅甸境内，官方称安全有保障？](http://www.play.hengshemaoyi.cn/xiju/9364806.htm)
-- [槟榔](http://www.play.hengshemaoyi.cn/kongbu/6374223.htm)
-- [普京听到毛主席名言会心一笑](http://www.daogukj.com/8473621)
-- [游客捡到14万元戒指，失主以隔夜归还为由拒付约定的5000尾款，双方终和解，事件争议点在哪？如何解读？](http://www.play.hengshemaoyi.cn/xiju/8338406.htm)
-- [⚡逆 天 擎 天 柱⚡](http://www.movie.hkepx.cn/xiju/0754538.htm)
-- [王耀庆被曝离婚仅托人别追问](http://www.play.hengshemaoyi.cn/kongbu/5781488.htm)
-- [阿福有数&大物是也丨饮食大PK！生酮、16+8、地中海饮食，哪个才是普通人的答案？](http://www.daogukj.com/nddpfxtw/)
-- [小米汽车手机涨价](http://www.play.hengshemaoyi.cn/xiju/9984950.htm)
-- [A股大妖股跌停](http://www.play.hengshemaoyi.cn/xiju/2491157.htm)
-- [孩子出生没生殖器医院判赔11万](http://www.daogukj.com/0923785)
-- [一元人民币上的贵州女子已66岁](http://www.daogukj.com/ytapmyxr/)
-- [人类对大折的影像，还是缺乏了想象｜华为Mate X8 影像评测](http://www.play.hengshemaoyi.cn/xiju/1851076.htm)
-- [曝王耀庆已离婚](http://www.daogukj.com/3735760)
-- [iPhone18 9GB内存引吐槽](http://www.play.hengshemaoyi.cn/xiju/3653492.htm)
-- [3-0！孙颖莎王楚钦横扫韩国组合](http://www.play.hengshemaoyi.cn/kongbu/9516440.htm)
-- [洗涤剂泡沫越多清洁越好？误区！](http://www.play.hengshemaoyi.cn/xiju/3976579.htm)
-- [泰国最大商业财团继承人身亡 年仅37岁](http://www.play.hengshemaoyi.cn/xiju/6722922.htm)
-- [董明珠称格力将推奢侈品级空调用满 10 年可原价转卖，这种模式可行吗？](http://www.daogukj.com/0437875)
-- [误入婚宴假装同事随礼的游客发声](http://www.play.hengshemaoyi.cn/xiju/2841762.htm)
-- [“67岁孕妇产女”7年后](http://www.movie.hkepx.cn/xiju/4010771.htm)
-- [主宇宙灭霸在mj宇宙开启了新生活](http://www.daogukj.com/cvgkgyqv/)
-- [卖烤肠赚15亿后 谢霆锋回去上班了](http://www.daogukj.com/afffhqsf/)
-- [未来找工作要带体力劳动](http://www.movie.hkepx.cn/movie/4359740.htm)
-- [央视曝光丹水河污染后 多人被停职](http://www.daogukj.com/zaudsbpz/)
-- [婚礼前一天发现93年的新娘是86年的](http://www.daogukj.com/riicnlnn/)
-- [金正恩此前六次访华去了哪些地方](http://www.movie.hkepx.cn/movie/3461436.htm)
-- [《毕业是你的谎言》](http://www.movie.hkepx.cn/xiju/6388091.htm)
-- [后会友期剪辑被曝偏袒一方，是真的吗？具体咋回事？](http://www.play.hengshemaoyi.cn/kongbu/2494793.htm)
-- [英伟达考虑扩大、撤换董事，这是黄仁勋的「复仇」和「制衡」吗？如何理解这场商业博弈？](http://www.daogukj.com/9288361)
+- [第2期：参加综艺后导演跑路而嘉宾成了合伙人？【继续营业中】](http://www.play.hengshemaoyi.cn/kongbu/9638512.htm)
+- [英伟达似乎在与黄仁勋松绑](http://www.play.hengshemaoyi.cn/kongbu/5255973.htm)
+- [女性心梗的典型症状不是胸痛](http://www.play.hengshemaoyi.cn/xiju/1323390.htm)
+- [「小白」华为Mate X8体验：这屏幕太舒服了](http://www.movie.hkepx.cn/movie/5991338.htm)
+- [“股神”巴菲特去世](http://www.daogukj.com/lxoougkn/)
+- [海昏侯墓有10余吨铜钱和海量黄金青铜玉器，为何能完整保存两千年未被盗掘？](http://www.daogukj.com/8326428)
+- [巴菲特去世前一周还在吃雪糕谈生意](http://www.movie.hkepx.cn/xiju/5072880.htm)
+- [中国人的三餐四季 正被世界看见](http://www.play.hengshemaoyi.cn/kongbu/4154286.htm)
+- [王力宏子女近况惹人担忧](http://www.daogukj.com/1022614)
+- [一条视频看11月：黄仁勋失业又上岗，欧洲掀桌难独立，中国给大家找机会【地球村月刊】](http://www.movie.hkepx.cn/xiju/7621812.htm)
+- [我真的只是在徒步而已](http://www.movie.hkepx.cn/movie/2413887.htm)
+- [满身勋章的老兵走了一上午没到检票口](http://www.movie.hkepx.cn/xiju/7532931.htm)
+- [都是因为漫画，才让我遇见你啊](http://www.daogukj.com/kbhgllhh/)
+- [日本被美国敲了一笔大竹杠](http://www.play.hengshemaoyi.cn/kongbu/9138600.htm)
+- [雷克萨斯卖不动了](http://www.daogukj.com/1222828)
+- [董路发声炮轰国少主帅](http://www.daogukj.com/ttvulxwh/)
+- [怎么评价印度最穷邦比哈尔邦的议员阿南特.辛格给自己的女儿举办婚礼，超过40万人在婚礼上争夺免费食物?](http://www.movie.hkepx.cn/xiju/9490112.htm)
+- [12 名师范生入职三个月被通知「不能聘用」，贵州安顺市已通报，后续该如何合理处置？](http://www.play.hengshemaoyi.cn/kongbu/2448364.htm)
+- [官方通报企业盘活烂尾楼后手续被卡](http://www.play.hengshemaoyi.cn/kongbu/7077924.htm)
+- [巴菲特最后一封股东信投资忠告](http://www.daogukj.com/qxdtupzr/)
+- [多 动 症 4.0（宋老虎番外篇）](http://www.movie.hkepx.cn/xiju/3795229.htm)
+- [黄渤称几乎没戏可拍，横店影视剧组供给大幅收缩，内娱演员是否进入失业时代？](http://www.play.hengshemaoyi.cn/xiju/9364806.htm)
+- [巴菲特在成为股神之后犯过哪些重大错误？](http://www.play.hengshemaoyi.cn/kongbu/6374223.htm)
+- [段永平回应巴菲特去世](http://www.daogukj.com/8473621)
+- [京东烧钱 500 亿做外卖订单份额仅 5%，其花钱效率和美团阿里差在哪？](http://www.play.hengshemaoyi.cn/xiju/8338406.htm)
+- [中央决定任职 省委书记为何还要选举](http://www.movie.hkepx.cn/xiju/0754538.htm)
+- [德国正面临最大危机](http://www.play.hengshemaoyi.cn/kongbu/5781488.htm)
+- [神秘无人机亮相珠海航展](http://www.daogukj.com/nddpfxtw/)
+- [小姨得亏是干了护士](http://www.play.hengshemaoyi.cn/xiju/9984950.htm)
+- [坏回暖的“大后果”来了](http://www.play.hengshemaoyi.cn/xiju/2491157.htm)
+- [爸爸你一路走好吧，不孝子对你有亏欠，下辈再还你](http://www.daogukj.com/0923785)
+- [金正恩：发展朝中关系作为最坚定战略](http://www.daogukj.com/ytapmyxr/)
+- [香港突发劫案 约200只劳力士手表被抢](http://www.play.hengshemaoyi.cn/xiju/1851076.htm)
+- [巴菲特去世：只把0.5%遗产留给孩子](http://www.daogukj.com/3735760)
+- [“石门桔子含致癌物”不实](http://www.play.hengshemaoyi.cn/xiju/3653492.htm)
+- [他看不见我们...](http://www.play.hengshemaoyi.cn/kongbu/9516440.htm)
+- [【印 度 王 子】你现在开心了吧！](http://www.play.hengshemaoyi.cn/xiju/3976579.htm)
+- [王力宏称结婚因不愿放弃孩子](http://www.play.hengshemaoyi.cn/xiju/6722922.htm)
+- [厉娜联系四人未提许飞](http://www.daogukj.com/0437875)
+- [子女需在巴菲特过世后捐1500亿美元](http://www.play.hengshemaoyi.cn/xiju/2841762.htm)
+- [王力宏李靓蕾为离婚官司时隔3年再赴法院协商，两人不是早就离婚了吗，为什么还在打官司？双方还有哪些问题？](http://www.movie.hkepx.cn/xiju/4010771.htm)
+- [我都被@爆了！这道水流为啥自己扭成了螺旋？](http://www.daogukj.com/cvgkgyqv/)
+- [杉杉来了赶上好时候了](http://www.daogukj.com/afffhqsf/)
+- [俄炸塌乌战略大桥意味着什么](http://www.movie.hkepx.cn/movie/4359740.htm)
+- [巴菲特只买过2家中国公司股票](http://www.daogukj.com/zaudsbpz/)
+- [巴菲特去世](http://www.daogukj.com/riicnlnn/)
+- [转转就「RTX5090 回收报价过低」一事道歉，承诺会全面整改回收业务，能挽回用户信任吗？](http://www.movie.hkepx.cn/movie/3461436.htm)
+- [冬天这5种澡能不洗就别洗](http://www.movie.hkepx.cn/xiju/6388091.htm)
+- [岳雨婷说有副导给她发导演房间号](http://www.play.hengshemaoyi.cn/kongbu/2494793.htm)
+- [24岁女主播深夜遭人入室杀害](http://www.daogukj.com/9288361)
 
 </details>
 
 ## 原始来源
 
-- [如何看待刘炽平称腾讯ai没有达到预期会降低开支，姚顺雨等ai程序员会被裁员/降薪吗？](https://www.zhihu.com/question/2107405929532736941)
+- [巴菲特每天喝5罐可乐](https://s.weibo.com/weibo?q=%E5%B7%B4%E8%8F%B2%E7%89%B9%E6%AF%8F%E5%A4%A9%E5%96%9D5%E7%BD%90%E5%8F%AF%E4%B9%90)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: c4c0adf858ab8f64c009 -->
+<!-- content-fingerprint: 95107d4a14edc6ab06f8 -->
