@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 终于懂了亲人离世是一辈子的潮湿
+# 两人街头摆拍“殴打老人”被行拘
 
-> 来源：微博热搜 · 排名：第 10 位 · 热度：59877 · 分类：情感 · 更新：2026-12-06T04:21:21+08:00
+> 来源：百度热搜 · 排名：第 10 位 · 热度：6853692 · 分类：辟谣 · 更新：2026-12-06T09:49:42+08:00
 
 ## 热点正文
 
-根据微博热搜当前公开榜单，“终于懂了亲人离世是一辈子的潮湿”位列第 10 位，公开热度指标为 59877，榜单分类为“情感”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，“两人街头摆拍“殴打老人”被行拘”位列第 10 位，公开热度指标为 6853692，榜单分类为“辟谣”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：12月3日晚，金普新区网传“欺凌老人”直播视频，经查系姜某、赵某合谋摆拍剧本博流量，12月4日二人被行政拘留15日。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`微博热搜` `实时热搜` `热点资讯` `情感`
+`百度热搜` `实时热搜` `热点资讯` `辟谣`
 
 ## 相关热点
 
-- [特斯拉辅助驾驶在华推送意味什么](bei-gong-she-ying.md)
-- [小林制药保健品致数百人死亡、上千人肾损伤，暴露出哪些问题？跨境消费者被排除出赔偿名单，还能成功维权吗？](jing-gong-zhi-niao.md)
-- [《临阵突破》](hu-jia-hu-wei.md)
-- [两人街头摆拍“殴打老人”被行拘](yu-mu-hun-zhu.md)
+- [吉坑隧道起火现场示意图](bei-gong-she-ying.md)
+- [拆解关于流感疫苗的常见谣言](jing-gong-zhi-niao.md)
+- [英伟达推迟提交10‑Q季报，称内控存在重大缺陷，股价下跌近8%，影响有多大？英伟达可能会做哪些调整？](hu-jia-hu-wei.md)
+- [【难绷世界】2：专心“架狙”的骷髅](yu-mu-hun-zhu.md)
 
 ## 站内推荐
 
-- [王楚然尖叫之夜内场最忙的人](https://github.com/vlo808155/hua-she-tian-zu/blob/main/chun-nuan-hua-kai.md)
-- [沈海高速吉坑隧道火情处置最新通报](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-zi-qian-jin.md)
-- [马斯克为在美遇袭身亡华人厨师发声](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mang-ren-mo-xiang.md)
-- [黄景瑜关晓彤同框](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/chi-zhi-yi-heng.md)
-- [多国同意加码打击俄“影子舰队”](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xu-xu-ru-sheng.md)
+- [隧道起火如何科学自救](https://github.com/vlo808155/hua-she-tian-zu/blob/main/chun-nuan-hua-kai.md)
+- [怪物虽然瞎，但是它跑得快！很快！怪物：耳朵也灵。](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-zi-qian-jin.md)
+- [“南天门计划”新机型可原地垂直起飞](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mang-ren-mo-xiang.md)
+- [60万房贷钱炒币全爆仓](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/chi-zhi-yi-heng.md)
+- [特朗普顺走台积电金铲](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xu-xu-ru-sheng.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么](http://www.movie.hkepx.cn/movie/6811296.htm)
-- [高市早苗长文回应高额化妆费](http://www.play.hengshemaoyi.cn/xiju/3874824.htm)
-- [逐玉年度剧王](http://www.movie.hkepx.cn/movie/3422828.htm)
-- [2029年全国高中将迎入学高峰](http://www.daogukj.com/ydwohxdl/)
-- [【虎纹章鱼】哈基米音乐官方实录来啦！！](http://www.movie.hkepx.cn/xiju/2720207.htm)
-- [【胀相无伤宿傩】看好了，这就是你们的大哥！【B站AI创造公开赛】](http://www.movie.hkepx.cn/movie/8905156.htm)
-- [巴菲特对成功的定义是「你爱的人是否也爱你」，如何理解这句话？](http://www.play.hengshemaoyi.cn/kongbu/4650184.htm)
-- [张凌赫获尖叫男演员奖](http://www.movie.hkepx.cn/movie/6751227.htm)
-- [历史总会在意想不到的地方，肘击你。](http://www.play.hengshemaoyi.cn/xiju/9709821.htm)
-- [第一次来俄罗斯，被陌生人邀请去家里住？](http://www.play.hengshemaoyi.cn/xiju/9998507.htm)
-- [比特币跌破 4.1 万美元，71个沉寂十六七年的地址被激活，合计3550枚BTC，哪些信息值得关注？](http://www.movie.hkepx.cn/movie/6134002.htm)
-- [沈海高速吉坑隧道火情处置最新通报](http://www.movie.hkepx.cn/xiju/5097281.htm)
-- [遭围殴身亡华人厨师每天工作超11小时](http://www.movie.hkepx.cn/xiju/1723334.htm)
-- [如何看待《复仇者联盟 5》预售首日不到 12 小时票房突破 6000 万，已经拿下 12 月票房冠军？](http://www.daogukj.com/8560862)
-- [PEL白小纯被指背后说坏话](http://www.movie.hkepx.cn/movie/0534103.htm)
-- [李乃文胡军内场“闹掰”](http://www.daogukj.com/egppjxgx/)
-- [小区禁止外卖上楼 机器人送1次0.99元](http://www.daogukj.com/kdnhmkcj/)
-- [如何看待据路透社报道，试验33号卫星在今年十月完成了一次天基拦截器试验?](http://www.daogukj.com/khgfsqiu/)
-- [短途蹭饭商务座将成历史，高铁商务座起步价100千米算，有车次30元商务座将涨至约200元，有何影响？](http://www.movie.hkepx.cn/xiju/9522986.htm)
-- [小老虎进村睡觉被相关部门带走救助](http://www.daogukj.com/sygihuae/)
-- [赵丽颖 浪琴](http://www.daogukj.com/sucemorm/)
-- [爱奇艺年度剧王《逐玉》](http://www.movie.hkepx.cn/xiju/6593136.htm)
-- [小伙吃一次槟榔最终确诊口腔癌](http://www.daogukj.com/pencausq/)
-- [国务院安委会挂牌督办26死隧道事故](http://www.play.hengshemaoyi.cn/kongbu/7286865.htm)
-- [沈腾站起来帮成毅解围](http://www.daogukj.com/2517745)
-- [两人街头摆拍“殴打老人”被行拘](http://www.play.hengshemaoyi.cn/xiju/7099374.htm)
-- [2026航展这些首秀有亿点震撼](http://www.movie.hkepx.cn/xiju/5387412.htm)
-- [【纪录片】守护解放西·传承季 第3集 停！越界了](http://www.movie.hkepx.cn/movie/2763004.htm)
-- [我确实拿这卡没办法【水无月菌】](http://www.movie.hkepx.cn/xiju/8265001.htm)
-- [网友主动退还公司错发工资，后被以绩效不达标为由辞退，当事人怀疑辞退和还工资有关，真的有关吗？该怎么办？](http://www.daogukj.com/pbivxwuy/)
-- [【独家】《灵笼:落子无悔》前瞻PV](http://www.daogukj.com/msnbkunl/)
-- [“机器虎”亮相中国航展](http://www.play.hengshemaoyi.cn/xiju/7672549.htm)
-- [特斯拉辅助驾驶在华推送意味什么](http://www.movie.hkepx.cn/movie/3294285.htm)
-- [如何评价珠海航展展出的最新一款五代机LDMF以及和苏75一样拥有有人无人的双形态？](http://www.play.hengshemaoyi.cn/xiju/6588219.htm)
-- [Windows XP经典壁纸作者去世](http://www.daogukj.com/7751528)
-- [带着2026年的AI穿越回2008，它能帮我抓到凶手吗](http://www.movie.hkepx.cn/xiju/5949359.htm)
-- [“生1个奖励1万 生10个奖励10万”](http://www.movie.hkepx.cn/movie/9383605.htm)
-- [如何看待 Anthropic 公开预训练 Loss 曲线，回应 OpenAI 的 AI 限速提案？](http://www.daogukj.com/0705031)
-- [上线就送十连抽](http://www.play.hengshemaoyi.cn/xiju/5146269.htm)
-- [田曦薇获尖叫女演员奖](http://www.daogukj.com/iaxbxgkd/)
-- [大批星二代依托父辈行业资源扎堆出道，观众真的会买账吗？](http://www.play.hengshemaoyi.cn/kongbu/4178422.htm)
-- [田曦薇李一桐同桌零互动](http://www.play.hengshemaoyi.cn/kongbu/4736622.htm)
-- [想学量子力学，线性代数需要学成什么水平？](http://www.play.hengshemaoyi.cn/kongbu/1310456.htm)
-- [高铁时速400公里时代要来了](http://www.movie.hkepx.cn/xiju/9594303.htm)
-- [父母给精神发育迟滞女儿留千万遗产](http://www.daogukj.com/3727264)
-- [你的宠物可能早已经被替换了！小心伪生物！](http://www.movie.hkepx.cn/movie/8918029.htm)
-- [22 岁女孩花 16.5 万做未备案磁波刀治抑郁离世，这类医疗乱象该如何监管？](http://www.daogukj.com/5225618)
-- [鸿蒙盛典竖屏直播设备是22台手机](http://www.daogukj.com/7483927)
-- [最帅保洁大叔入职4A级景区](http://www.daogukj.com/hmowpwmp/)
-- [《临阵突破》](http://www.movie.hkepx.cn/movie/8474409.htm)
+- [隧道大巴乘客：2次爆炸后烟跑了进来](http://www.movie.hkepx.cn/movie/6811296.htm)
+- [大暴雨大暴雪来了：南方近500站打破12月高温纪录，32度后是大范围雨雪非典型寒潮](http://www.play.hengshemaoyi.cn/xiju/3874824.htm)
+- [槟榔破坏口腔黏膜，康复新液修复口腔黏膜，那为啥这么多年过去槟榔公司还没推出康复新液版槟榔？](http://www.movie.hkepx.cn/movie/3422828.htm)
+- [尖叫之夜提到虞书欣台下表情](http://www.daogukj.com/ydwohxdl/)
+- [《家有儿女》主角一家的生活水平在中国社会算什么水平？](http://www.movie.hkepx.cn/xiju/2720207.htm)
+- [南方近500站打破12月高温纪录](http://www.movie.hkepx.cn/movie/8905156.htm)
+- [混团世界杯中日对决悬念拉满](http://www.play.hengshemaoyi.cn/kongbu/4650184.htm)
+- [“当你背起母亲那一刻，就已经是你的成人礼了”](http://www.movie.hkepx.cn/movie/6751227.htm)
+- [2627赛季英超联赛英超第14轮曼联 3:1 考文垂，如何评价这场比赛？](http://www.play.hengshemaoyi.cn/xiju/9709821.htm)
+- [为啥 AI 剧里的人脸长得都很像？是训练素材或模型局限只能生成这样的，还是工作人员偷懒只生成这样的？](http://www.play.hengshemaoyi.cn/xiju/9998507.htm)
+- [《G T A : 上 海》](http://www.movie.hkepx.cn/movie/6134002.htm)
+- [怪物虽然瞎，但是它跑得快！很快！怪物：耳朵也灵。](http://www.movie.hkepx.cn/xiju/5097281.htm)
+- [沈腾站起来帮成毅解围](http://www.movie.hkepx.cn/xiju/1723334.htm)
+- [手工制作绘本 我的第四本《狼笑了》 #改编 #寓言故事 #原创绘画 #生命是什么](http://www.daogukj.com/8560862)
+- [“婆婆妈妈公司”火了](http://www.movie.hkepx.cn/movie/0534103.htm)
+- [【独家】《灵笼:落子无悔》前瞻PV](http://www.daogukj.com/egppjxgx/)
+- [「神圣的誓约」——《少女前线2：追放》莉丝贝特角色PV公开](http://www.daogukj.com/kdnhmkcj/)
+- [沈腾尖叫之夜分配任务笑点炸裂](http://www.daogukj.com/khgfsqiu/)
+- [《逐玉》尖叫之夜获年度剧王](http://www.movie.hkepx.cn/xiju/9522986.htm)
+- [我去了趟琉球，怎么到处都是汉字啊？？](http://www.daogukj.com/sygihuae/)
+- [马斯克为遇袭身亡华人厨师发声](http://www.daogukj.com/sucemorm/)
+- [许飞称厉娜在事业如日中天时遭告密，但厉娜自述的告密事件发生于2011年，已不是事业巅峰期，具体咋回事？](http://www.movie.hkepx.cn/xiju/6593136.htm)
+- [如何评价《仙剑奇侠传四：重制版》售卖198元？这个定价高了低了？](http://www.daogukj.com/pencausq/)
+- [南京「零元面馆」殷巷店暂停营业，从免费到经营模式调整，停业是其必然结局吗？这类公益面馆落地有哪些难点？](http://www.play.hengshemaoyi.cn/kongbu/7286865.htm)
+- [北京发布暴雪蓝色预警](http://www.daogukj.com/2517745)
+- [【难绷世界】2：专心“架狙”的骷髅](http://www.play.hengshemaoyi.cn/xiju/7099374.htm)
+- [新一代智能化枪械亮相珠海航展，实现自动锁敌、自动击发、自动毁伤，实战价值有多大？](http://www.movie.hkepx.cn/xiju/5387412.htm)
+- [天问二号探测器首次成功开展小行星采样，这次任务难度有多高？对我们研究近地小行星有什么意义？](http://www.movie.hkepx.cn/movie/2763004.htm)
+- [1年吃掉1套房的药现在每月只要100多](http://www.movie.hkepx.cn/xiju/8265001.htm)
+- [【AI娘在大学】5~8集合集篇](http://www.daogukj.com/pbivxwuy/)
+- [珠海航展迎来创办三十周年，它见证了中国防务体系怎样的跨越？你对珠海航展有哪些记忆？](http://www.daogukj.com/msnbkunl/)
+- [你的宠物可能早已经被替换了！小心伪生物！](http://www.play.hengshemaoyi.cn/xiju/7672549.htm)
+- [吉坑隧道起火现场示意图](http://www.movie.hkepx.cn/movie/3294285.htm)
+- [浪琴柜姐回复前代言人言论](http://www.play.hengshemaoyi.cn/xiju/6588219.htm)
+- [【本家投稿】幽灵列车 (Ghost Train) / 初音ミク・重音テト](http://www.daogukj.com/7751528)
+- [一级演员汪洌被查](http://www.movie.hkepx.cn/xiju/5949359.htm)
+- [马航MH370今日重启搜寻](http://www.movie.hkepx.cn/movie/9383605.htm)
+- [南天门计划一战机可原地垂直起飞](http://www.daogukj.com/0705031)
+- [南天门计划一战机原地垂直起飞](http://www.play.hengshemaoyi.cn/xiju/5146269.htm)
+- [跟妈妈同住一个月听见衰老](http://www.daogukj.com/iaxbxgkd/)
+- [沈腾尖叫之夜落座就剥糖吃](http://www.play.hengshemaoyi.cn/kongbu/4178422.htm)
+- [历史总会在意想不到的地方，肘击你。](http://www.play.hengshemaoyi.cn/kongbu/4736622.htm)
+- [国务院安委会挂牌督办26死隧道事故](http://www.play.hengshemaoyi.cn/kongbu/1310456.htm)
+- [2026航展这些首秀有亿点震撼](http://www.movie.hkepx.cn/xiju/9594303.htm)
+- [鼠牛功夫高 虎兔胆气豪](http://www.daogukj.com/3727264)
+- [CDPR 称《巫师 4》的技术飞跃可媲美《GTA6》，实际落地难度有多大？](http://www.movie.hkepx.cn/movie/8918029.htm)
+- [“橘子”写成“桔子”算不算错](http://www.daogukj.com/5225618)
+- [疑似港男怒吼内地酒店前台职员](http://www.daogukj.com/7483927)
+- [近期多位成功学大师集体坍塌](http://www.daogukj.com/hmowpwmp/)
+- [英伟达推迟提交10‑Q季报，称内控存在重大缺陷，股价下跌近8%，影响有多大？英伟达可能会做哪些调整？](http://www.movie.hkepx.cn/movie/8474409.htm)
 
 </details>
 
 ## 原始来源
 
-- [终于懂了亲人离世是一辈子的潮湿](https://s.weibo.com/weibo?q=%E7%BB%88%E4%BA%8E%E6%87%82%E4%BA%86%E4%BA%B2%E4%BA%BA%E7%A6%BB%E4%B8%96%E6%98%AF%E4%B8%80%E8%BE%88%E5%AD%90%E7%9A%84%E6%BD%AE%E6%B9%BF)
+- [两人街头摆拍“殴打老人”被行拘](https://www.baidu.com/s?wd=%E4%B8%A4%E4%BA%BA%E8%A1%97%E5%A4%B4%E6%91%86%E6%8B%8D%E2%80%9C%E6%AE%B4%E6%89%93%E8%80%81%E4%BA%BA%E2%80%9D%E8%A2%AB%E8%A1%8C%E6%8B%98&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 39c40c491b6059916e60 -->
+<!-- content-fingerprint: d7b7f9ab70317d0fc9d2 -->
