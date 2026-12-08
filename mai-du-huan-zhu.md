@@ -1,12 +1,12 @@
 [热点索引](README.md)
 
-# 是你 我才幸福 有你 才叫我们
+# Super idol 又见面了🤣🫂
 
-> 来源：哔哩哔哩热门 · 排名：第 9 位 · 热度：1641186 · 分类：日常 · 更新：2026-12-08T06:28:36+08:00
+> 来源：哔哩哔哩热门 · 排名：第 9 位 · 热度：895987 · 分类：竞技体育 · 更新：2026-12-08T15:50:57+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“是你 我才幸福 有你 才叫我们”位列第 9 位，公开热度指标为 1641186，榜单分类为“日常”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“Super idol 又见面了🤣🫂”位列第 9 位，公开热度指标为 895987，榜单分类为“竞技体育”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
 哔哩哔哩热门本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
@@ -14,85 +14,85 @@
 
 ## 相关标签
 
-`哔哩哔哩热门` `实时热搜` `热点资讯` `日常`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `竞技体育`
 
 ## 相关热点
 
-- [下完大雪找不到自己的车了](ye-gong-hao-long.md)
-- [同事回应表白被拒后霸凌女子5年](lan-yu-chong-shu.md)
-- [高层会议1个月三提稳市](zi-xiang-mao-dun.md)
-- [多家地方性中小银行下调存款利率，释放了什么信号？](bei-gong-she-ying.md)
+- [宋祖儿全平台账号改回本名孙凡清](ye-gong-hao-long.md)
+- [小罗伯特唐尼后天将来华宣传复联5](lan-yu-chong-shu.md)
+- [男子陪妻儿散步时下河救人不幸离世](zi-xiang-mao-dun.md)
+- [段永平称「Claude已经写了99%的代码，码农基本都会失业」，有道理吗？程序员未来的竞争力会是什么？](bei-gong-she-ying.md)
 
 ## 站内推荐
 
-- [《 窝 很 胆 小 ！》](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
-- [二十年前的儿童饮料广告，背后竟然隐藏着....](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
-- [【剧情】洛基 第一季（2021）01【汤姆·希德勒斯顿 / 索菲娅·迪·马蒂诺】](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
-- [磊哥为什么老玩这些原始人，因为这是另一个机制的问题](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
-- [生啃牛睾丸增肌，活蟑螂当蛋白棒嚼，祖先牌补剂细菌感染](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
+- [陈翔六点半：有人卖炒饭，有人在“炒饭”](https://github.com/vlo808155/hua-she-tian-zu/blob/main/niao-yu-hua-xiang.md)
+- [麻了英国想公投入欧](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/feng-sheng-he-li.md)
+- [《 窝 很 胆 小 ！》](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/qi-ren-you-tian.md)
+- [戴着美瞳睡了一夜 导致永久失明](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jing-yi-qiu-jing.md)
+- [A股三大指数均涨超1%](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hua-long-dian-jing.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [贾玲账号已停更10个月](http://www.daogukj.com/9193901)
-- [特斯拉与SpaceX终止合并谈判，双方未能就估值等条款达成一致，造成双方合并谈判黄了的最大原因是啥？](http://www.movie.hkepx.cn/xiju/8468269.htm)
-- [全球唯一！月球正背面月壤同框航展](http://www.play.hengshemaoyi.cn/xiju/6754434.htm)
-- [谭乔自曝辞职时存款不到10万元](http://www.movie.hkepx.cn/xiju/4402807.htm)
-- [甲亢哥路边吃鸡柳好吃到尖叫爆鸣](http://www.play.hengshemaoyi.cn/xiju/0798281.htm)
-- [为什么王漫妮在上海当个柜员，都能当出优越感，觉得比公务员强？](http://www.play.hengshemaoyi.cn/xiju/7521307.htm)
-- [二十年前的儿童饮料广告，背后竟然隐藏着....](http://www.movie.hkepx.cn/xiju/8617000.htm)
-- [纽约地铁又一起命案](http://www.play.hengshemaoyi.cn/xiju/1655244.htm)
-- [最废命的行业 捕蟹人！月薪10万美金 却没人敢干《恶海捕蟹记》](http://www.play.hengshemaoyi.cn/kongbu/1321005.htm)
-- [同事回应表白被拒后霸凌女子5年](http://www.daogukj.com/1877942)
-- [卫青墓开放首日墓碑摆满鲜花](http://www.play.hengshemaoyi.cn/kongbu/6727557.htm)
-- [刘念被公司告了](http://www.daogukj.com/nuqwxjlx/)
-- [磊哥为什么老玩这些原始人，因为这是另一个机制的问题](http://www.daogukj.com/4054231)
-- [两名试飞员牺牲前说再做一遍一二三](http://www.movie.hkepx.cn/xiju/9547854.htm)
-- [社保基金股票投资上限40%](http://www.play.hengshemaoyi.cn/kongbu/2561238.htm)
-- [G.E.M.邓紫棋【任天堂】MV（官方｜4K超清）](http://www.play.hengshemaoyi.cn/xiju/3841656.htm)
-- [感激相遇，家人们有缘再见！](http://www.movie.hkepx.cn/xiju/1685835.htm)
-- [很好奇，即然律师需要付律所工位费来上班，那为什么律所还存在上下级关系，大家不都是租客吗？](http://www.play.hengshemaoyi.cn/xiju/5836990.htm)
-- [美股进入「23 小时交易」时代，与 A 股将重合 3.5 小时，对投资者来说意味着什么？](http://www.daogukj.com/ygpoeeya/)
-- [美国华人处境](http://www.play.hengshemaoyi.cn/kongbu/2836525.htm)
-- [女童抑郁住院期间遭患者家属猥亵](http://www.daogukj.com/9246627)
-- [联合国维和部队作战口粮](http://www.daogukj.com/2490072)
-- [独生女转走母亲57万遗产遭外婆起诉](http://www.play.hengshemaoyi.cn/xiju/2003453.htm)
-- [你的 2026 年度游戏是什么？](http://www.play.hengshemaoyi.cn/xiju/1418843.htm)
-- [2026年北京短池游泳世锦赛落幕，美国队狂揽22金稳居金牌榜第一，中国队夺3金，怎么评价这一次赛事？](http://www.play.hengshemaoyi.cn/kongbu/3756840.htm)
-- [国家数据集团发布严正声明](http://www.play.hengshemaoyi.cn/xiju/1781524.htm)
-- [生啃牛睾丸增肌，活蟑螂当蛋白棒嚼，祖先牌补剂细菌感染](http://www.movie.hkepx.cn/movie/6846982.htm)
-- [多地迎“雪假” 学生怎么过](http://www.movie.hkepx.cn/xiju/3845334.htm)
-- [如何看视频博主「无穷小亮的科普日常」所讨论的「基围虾」问题？](http://www.play.hengshemaoyi.cn/xiju/4403663.htm)
-- [50万亿存款将到期钱会流向哪里](http://www.daogukj.com/8715491)
-- [又一亚裔乘客纽约地铁遇袭 民众奔逃](http://www.daogukj.com/4788107)
-- [人类统一不爽行为：](http://www.movie.hkepx.cn/movie/0622898.htm)
-- [司机高速路上开智驾睡觉冲进施工区](http://www.movie.hkepx.cn/xiju/9718365.htm)
-- [中国天眼](http://www.play.hengshemaoyi.cn/xiju/9315857.htm)
-- [歼-35A马赫环太炫了](http://www.daogukj.com/3872248)
-- [玩多了亚连后看其他英雄感觉都超标](http://www.play.hengshemaoyi.cn/xiju/0597602.htm)
-- [高层会议1个月三提稳市](http://www.daogukj.com/sguhnydl/)
-- [贾玲低调打磨新片](http://www.daogukj.com/6123602)
-- [多家地方性中小银行下调存款利率，释放了什么信号？](http://www.daogukj.com/7243934)
-- [女子雪夜赶去公司给流浪狗搭窝保温](http://www.movie.hkepx.cn/movie/6185273.htm)
-- [75岁硬核奶奶称年轻30岁能飞运-20](http://www.daogukj.com/fgkxwaik/)
-- [大牙|| 肖四马原分析题精讲带背，一听你就会！](http://www.play.hengshemaoyi.cn/kongbu/6413527.htm)
-- [福建沈海高速公路隧道发生火灾事故，已造成26死，遇到此类事故我们应如何自救？](http://www.play.hengshemaoyi.cn/xiju/4805598.htm)
-- [特朗普批准为遇害华人厨师家属发签证](http://www.movie.hkepx.cn/movie/0275226.htm)
-- [阿莫西林真的是万能消炎药吗](http://www.movie.hkepx.cn/movie/2171664.htm)
-- [韩裔演员金大贤质问纽约市长](http://www.daogukj.com/4800229)
-- [微信11月更新10大功能](http://www.daogukj.com/1329201)
-- [国家数据集团：网传文件印章系伪造](http://www.play.hengshemaoyi.cn/kongbu/9838939.htm)
-- [你 到 底 有 几 个 妈 妈？！](http://www.play.hengshemaoyi.cn/xiju/9572131.htm)
-- [【剧情】洛基 第一季（2021）01【汤姆·希德勒斯顿 / 索菲娅·迪·马蒂诺】](http://www.play.hengshemaoyi.cn/kongbu/1995455.htm)
+- [如何评价「翼龙」系列无人机？](http://www.daogukj.com/9193901)
+- [女子以个人原因主动辞职，一个多月后查出早已怀孕，想回公司上班被拒，仲裁也被驳回，这个裁决合理吗？](http://www.movie.hkepx.cn/xiju/8468269.htm)
+- [这份外贸“成绩单”背后有哪些亮点](http://www.play.hengshemaoyi.cn/xiju/6754434.htm)
+- [湖北舰上的湖北兵回应“帽子戴歪”](http://www.movie.hkepx.cn/xiju/4402807.htm)
+- [多位明星为纽约遇害中国厨师发声](http://www.play.hengshemaoyi.cn/xiju/0798281.htm)
+- [《原神》特别公益行动纪录短片-「信」](http://www.play.hengshemaoyi.cn/xiju/7521307.htm)
+- [麻了英国想公投入欧](http://www.movie.hkepx.cn/xiju/8617000.htm)
+- [张佳宁产后首条动态](http://www.play.hengshemaoyi.cn/xiju/1655244.htm)
+- [谷爱凌刘亦菲评论区沦陷](http://www.play.hengshemaoyi.cn/kongbu/1321005.htm)
+- [小罗伯特唐尼后天将来华宣传复联5](http://www.daogukj.com/1877942)
+- [马航 MH370 于 12 月 6 日重启搜寻，哪些信息值得关注？](http://www.play.hengshemaoyi.cn/kongbu/6727557.htm)
+- [杨紫琼为梁杰财捐款](http://www.daogukj.com/nuqwxjlx/)
+- [戴着美瞳睡了一夜 导致永久失明](http://www.daogukj.com/4054231)
+- [TheShy没有拉扯iG](http://www.movie.hkepx.cn/xiju/9547854.htm)
+- [59岁环卫工凌晨五点半清理冰雪](http://www.play.hengshemaoyi.cn/kongbu/2561238.htm)
+- [【阿哈巨献】史上最御VS现代最御，所以是振宇赢了！](http://www.play.hengshemaoyi.cn/xiju/3841656.htm)
+- [特朗普回应梁杰财案：凶手简直是禽兽](http://www.movie.hkepx.cn/xiju/1685835.htm)
+- [大牙|| 肖四马原分析题精讲带背，一听你就会！](http://www.play.hengshemaoyi.cn/xiju/5836990.htm)
+- [为什么学霸不能直接拿着高考成绩找工作，必须要等到有毕业证？](http://www.daogukj.com/ygpoeeya/)
+- [黑人法官宽慰梁杰财案嫌犯引众怒](http://www.play.hengshemaoyi.cn/kongbu/2836525.htm)
+- [梁杰财](http://www.daogukj.com/9246627)
+- [马斯克：未来普通人和我差距越来越小](http://www.daogukj.com/2490072)
+- [打完疫苗反而得流感了？谣言](http://www.play.hengshemaoyi.cn/xiju/2003453.htm)
+- [“Speed撕破了韩国爱豆闯中的遮羞布”？韩国人怎么评价甲亢哥三个月练出流利中文！ 雅贤 柳智敏](http://www.play.hengshemaoyi.cn/xiju/1418843.htm)
+- [考研政治一页纸（2小时速成选择）](http://www.play.hengshemaoyi.cn/kongbu/3756840.htm)
+- [“安徽蒙城有女孩跳河轻生”系谣言](http://www.play.hengshemaoyi.cn/xiju/1781524.htm)
+- [A股三大指数均涨超1%](http://www.movie.hkepx.cn/movie/6846982.htm)
+- [二〇二六中国经济高频词](http://www.movie.hkepx.cn/xiju/3845334.htm)
+- [《无限大》游戏内容介绍](http://www.play.hengshemaoyi.cn/xiju/4403663.htm)
+- [外交部回应中国公民在纽约遇袭身亡](http://www.daogukj.com/8715491)
+- [美媒双标 在美华人怒了](http://www.daogukj.com/4788107)
+- [两个多月调查，终于取得证据](http://www.movie.hkepx.cn/movie/0622898.htm)
+- [中科院发布网传中国天眼付费参观的情况通报，国家天文台存在管理失职，全面停止相关活动，哪些信息值得关注？](http://www.movie.hkepx.cn/xiju/9718365.htm)
+- [泽连斯基：俄正处于战场实力最弱时期](http://www.play.hengshemaoyi.cn/xiju/9315857.htm)
+- [特斯拉、小鹏、蔚来等多家车企陆续开启智驾收费，意味着什么？你愿意为尚需持续迭代的辅助驾驶功能付费吗？](http://www.daogukj.com/3872248)
+- [12月12日全美游行](http://www.play.hengshemaoyi.cn/xiju/0597602.htm)
+- [男子陪妻儿散步时下河救人不幸离世](http://www.daogukj.com/sguhnydl/)
+- [高层会议1个月三提稳市](http://www.daogukj.com/6123602)
+- [段永平称「Claude已经写了99%的代码，码农基本都会失业」，有道理吗？程序员未来的竞争力会是什么？](http://www.daogukj.com/7243934)
+- [如果恐龙还存在，人类应该如何对付恐龙？](http://www.movie.hkepx.cn/movie/6185273.htm)
+- [小罗伯特唐尼 无视刘思慕](http://www.daogukj.com/fgkxwaik/)
+- [女子霸座：我养活128人凭啥跟我讲平等](http://www.play.hengshemaoyi.cn/kongbu/6413527.htm)
+- [一男子在纽约地铁站遇刺后不治身亡，短期内纽约地铁发生多起命案，病根在哪？作为在美普通人该如何防范？](http://www.play.hengshemaoyi.cn/xiju/4805598.htm)
+- [特朗普回应梁杰财案：凶手是禽兽](http://www.movie.hkepx.cn/movie/0275226.htm)
+- [纽约地铁亚裔男子遭围殴无人相助](http://www.movie.hkepx.cn/movie/2171664.htm)
+- [纽约地铁又一名亚裔遇袭](http://www.daogukj.com/4800229)
+- [人民日报谈赵丽颖等人担任体制内职务](http://www.daogukj.com/1329201)
+- [媒体称长城魏牌CEO赵永坡疑似离职，是真的吗？魏牌九年更换八位 CEO，频繁换帅对品牌发展意味着什么？](http://www.play.hengshemaoyi.cn/kongbu/9838939.htm)
+- [四川一住20楼网友家推窗即是云海](http://www.play.hengshemaoyi.cn/xiju/9572131.htm)
+- [《 窝 很 胆 小 ！》](http://www.play.hengshemaoyi.cn/kongbu/1995455.htm)
 
 </details>
 
 ## 原始来源
 
-- [是你 我才幸福 有你 才叫我们](https://b23.tv/BV1uLCuzKEq5)
+- [Super idol 又见面了🤣🫂](https://b23.tv/BV1iRkXzeEEz)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: b6cd876df79e3314cc2a -->
+<!-- content-fingerprint: fbde0eb6618135e10bf8 -->
