@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 美财长怼记者：我们为什么要制裁中国
+# 钟鸿森 Faker
 
-> 来源：百度热搜 · 排名：第 8 位 · 热度：7045692 · 分类：新 · 更新：2026-12-09T12:42:41+08:00
+> 来源：微博热搜 · 排名：第 9 位 · 热度：100311 · 分类：电竞 · 更新：2026-12-10T02:30:08+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“美财长怼记者：我们为什么要制裁中国”位列第 8 位，公开热度指标为 7045692，榜单分类为“新”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据微博热搜当前公开榜单，“钟鸿森 Faker”位列第 9 位，公开热度指标为 100311，榜单分类为“电竞”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-百度热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯` `新`
+`微博热搜` `实时热搜` `热点资讯` `电竞`
 
 ## 相关热点
 
-- [小米汽车销量只报整数](yan-er-dao-ling.md)
-- [上汽大众高管谈智驾收费](nan-yuan-bei-zhe.md)
-- [牛吃草的时候，会不会把毛毛虫吃下去？](mai-du-huan-zhu.md)
-- [《癫佬外传2》季终【AI全民制作人】](ye-gong-hao-long.md)
+- [媒体：对巨贪适用死刑击碎腐败侥幸](yan-er-dao-ling.md)
+- [闹天空时，神仙打不过孙悟空；取经路上，孙悟空打不过妖怪。到底是神仙放水了？还是孙悟空放水了?](nan-yuan-bei-zhe.md)
+- [行吧](mai-du-huan-zhu.md)
+- [洪秀柱率团参观中国航展](ye-gong-hao-long.md)
 
 ## 站内推荐
 
-- [向“新”转型 为世界提供发展新范式](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bai-fa-bai-zhong.md)
-- [首位中国籍Excel世界冠军诞生](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/mao-sui-zi-jian.md)
-- [家电以旧换新补贴额度告急？不实](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yu-mu-hun-zhu.md)
-- [国台办：沈伯洋是伪君子](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/rong-hui-guan-tong.md)
-- [志愿军老战士：希望和平解决台湾问题](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/qiao-duo-tian-gong.md)
+- [“青春小店”如何激发城市活力](https://github.com/vlo808155/hua-she-tian-zu/blob/main/bai-fa-bai-zhong.md)
+- [宁艺卓回怼韩国网友](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/mao-sui-zi-jian.md)
+- [好莱坞对梁杰财遇害集体冷漠](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yu-mu-hun-zhu.md)
+- [后会友期丢掉第一的原因](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/rong-hui-guan-tong.md)
+- [西安交通大学发布情况通报](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/qiao-duo-tian-gong.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [颖儿付辛博结婚这么久还像热恋期一样](http://www.movie.hkepx.cn/xiju/2843648.htm)
-- [好朋友见面来一段这个，真是通透啊~](http://www.daogukj.com/0895296)
-- [开局出兵，吃水果回血！这就是维京人从黑暗时代开始的黑暗战术！【帝国时代4】](http://www.movie.hkepx.cn/xiju/3970296.htm)
-- [《癫佬外传2》季终【AI全民制作人】](http://www.movie.hkepx.cn/movie/5125967.htm)
-- [为什么有无人机这种机器，却没有人类可穿戴的自由飞行装备呢？](http://www.play.hengshemaoyi.cn/xiju/1337428.htm)
-- [中国厨师遇害后纽约再现袭击华人事件，在美华人应该如何保护自己免受不法侵害？](http://www.movie.hkepx.cn/xiju/5735202.htm)
-- [两张相隔30年的照片让人绷不住了](http://www.play.hengshemaoyi.cn/xiju/9911862.htm)
-- [国防部回应解放军2027年攻台](http://www.play.hengshemaoyi.cn/xiju/7171160.htm)
-- [为什么说2027年日子会明显好起来](http://www.daogukj.com/1682120)
-- [歼-35A在珠海航展表演中拉出马赫环，演练实战动作，实战动作中哪些细节值得关注？其机动作战能力有多强？](http://www.daogukj.com/3781657)
-- [行吧](http://www.play.hengshemaoyi.cn/xiju/4523172.htm)
-- [白宫通讯主任宣布将离职](http://www.movie.hkepx.cn/xiju/8318389.htm)
-- [海军舰艇心愿墙写收复台湾祖国统一](http://www.movie.hkepx.cn/xiju/6056931.htm)
-- [马斯克1个月4次公开点赞中国](http://www.movie.hkepx.cn/xiju/3703541.htm)
-- [十年前喜茶40一杯排队两小时](http://www.movie.hkepx.cn/xiju/8516838.htm)
-- [成为试飞员前最后一步看哭了](http://www.play.hengshemaoyi.cn/kongbu/5705049.htm)
-- [在美遇害的中国公民梁杰财已获捐 630 多万美元，杨紫琼吴彦祖相继发声，怎么看待海外华人的集体声援？](http://www.play.hengshemaoyi.cn/xiju/3380758.htm)
-- [警惕虚假天气信息、事故谣言](http://www.movie.hkepx.cn/movie/7128560.htm)
-- [田栩宁方公布与九成美三案判决结果](http://www.daogukj.com/3515190)
-- [牛弹琴：美国媒体无处不在的双标](http://www.daogukj.com/0169777)
-- [已感知数据接触……正在创建频道……](http://www.play.hengshemaoyi.cn/xiju/7779464.htm)
-- [A股午盘：全市场超4800只个股下挫](http://www.daogukj.com/4071713)
-- [睡不好的原因找到了](http://www.daogukj.com/pjoqnyew/)
-- [长剧营销已死](http://www.play.hengshemaoyi.cn/kongbu/6524738.htm)
-- [12月7日中央政治局会议释放了哪些信号？对普通人有何影响？](http://www.movie.hkepx.cn/movie/5516169.htm)
-- [政治局会议强调为股市、房地产和就业提供新的支持，2027 年哪些政策值得期待？](http://www.play.hengshemaoyi.cn/kongbu/4282047.htm)
-- [虞书欣人脉发力了](http://www.daogukj.com/pgdrxeea/)
-- [谷爱凌 梁杰财](http://www.daogukj.com/7272013)
-- [数说中国外贸动力澎湃](http://www.play.hengshemaoyi.cn/kongbu/9763109.htm)
-- [梁杰财案15岁嫌犯母亲向记者挥拳](http://www.daogukj.com/3521407)
-- [上海多家银行大额存单开售即秒空](http://www.daogukj.com/9982293)
-- [华裔演员为梁杰财案发声后被节目解约](http://www.movie.hkepx.cn/xiju/3540024.htm)
-- [法拉盛华人女工被捅约77刀身亡](http://www.movie.hkepx.cn/movie/9307027.htm)
-- [《流浪地球3》最新海报](http://www.movie.hkepx.cn/movie/7494540.htm)
-- [孩子学吉他学得很一般，甚至有点差，但是兴趣很浓，要继续给他学下去吗？](http://www.play.hengshemaoyi.cn/xiju/0723547.htm)
-- [向“新”转型 为世界提供发展新范式](http://www.play.hengshemaoyi.cn/kongbu/6411795.htm)
-- [首位中国籍Excel世界冠军诞生](http://www.daogukj.com/4973551)
-- [台积电、三星暂停部分中国大陆客户先进制程车规芯片项目，哪些车企受到的影响最大？买智能电车要等等吗？](http://www.play.hengshemaoyi.cn/kongbu/1784194.htm)
-- [【扎啤小镇】我的世界以村民的的视角看玩家，玩家会不会很奇怪？](http://www.daogukj.com/zirrjtcq/)
-- [6个高频词解码2026中国经济](http://www.daogukj.com/pvjkdvkl/)
-- [《归环》「再日谈测试」招募实机PV](http://www.movie.hkepx.cn/movie/8281799.htm)
-- [如何看待小罗伯特·唐尼《复联 5》首映礼故意忽视华裔演员刘思慕？此前曾忽视关继威被批，他为何要这样做？](http://www.movie.hkepx.cn/movie/4145451.htm)
-- [全南罐车调查过程，从广东到江西从10月到12月，涉及多个点位](http://www.movie.hkepx.cn/xiju/5480896.htm)
-- [玉米投手为什么能投出黄油?【动画】](http://www.movie.hkepx.cn/xiju/6192675.htm)
-- [全美多地抗议地铁暴力](http://www.play.hengshemaoyi.cn/kongbu/0796215.htm)
-- [【流浪地球3丨「蚂蚁」片段】「蚂蚁」搬家了，我们春节见！](http://www.play.hengshemaoyi.cn/kongbu/7913467.htm)
-- [家电以旧换新补贴额度告急？不实](http://www.movie.hkepx.cn/movie/8224566.htm)
-- [小米汽车销量只报整数](http://www.daogukj.com/rdjgxawo/)
-- [飞行员是中国航展顶流](http://www.play.hengshemaoyi.cn/xiju/8567311.htm)
-- [《无限大》游戏内容介绍](http://www.daogukj.com/4280554)
+- [楼下养了约80只猫被楼上起诉](http://www.movie.hkepx.cn/xiju/2843648.htm)
+- [卫健委称福建三明医改后医生平均薪资翻倍，是真的吗？医生年薪制这么香吗？](http://www.daogukj.com/0895296)
+- [中国黄金储备跃居全球第三，黄金占总储备比例仅 8%，后续继续增持的考量是什么？](http://www.movie.hkepx.cn/xiju/3970296.htm)
+- [洪秀柱率团参观中国航展](http://www.movie.hkepx.cn/movie/5125967.htm)
+- [纽约强奸犯假释期间刺死华人女工](http://www.play.hengshemaoyi.cn/xiju/1337428.htm)
+- [女子购「2 大 1 小」自助餐套餐被告知限 0.6 米以下儿童，这合理吗？这算文字游戏吗？](http://www.movie.hkepx.cn/xiju/5735202.htm)
+- [王晶电影《麻将女王》内地票房3.5万](http://www.play.hengshemaoyi.cn/xiju/9911862.htm)
+- [33说不是所有人都是Faker](http://www.play.hengshemaoyi.cn/xiju/7171160.htm)
+- [33点评Faker](http://www.daogukj.com/1682120)
+- [十五五，中国如何把工业优势变成AI优势？](http://www.daogukj.com/3781657)
+- [去了一趟杭州。](http://www.play.hengshemaoyi.cn/xiju/4523172.htm)
+- [离职沟通会上手机突然恢复出厂设置](http://www.movie.hkepx.cn/xiju/8318389.htm)
+- [特朗普称梁杰财遇害案有录像为证，不需要什么调查，有道理吗？本案调查的流程是怎样的？](http://www.movie.hkepx.cn/xiju/6056931.htm)
+- [时隔一年C罗再次回应甲亢哥中国行](http://www.movie.hkepx.cn/xiju/3703541.htm)
+- [茶楼伤人案致9死警情通报系伪造](http://www.movie.hkepx.cn/xiju/8516838.htm)
+- [云初令 后会友期](http://www.play.hengshemaoyi.cn/kongbu/5705049.htm)
+- [明明手机很无聊，却还是忍不住刷来刷去，这是为什么？](http://www.play.hengshemaoyi.cn/xiju/3380758.htm)
+- [谁在悄悄抄底中国股票](http://www.movie.hkepx.cn/movie/7128560.htm)
+- [航展突遇强降雨 观众直升机下躲雨](http://www.daogukj.com/3515190)
+- [腾讯音乐被曝流失 6400 万月活，是真的吗？为啥用户流失了这么多？](http://www.daogukj.com/0169777)
+- [被害华人女工儿子坚称只是手机坏了](http://www.play.hengshemaoyi.cn/xiju/7779464.htm)
+- [虞书欣真瓜主来了](http://www.daogukj.com/4071713)
+- [《酒鬼女神的酒诡》主题曲「DEMON'S SHOT」百万级录音棚试听](http://www.daogukj.com/pjoqnyew/)
+- [俄罗斯会对乌克兰正式宣战吗](http://www.play.hengshemaoyi.cn/kongbu/6524738.htm)
+- [如何看待虎牙因提供含有危害社会公德内容的网络表演，被没收违法所得587.5元、并处罚款2万元？](http://www.movie.hkepx.cn/movie/5516169.htm)
+- [全红婵滑雪刹不住直冲过来被女子抱住](http://www.play.hengshemaoyi.cn/kongbu/4282047.htm)
+- [国之重器+1 有望精准“爆破”癌细胞](http://www.daogukj.com/pgdrxeea/)
+- [又又又又又又搬家了](http://www.daogukj.com/7272013)
+- [航展现场93岁老兵向运20b郑重敬礼](http://www.play.hengshemaoyi.cn/kongbu/9763109.htm)
+- [长城汽车魏建军：警惕海外孤儿车风险](http://www.daogukj.com/3521407)
+- [字节办公椅闲鱼炒到350](http://www.daogukj.com/9982293)
+- [湖南一男子凌晨躺卧小区，保洁两次询问遭拒，男子后因自身疾病离世，家属索赔34万被法院驳回，如何解读？](http://www.movie.hkepx.cn/xiju/3540024.htm)
+- [Suk说别管我是跟伞兵说的](http://www.movie.hkepx.cn/movie/9307027.htm)
+- [纽约39岁华人女工遇害](http://www.movie.hkepx.cn/movie/7494540.htm)
+- [院士：氘氘聚变才是人类的终极能源](http://www.play.hengshemaoyi.cn/xiju/0723547.htm)
+- [“青春小店”如何激发城市活力](http://www.play.hengshemaoyi.cn/kongbu/6411795.htm)
+- [宁艺卓回怼韩国网友](http://www.daogukj.com/4973551)
+- [曝高市主动约见普京反被问有何目的](http://www.play.hengshemaoyi.cn/kongbu/1784194.htm)
+- [西交大副教授有不正当关系？多方回应](http://www.daogukj.com/zirrjtcq/)
+- [科技向新 动能更新](http://www.daogukj.com/pvjkdvkl/)
+- [【自制ai动画】聊斋系列之《陆判》（上）](http://www.movie.hkepx.cn/movie/8281799.htm)
+- [中国电信发布星辰大模型 Xing4.1-Preview，全栈国产化训练有哪些亮点？](http://www.movie.hkepx.cn/movie/4145451.htm)
+- [俞敏洪开始“卖课”了](http://www.movie.hkepx.cn/xiju/5480896.htm)
+- [如何看待《富爸爸穷爸爸》作者罗伯特·清崎发出警告称「英伟达恐成首个倒下的 AI 巨头」？](http://www.movie.hkepx.cn/xiju/6192675.htm)
+- [中纪委连打三“虎”](http://www.play.hengshemaoyi.cn/kongbu/0796215.htm)
+- [沈腾·斯内普在霍格沃茨的第一堂课](http://www.play.hengshemaoyi.cn/kongbu/7913467.htm)
+- [好莱坞对梁杰财遇害集体冷漠](http://www.movie.hkepx.cn/movie/8224566.htm)
+- [媒体：对巨贪适用死刑击碎腐败侥幸](http://www.daogukj.com/rdjgxawo/)
+- [美联储正在重演1996年那一幕](http://www.play.hengshemaoyi.cn/xiju/8567311.htm)
+- [贴息政策倒计时 银行坐不住了](http://www.daogukj.com/4280554)
 
 </details>
 
 ## 原始来源
 
-- [美财长怼记者：我们为什么要制裁中国](https://www.baidu.com/s?wd=%E7%BE%8E%E8%B4%A2%E9%95%BF%E6%80%BC%E8%AE%B0%E8%80%85%EF%BC%9A%E6%88%91%E4%BB%AC%E4%B8%BA%E4%BB%80%E4%B9%88%E8%A6%81%E5%88%B6%E8%A3%81%E4%B8%AD%E5%9B%BD&sa=fyb_news&rsv_dl=fyb_news)
+- [钟鸿森 Faker](https://s.weibo.com/weibo?q=%E9%92%9F%E9%B8%BF%E6%A3%AE%20Faker)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 480e5086c5724c7e4160 -->
+<!-- content-fingerprint: 603f91bbd4c1c8047a0f -->
