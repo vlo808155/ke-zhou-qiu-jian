@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 网友称家人服用靶向药后将尿液收集作农家肥，家中孩子长期食用施肥蔬菜，会影响食品安全吗？
+# 英伟达复产 RTX3070Ti 显卡仅限中国大陆销售，该卡值得消费者入手吗？
 
-> 来源：知乎热榜 · 排名：第 9 位 · 热度：195 万热度 · 分类：问答 · 更新：2026-12-12T00:26:22+08:00
+> 来源：知乎热榜 · 排名：第 9 位 · 热度：127 万热度 · 分类：问答 · 更新：2026-12-12T16:23:44+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“网友称家人服用靶向药后将尿液收集作农家肥，家中孩子长期食用施肥蔬菜，会影响食品安全吗？”位列第 9 位，公开热度指标为 195 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“英伟达复产 RTX3070Ti 显卡仅限中国大陆销售，该卡值得消费者入手吗？”位列第 9 位，公开热度指标为 127 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：[图片]
+来源公开摘要显示：IT之家 12 月 10 日消息，博板堂今日有爆料消息称，英伟达已与 AIC 厂商协商，计划恢复 RTX 3070 Ti 的生产并在中国大陆市场重新销售。 目前已有部分品牌厂商拿到对应的 GPU 芯片，进入生产和测试阶段，预计 12 月下旬至 2027 年 1 月初开始出货。 由于 RTX 50 系列 GPU 供货受限，英伟达此前已先行恢复了 RTX 3060 的生产及供货，而 RTX 3070 Ti 预计将成为第二款被重新推向市场的 RTX 30 系列型号。IT之家后续将保持关注。 据博板堂此前披露，英伟达在 2026 年 11 月至 2027 年 1
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [实拍白内障手术，医生在你的眼球里做了什么？](mai-du-huan-zhu.md)
-- [全国多地将冷如三九四九](ye-gong-hao-long.md)
-- [广东男篮vs新疆男篮](lan-yu-chong-shu.md)
-- [毛主席纪念堂瞻仰参观须知](zi-xiang-mao-dun.md)
+- [《崩坏：星穹铁道》无名太空狂想：「流萤•末光」](mai-du-huan-zhu.md)
+- [直击多地降雪](ye-gong-hao-long.md)
+- [孙颖莎说打完桥本有点累](lan-yu-chong-shu.md)
+- [华为MateX8镜头下的珠海航展高光](zi-xiang-mao-dun.md)
 
 ## 站内推荐
 
-- [“数”读中央经济工作会议](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wan-zi-qian-hong.md)
-- [邵永灵谈内塔尼亚胡下台后油价下跌](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/cao-mu-jie-bing.md)
-- [梁杰财案 15 岁嫌犯所受指控降格为袭击未遂，依据是什么？怎样从法律角度解读？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/han-dan-xue-bu.md)
-- [姐姐和园区老板打心理战救出弟弟](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/qu-chang-bu-duan.md)
-- [邓亚萍：我不会复出 毕竟岁数在这儿](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jin-shang-tian-hua.md)
+- [网红因质疑老人是假乞丐，喂其三包西梅汁致腹泻并录下全程，该行为需承担哪些责任？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wan-zi-qian-hong.md)
+- [各地街头苹果糖悄然走红，改良传统糖葫芦痛点且适合拍照出片，你觉得这种网红甜品能火多久？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/cao-mu-jie-bing.md)
+- [怎么看GPT 6.3 Astra终于不再「不等于」「不意味着」，官方甚至接受部分指标下降来修这个问题？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/han-dan-xue-bu.md)
+- [情书](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/qu-chang-bu-duan.md)
+- [当你穿进老钱班41](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jin-shang-tian-hua.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [纽约游民入室杀害62岁华裔妇女，为何纽约作为世界级城市，接连被曝出极为恶劣的针对华裔暴力事件？](http://www.play.hengshemaoyi.cn/xiju/5156420.htm)
-- [什么是肝吸虫](http://www.movie.hkepx.cn/xiju/7685631.htm)
-- [中方回应普京最新涉华表态](http://www.movie.hkepx.cn/xiju/7504816.htm)
-- [云初令热度](http://www.movie.hkepx.cn/xiju/1803085.htm)
-- [G20迈阿密峰会邀请名单的“门道”](http://www.daogukj.com/2496411)
-- [梅赛德斯-奔驰与劳工达成协议，工人无酬每周多干 2.5 小时换德国工厂保留，该方案的落地难点在哪？](http://www.play.hengshemaoyi.cn/kongbu/7034068.htm)
-- [大国粮仓是如何交出高分答卷的](http://www.movie.hkepx.cn/xiju/0683615.htm)
-- [王晓东被双开 湖北省委表态](http://www.play.hengshemaoyi.cn/kongbu/4249450.htm)
-- [中餐82项申遗里广东只有4项入选，粤菜在这波申遗里为什么掉队了？](http://www.play.hengshemaoyi.cn/kongbu/3450968.htm)
-- [梁杰财案13岁嫌疑人首次发声](http://www.play.hengshemaoyi.cn/xiju/7948605.htm)
-- [王菲谢霆锋一起低调返京](http://www.daogukj.com/2645900)
-- [【25分钟速通四六级】听读写译⚡️抢分焚决⚡️](http://www.daogukj.com/7346575)
-- [邓亚萍：我不会复出 毕竟岁数在这儿](http://www.play.hengshemaoyi.cn/kongbu/4045651.htm)
-- [“数”读中央经济工作会议](http://www.daogukj.com/8445802)
-- [看到很多人说职场苦「mean 人」和「厌蠢文化」久矣，真的吗？但为什么感觉这种人设在职场里还是很吃香？](http://www.daogukj.com/4329793)
-- [幼儿园要招2岁娃了](http://www.movie.hkepx.cn/movie/9626163.htm)
-- [“如果不帮 他妈妈会很难过吧”](http://www.play.hengshemaoyi.cn/xiju/8979726.htm)
-- [床单一周不换已经脏到位了](http://www.daogukj.com/0966704)
-- [沙特1万亿美元对美投资承诺恐落空](http://www.play.hengshemaoyi.cn/xiju/9317681.htm)
-- [邵永灵谈内塔尼亚胡下台后油价下跌](http://www.play.hengshemaoyi.cn/xiju/3446761.htm)
-- [实拍白内障手术，医生在你的眼球里做了什么？](http://www.play.hengshemaoyi.cn/xiju/1037407.htm)
-- [周迅：当下最想组建家庭](http://www.play.hengshemaoyi.cn/kongbu/6598318.htm)
-- [好客山东 2元配音vs2000元配音](http://www.movie.hkepx.cn/movie/6145932.htm)
-- [山东阳谷供暖延误超20天，十余万居民受影响，为何迟迟未能供暖？目前当地情况怎么样？](http://www.play.hengshemaoyi.cn/kongbu/9139086.htm)
-- [评论员：普京恨透了欧洲那股优越感](http://www.daogukj.com/rlrpcfej/)
-- [俄海军核潜艇已全部就绪意味着什么](http://www.movie.hkepx.cn/xiju/0327873.htm)
-- [《鸣潮》4.0版本前瞻通讯 | 回顾影像](http://www.movie.hkepx.cn/xiju/2370310.htm)
-- [如何看待Anthropic首席执行官达里奥当选《时代》周刊2026年年度人物？](http://www.play.hengshemaoyi.cn/xiju/3198994.htm)
-- [纽约大批民众法院外声援梁杰财](http://www.daogukj.com/1151497)
-- [“乌鲁木齐停车费无上限”不实](http://www.movie.hkepx.cn/xiju/3375315.htm)
-- [美联储加息对全球影响有多大](http://www.daogukj.com/mzvmtnbb/)
-- [异种危机，死亡潜伏 |《穿越火线：潜伏》 TGA 宣传视频](http://www.play.hengshemaoyi.cn/kongbu/8876900.htm)
-- [毛主席纪念堂瞻仰参观须知](http://www.daogukj.com/oalgvxno/)
-- [前男友曝刘晓庆私生活混乱](http://www.daogukj.com/3022882)
-- [情书](http://www.daogukj.com/1257732)
-- [娄底南站一女子衣服被夹遭高铁拖行](http://www.daogukj.com/swfyejft/)
-- [这天气德爷跟贝爷来了也得喊爸爸](http://www.play.hengshemaoyi.cn/kongbu/8291517.htm)
-- [王楚钦总结与A勒布伦比赛](http://www.movie.hkepx.cn/movie/5720053.htm)
-- [全国多地将冷如三九四九](http://www.movie.hkepx.cn/xiju/4451738.htm)
-- [‌‌超体四周年，和陈瑶张予曦一起超秀！](http://www.movie.hkepx.cn/xiju/8030216.htm)
-- [中国证监会出重拳 开出1.1亿元罚单](http://www.daogukj.com/faxbfjmv/)
-- [一文速览中央经济工作会议要点](http://www.play.hengshemaoyi.cn/kongbu/4650602.htm)
-- [《无礼治无理》1-4合集【AI月月抢位赛】](http://www.movie.hkepx.cn/movie/4952543.htm)
-- [大厂新年礼盒被员工低价转卖，为什么公司和员工对「好福利」的理解不同？](http://www.movie.hkepx.cn/movie/3155966.htm)
-- [湖北原省长王晓东被双开](http://www.movie.hkepx.cn/xiju/6207511.htm)
-- [王菲谢霆锋一起从香港返京](http://www.daogukj.com/4160220)
-- [《崩坏：星穹铁道》无名底片PV：「终点站：第1场」](http://www.play.hengshemaoyi.cn/xiju/1645599.htm)
-- [《崩坏：星穹铁道》4.8版本「来自胶卷的旅客」前瞻特别节目](http://www.movie.hkepx.cn/xiju/3921462.htm)
-- [《鸣潮：永明的烬焰》PV｜Time to Dream](http://www.play.hengshemaoyi.cn/kongbu/5960777.htm)
-- [“四大天王”全部步入60+](http://www.daogukj.com/7980452)
+- [我用10000张卡纸，做星月夜](http://www.play.hengshemaoyi.cn/xiju/5156420.htm)
+- [甲亢哥贵州行](http://www.movie.hkepx.cn/xiju/7685631.htm)
+- [空军军乐团奏响《射雕英雄传》主题曲](http://www.movie.hkepx.cn/xiju/7504816.htm)
+- [孙颖莎4比1桥本帆乃香晋级4强](http://www.movie.hkepx.cn/xiju/1803085.htm)
+- [如何看待电影《狂徒末路》伪造公章、违规调用警力，公安部新闻传媒中心严正声明？](http://www.daogukj.com/2496411)
+- [泽连斯基与特朗普通话敦促美方援助](http://www.play.hengshemaoyi.cn/kongbu/7034068.htm)
+- [中国经济主动背后的三大趋势](http://www.movie.hkepx.cn/xiju/0683615.htm)
+- [王楚然吓胡先煦受惊的是沈腾](http://www.play.hengshemaoyi.cn/kongbu/4249450.htm)
+- [不是武峰不给面子](http://www.play.hengshemaoyi.cn/kongbu/3450968.htm)
+- [大家四六级考试顺利](http://www.play.hengshemaoyi.cn/xiju/7948605.htm)
+- [网红小猴Punch离世 年仅1岁](http://www.daogukj.com/2645900)
+- [“滴滴代孝”120元/小时 创业者发声](http://www.daogukj.com/7346575)
+- [当你穿进老钱班41](http://www.play.hengshemaoyi.cn/kongbu/4045651.htm)
+- [网红因质疑老人是假乞丐，喂其三包西梅汁致腹泻并录下全程，该行为需承担哪些责任？](http://www.daogukj.com/8445802)
+- [ArtificialAnalysis 榜单中国大模型全部跌出前十，中美差距为何再度拉大？](http://www.daogukj.com/4329793)
+- [航展特战队员与民众合照时捂住枪口](http://www.movie.hkepx.cn/movie/9626163.htm)
+- [今年珠海航展与往届相比有何特别？](http://www.play.hengshemaoyi.cn/xiju/8979726.htm)
+- [王楚钦4-1邱党挺进WTT总决赛四强](http://www.daogukj.com/0966704)
+- [电影《狂徒末路》剧组违规调用警力](http://www.play.hengshemaoyi.cn/xiju/9317681.htm)
+- [各地街头苹果糖悄然走红，改良传统糖葫芦痛点且适合拍照出片，你觉得这种网红甜品能火多久？](http://www.play.hengshemaoyi.cn/xiju/3446761.htm)
+- [《崩坏：星穹铁道》无名太空狂想：「流萤•末光」](http://www.play.hengshemaoyi.cn/xiju/1037407.htm)
+- [孙颖莎回应把桥本帆乃香打哭](http://www.play.hengshemaoyi.cn/kongbu/6598318.htm)
+- [朱玲玲106岁婆婆去世](http://www.movie.hkepx.cn/movie/6145932.htm)
+- [B站因电诈问题被约谈，被指反诈主体责任落实不力、涉诈风险持续外溢，什么情况？诈骗分子是如何实施诈骗的？](http://www.play.hengshemaoyi.cn/kongbu/9139086.htm)
+- [佛山音乐节](http://www.daogukj.com/rlrpcfej/)
+- [梁杰财儿子赴美前仍不知父亲死讯](http://www.movie.hkepx.cn/xiju/0327873.htm)
+- [如果我用一个月的时间从厦门出发徒步走到喀什，那我的身体素质是什么水平？](http://www.movie.hkepx.cn/xiju/2370310.htm)
+- [其实冷冻也可以杀菌为什么大家都在喝高温杀菌的水，很少有人喝冷冻杀菌的水？](http://www.play.hengshemaoyi.cn/xiju/3198994.htm)
+- [如何看待演员胡军儿子胡皓康选择不进娱乐圈，而是想当战斗机飞行员的梦想？](http://www.daogukj.com/1151497)
+- [人血白蛋白能增强免疫力？假的](http://www.movie.hkepx.cn/xiju/3375315.htm)
+- [狂徒末路](http://www.daogukj.com/mzvmtnbb/)
+- [尸潮将至｜《喋血复仇2》首曝PV](http://www.play.hengshemaoyi.cn/kongbu/8876900.htm)
+- [华为MateX8镜头下的珠海航展高光](http://www.daogukj.com/oalgvxno/)
+- [如何看待欧陆风云5制作人公开嘲讽还在玩欧陆风云4的玩家是因为没钱？](http://www.daogukj.com/3022882)
+- [2026年中央经济工作会议释放了哪些与普通人生活密切相关的政策信号？](http://www.daogukj.com/1257732)
+- [张本美和：世界第三与自身实力不符](http://www.daogukj.com/swfyejft/)
+- [《无礼治无理》1-4合集【AI月月抢位赛】](http://www.play.hengshemaoyi.cn/kongbu/8291517.htm)
+- [暴雪大暴雪 大范围雨雪冰冻来袭](http://www.movie.hkepx.cn/movie/5720053.htm)
+- [直击多地降雪](http://www.movie.hkepx.cn/xiju/4451738.htm)
+- [舟山马拉松选手「喷水哥」因不文明行为被禁赛两年，如何看待马拉松赛事中的跑者文明与体育精神？](http://www.movie.hkepx.cn/xiju/8030216.htm)
+- [金价60多年来罕见大跌](http://www.daogukj.com/faxbfjmv/)
+- [定调2027 中国经济这样干](http://www.play.hengshemaoyi.cn/kongbu/4650602.htm)
+- [王楚钦4比1击败邱党晋级四强](http://www.movie.hkepx.cn/movie/4952543.htm)
+- [为什么年轻人都挤破头皮去大厂当螺丝钉，而不是去中小企业全面锻炼自己的能力?](http://www.movie.hkepx.cn/movie/3155966.htm)
+- [网友喊话茶百道下架苹果糖，称苹果糖工艺繁琐却不给员工加薪，你觉得这算不算品牌跟风营销翻车了？](http://www.movie.hkepx.cn/xiju/6207511.htm)
+- [《崩坏：星穹铁道》无名太空狂想：「开拓者•终末」](http://www.daogukj.com/4160220)
+- [《白银之城》角色PV - 灰姑娘：灰烬的童话](http://www.play.hengshemaoyi.cn/xiju/1645599.htm)
+- [怎么看《西游记》金鱼精灵感大王吃童男童女，背后是观音授权的？](http://www.movie.hkepx.cn/xiju/3921462.htm)
+- [四级翻译 全程瞎写](http://www.play.hengshemaoyi.cn/kongbu/5960777.htm)
+- [你是我带过最差的一届……](http://www.daogukj.com/7980452)
 
 </details>
 
 ## 原始来源
 
-- [网友称家人服用靶向药后将尿液收集作农家肥，家中孩子长期食用施肥蔬菜，会影响食品安全吗？](https://www.zhihu.com/question/2114009969280540679)
+- [英伟达复产 RTX3070Ti 显卡仅限中国大陆销售，该卡值得消费者入手吗？](https://www.zhihu.com/question/2114406861415903784)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 2126bf7262fed53a9950 -->
+<!-- content-fingerprint: 5a0bbe9b3bdb104ce89c -->
