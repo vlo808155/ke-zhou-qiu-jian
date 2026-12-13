@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 怎么看GPT 6.3 Astra终于不再「不等于」「不意味着」，官方甚至接受部分指标下降来修这个问题？
+# 如何评价OpenAI刚刚发布证明拓展黎曼、ABC、Schanuel 猜想，以及算术张量几何新分支？
 
-> 来源：知乎热榜 · 排名：第 11 位 · 热度：123 万热度 · 分类：问答 · 更新：2026-12-12T16:23:44+08:00
+> 来源：知乎热榜 · 排名：第 11 位 · 热度：86 万热度 · 分类：问答 · 更新：2026-12-13T08:25:06+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“怎么看GPT 6.3 Astra终于不再「不等于」「不意味着」，官方甚至接受部分指标下降来修这个问题？”位列第 11 位，公开热度指标为 123 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“如何评价OpenAI刚刚发布证明拓展黎曼、ABC、Schanuel 猜想，以及算术张量几何新分支？”位列第 11 位，公开热度指标为 86 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：这次 GPT-6.3 Astra 修复了这种喜欢自行树立靶子再反驳的防御性回答。更有意思的是，OpenAI 官方模型卡显示，从 GPT-6 到 GPT-6.3，表达不确定性的得分从 91.2 降到了 78.1，说明假设和提出澄清问题的得分也从 91.0 降到了 76.9。 官方甚至承认，部分评测的标准答案正在奖励 AI 无益的不作为。 如何看待这种变化？大模型此前是否过度追求了行为规范，反而牺牲了用户体验？
+来源公开摘要显示：我们总共新增了十二篇新手稿。 超趋性（第 382 族）。这一组手稿建立在我们 11 月 24 日公告中的张量的欧几里得几何理论之上。那次公告包含关于算法计算复杂度的结果，包括矩阵乘法、整数乘法和有限傅里叶变换。或许出人意料的是，张量的欧几里得几何发展成了一种算术张量几何理论，而这一理论后来被证明对研究超趋性很有用。 算术张量几何 张量的阿尔尔比较与 Hodge 滤链 单值性与周期之间的代数关系 Schanuel 猜想 阿贝尔簇的 Mumford–Tate 猜想 奇 zeta 值的代数无关性 Leopoldt 猜想与 Gross–Kuz' min 猜想 p
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [我发现了动画中的奇葩细节？](qi-ren-you-tian.md)
-- [霍启山娜然今日大婚](chao-san-mu-si.md)
-- [李佳琦吐槽脆皮捏捏太贵](dui-niu-tan-qin.md)
-- [网红小猴Punch离世 年仅1岁](mang-ren-mo-xiang.md)
+- [这种bug是属于人类的艺术品！把所有人都骗过了的bug？！](qi-ren-you-tian.md)
+- [杨颖一块手表500万](chao-san-mu-si.md)
+- [霍启山娜然婚礼照公布](dui-niu-tan-qin.md)
+- [Anthropic CEO 达里奥称「黄仁勋、扎克伯格不懂 AI」，他们背后的核心分歧是什么？](mang-ren-mo-xiang.md)
 
 ## 站内推荐
 
-- [电影《狂徒末路》剧组违规调用警力](https://github.com/vlo808155/hua-she-tian-zu/blob/main/san-xin-er-yi.md)
-- [如何看待电影《狂徒末路》伪造公章、违规调用警力，公安部新闻传媒中心严正声明？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wen-ji-qi-wu.md)
-- [英伟达复产 RTX3070Ti 显卡仅限中国大陆销售，该卡值得消费者入手吗？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/nan-yuan-bei-zhe.md)
-- [凡人修仙传动漫204集观众满意吗？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zao-bi-tou-guang.md)
-- [你是我带过最差的一届……](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/gao-zhan-yuan-zhu.md)
+- [塞尔维亚全国哀悼三天](https://github.com/vlo808155/hua-she-tian-zu/blob/main/san-xin-er-yi.md)
+- [如何看待华为昇腾UBL128与某竞品（疑似为英伟达NVL72）的推理效率差距？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wen-ji-qi-wu.md)
+- [匡威等帆布鞋头部品牌营收暴跌，为什么曾经人手一双的帆布鞋不香了？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/nan-yuan-bei-zhe.md)
+- [在这个小镇上，每个人都玩战争雷霆......](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zao-bi-tou-guang.md)
+- [王楚钦孙颖莎颁奖笑料不断](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/gao-zhan-yuan-zhu.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [金价60多年来罕见大跌](http://www.movie.hkepx.cn/xiju/5724796.htm)
-- [李佳琦吐槽脆皮捏捏太贵](http://www.play.hengshemaoyi.cn/kongbu/9332705.htm)
-- [王楚然领奖霸气走姿火了](http://www.movie.hkepx.cn/xiju/9704910.htm)
-- [蔚来交出史上最好看的季报反而遭遇股价暴跌，背后原因是什么？](http://www.movie.hkepx.cn/movie/6633099.htm)
-- [舟山马拉松选手「喷水哥」因不文明行为被禁赛两年，如何看待马拉松赛事中的跑者文明与体育精神？](http://www.daogukj.com/qaspagub/)
-- [《崩坏：星穹铁道》无名太空狂想：「开拓者•终末」](http://www.daogukj.com/vbdopqig/)
-- [王楚钦4-1邱党挺进WTT总决赛四强](http://www.daogukj.com/gkqacstr/)
-- [我用10000张卡纸，做星月夜](http://www.play.hengshemaoyi.cn/xiju/9242425.htm)
-- [王楚钦vs邱党](http://www.movie.hkepx.cn/xiju/7400834.htm)
-- [横店还有戏吗](http://www.movie.hkepx.cn/movie/0023586.htm)
-- [如何看待演员胡军儿子胡皓康选择不进娱乐圈，而是想当战斗机飞行员的梦想？](http://www.daogukj.com/qkmfzgih/)
-- [GPT6.3 清明上河图](http://www.movie.hkepx.cn/xiju/3554870.htm)
-- [其实冷冻也可以杀菌为什么大家都在喝高温杀菌的水，很少有人喝冷冻杀菌的水？](http://www.movie.hkepx.cn/movie/3762082.htm)
-- [1000至3000元的羽绒服为啥卡住了](http://www.daogukj.com/pgcqzahm/)
-- [这天气德爷跟贝爷来了也得喊爸爸](http://www.play.hengshemaoyi.cn/xiju/8334427.htm)
-- [朱玲玲106岁婆婆去世](http://www.play.hengshemaoyi.cn/kongbu/1028259.htm)
-- [定调2027 中国经济这样干](http://www.play.hengshemaoyi.cn/kongbu/5026604.htm)
-- [《崩坏：星穹铁道》无名太空狂想：「流萤•末光」](http://www.daogukj.com/5083848)
-- [《白银之城》角色PV - 灰姑娘：灰烬的童话](http://www.play.hengshemaoyi.cn/kongbu/2968366.htm)
-- [中欧论坛讨论「中国冲击」双方各执一词，中欧贸易顺差该如何客观解读？](http://www.movie.hkepx.cn/xiju/6267009.htm)
-- [电影剧组伪造公章违规调用警力](http://www.movie.hkepx.cn/movie/3929349.htm)
-- [Anthropic宣布推迟训练下一代模型6周，为什么这时候选择给竞争对手追赶时间？](http://www.movie.hkepx.cn/xiju/3944087.htm)
-- [在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】](http://www.daogukj.com/5655258)
-- [空军女飞行员带你“御剑”飞行](http://www.daogukj.com/5414627)
-- [付费AI短剧](http://www.play.hengshemaoyi.cn/kongbu/5985910.htm)
-- [《无礼治无理》1-4合集【AI月月抢位赛】](http://www.daogukj.com/4208506)
-- [华为MateX8镜头下的珠海航展高光](http://www.movie.hkepx.cn/movie/7582088.htm)
-- [网友喊话茶百道下架苹果糖，称苹果糖工艺繁琐却不给员工加薪，你觉得这算不算品牌跟风营销翻车了？](http://www.daogukj.com/7752186)
-- [直击多地降雪](http://www.movie.hkepx.cn/xiju/4333023.htm)
-- [孙颖莎说打完桥本有点累](http://www.movie.hkepx.cn/movie/1247606.htm)
-- [河南驻马店下起鹅毛大雪](http://www.movie.hkepx.cn/movie/7511479.htm)
-- [歼16女飞行员回应被称90后女战神](http://www.play.hengshemaoyi.cn/kongbu/6047889.htm)
+- [塞尔维亚炸药厂爆炸瞬间曝光](http://www.movie.hkepx.cn/xiju/5724796.htm)
+- [霍启山娜然婚礼照公布](http://www.play.hengshemaoyi.cn/kongbu/9332705.htm)
+- [霍家三个不同国籍的儿媳同框](http://www.movie.hkepx.cn/xiju/9704910.htm)
+- [武契奇称军工厂爆炸事件存疑](http://www.movie.hkepx.cn/movie/6633099.htm)
+- [考研政治抄材料（2小时速成大题）](http://www.daogukj.com/qaspagub/)
+- [风靡全球的千元“丑鞋”遇到麻烦](http://www.daogukj.com/vbdopqig/)
+- [王楚钦回应与孙颖莎配合默契](http://www.daogukj.com/gkqacstr/)
+- [如何看待电影《狂徒末路》伪造公章、违规调用警力，公安部新闻传媒中心严正声明？](http://www.play.hengshemaoyi.cn/xiju/9242425.htm)
+- [发现大家入冬后的保暖思路好清晰](http://www.movie.hkepx.cn/xiju/7400834.htm)
+- [耿同学举报深大医学院院长造假](http://www.movie.hkepx.cn/movie/0023586.htm)
+- [其实冷冻也可以杀菌为什么大家都在喝高温杀菌的水，很少有人喝冷冻杀菌的水？](http://www.daogukj.com/qkmfzgih/)
+- [19371213 一刻也不敢忘](http://www.movie.hkepx.cn/xiju/3554870.htm)
+- [异 界 处 地](http://www.movie.hkepx.cn/movie/3762082.htm)
+- [WTT香港总决赛混双决赛，孙颖莎/王楚钦3-1林昀儒/郑怡静，首夺总决赛混双冠军，如何评价本场比赛？](http://www.daogukj.com/pgcqzahm/)
+- [“南京大屠杀”正在日本消失](http://www.play.hengshemaoyi.cn/xiju/8334427.htm)
+- [77年杭州建工全员终止劳动合同](http://www.play.hengshemaoyi.cn/kongbu/1028259.htm)
+- [专家解读中央经济工作会议](http://www.play.hengshemaoyi.cn/kongbu/5026604.htm)
+- [我用10000张卡纸，做星月夜](http://www.daogukj.com/5083848)
+- [《猫咪代码解析》](http://www.play.hengshemaoyi.cn/kongbu/2968366.htm)
+- [母猪产后突发胀气，兽医扎针点火针孔喷出火焰，为什么这样处置？有哪些科学依据？](http://www.movie.hkepx.cn/xiju/6267009.htm)
+- [小米SU7被指智驾实线变道撞货车](http://www.movie.hkepx.cn/movie/3929349.htm)
+- [非洲的资源富国，还能越挖越穷？【东非07丨莫桑比克】](http://www.movie.hkepx.cn/xiju/3944087.htm)
+- [大肥鱼适合做女朋友吗？（5）](http://www.daogukj.com/5655258)
+- [花两万买衣服后悔多年突然和解了](http://www.daogukj.com/5414627)
+- [坐飞机带充电宝要求再升级](http://www.play.hengshemaoyi.cn/kongbu/5985910.htm)
+- [作者饿坏了做出来的游戏](http://www.daogukj.com/4208506)
+- [朝鲜官员严厉谴责日本扩军活动](http://www.movie.hkepx.cn/movie/7582088.htm)
+- [国际金价或将创下十多年来最大跌幅](http://www.daogukj.com/7752186)
+- [国际金价或创十多年来最大跌幅](http://www.movie.hkepx.cn/xiju/4333023.htm)
+- [曼城3比3切尔西](http://www.movie.hkepx.cn/movie/1247606.htm)
+- [如何看待一韩国用户因与 Claude 对话时扬言炸Anthropic总部，被FBI 通知韩国警方出动？](http://www.movie.hkepx.cn/movie/7511479.htm)
+- [网上有不少人把 Levent 捧到了和高斯、黎曼等顶级数学家一样的历史地位，如何看待这类观点？](http://www.play.hengshemaoyi.cn/kongbu/6047889.htm)
 - [人血白蛋白能增强免疫力？假的](http://www.movie.hkepx.cn/movie/4507886.htm)
-- [电影《狂徒末路》剧组违规调用警力](http://www.movie.hkepx.cn/movie/4528248.htm)
-- [王楚钦4比1击败邱党晋级四强](http://www.play.hengshemaoyi.cn/xiju/0471860.htm)
-- [B站因电诈问题被约谈，被指反诈主体责任落实不力、涉诈风险持续外溢，什么情况？诈骗分子是如何实施诈骗的？](http://www.daogukj.com/plfvnmnj/)
-- [霍启山娜然今日大婚](http://www.movie.hkepx.cn/xiju/7539806.htm)
-- [辅助生殖进医保 一年多生30万个娃](http://www.daogukj.com/5346308)
-- [你是我带过最差的一届……](http://www.daogukj.com/mwxqddka/)
-- [如何看待欧陆风云5制作人公开嘲讽还在玩欧陆风云4的玩家是因为没钱？](http://www.play.hengshemaoyi.cn/xiju/4058318.htm)
-- [如何看待电影《狂徒末路》伪造公章、违规调用警力，公安部新闻传媒中心严正声明？](http://www.play.hengshemaoyi.cn/xiju/4722727.htm)
-- [泽连斯基与特朗普通话敦促美方援助](http://www.play.hengshemaoyi.cn/kongbu/3811886.htm)
-- [如果我用一个月的时间从厦门出发徒步走到喀什，那我的身体素质是什么水平？](http://www.play.hengshemaoyi.cn/xiju/3487877.htm)
-- [关于对外开放 有个新提法](http://www.movie.hkepx.cn/xiju/8520841.htm)
-- [英伟达复产 RTX3070Ti 显卡仅限中国大陆销售，该卡值得消费者入手吗？](http://www.movie.hkepx.cn/xiju/7769163.htm)
-- [幼儿园要招2岁娃了](http://www.play.hengshemaoyi.cn/xiju/1898374.htm)
-- [孙颖莎桥本帆乃香打出爆分局](http://www.daogukj.com/ictnjmqu/)
-- [揭密梁杰财案顶级律师天团](http://www.movie.hkepx.cn/xiju/2398550.htm)
-- [实拍白内障手术，医生在你的眼球里做了什么？](http://www.play.hengshemaoyi.cn/kongbu/2975593.htm)
-- [中纪委国家监委连打两“虎”](http://www.movie.hkepx.cn/xiju/6233863.htm)
+- [塞尔维亚全国哀悼三天](http://www.movie.hkepx.cn/movie/4528248.htm)
+- [南京！南京！南京！](http://www.play.hengshemaoyi.cn/xiju/0471860.htm)
+- [塞尔维亚军工厂爆炸致超1000人受伤，武契奇称爆炸事件存疑，给国防工业造成沉重打击，哪些信息值得关注？](http://www.daogukj.com/plfvnmnj/)
+- [杨颖一块手表500万](http://www.movie.hkepx.cn/xiju/7539806.htm)
+- [【独家】《凡人修仙传之慕兰之战》第28集【总第204集】](http://www.daogukj.com/5346308)
+- [王楚钦孙颖莎颁奖笑料不断](http://www.daogukj.com/mwxqddka/)
+- [霍启山娜然大婚](http://www.play.hengshemaoyi.cn/xiju/4058318.htm)
+- [如何看待华为昇腾UBL128与某竞品（疑似为英伟达NVL72）的推理效率差距？](http://www.play.hengshemaoyi.cn/xiju/4722727.htm)
+- [AI影视能快速产出低成本短剧，长期来看，是拉低观众审美，还是给小众创作者更低门槛的创作机会？](http://www.play.hengshemaoyi.cn/kongbu/3811886.htm)
+- [最近为什么很多博主开始考古《还珠格格》和《情深深雨蒙蒙》了？](http://www.play.hengshemaoyi.cn/xiju/3487877.htm)
+- [【音乐剧】"我们早就是共犯了啊"|刻绫同人](http://www.movie.hkepx.cn/xiju/8520841.htm)
+- [匡威等帆布鞋头部品牌营收暴跌，为什么曾经人手一双的帆布鞋不香了？](http://www.movie.hkepx.cn/xiju/7769163.htm)
+- [女副部卢小青被查](http://www.play.hengshemaoyi.cn/xiju/1898374.htm)
+- [塞尔维亚爆炸已超1000人受伤](http://www.daogukj.com/ictnjmqu/)
+- [怎么看小米正式推出 MiMiMo，小米首个 Loop 模型架构？](http://www.movie.hkepx.cn/xiju/2398550.htm)
+- [我逃离了全世界最恐怖的监狱](http://www.play.hengshemaoyi.cn/kongbu/2975593.htm)
+- [重庆市委：坚决拥护党中央决定](http://www.movie.hkepx.cn/xiju/6233863.htm)
 
 </details>
 
 ## 原始来源
 
-- [怎么看GPT 6.3 Astra终于不再「不等于」「不意味着」，官方甚至接受部分指标下降来修这个问题？](https://www.zhihu.com/question/2114996282133582403)
+- [如何评价OpenAI刚刚发布证明拓展黎曼、ABC、Schanuel 猜想，以及算术张量几何新分支？](https://www.zhihu.com/question/2115273409206694942)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: eea691988c351534c2ee -->
+<!-- content-fingerprint: 846aa33baaa1eccf1bb8 -->

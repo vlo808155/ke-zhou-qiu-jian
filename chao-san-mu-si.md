@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 霍启山娜然今日大婚
+# 杨颖一块手表500万
 
-> 来源：百度热搜 · 排名：第 11 位 · 热度：6762660 · 分类：热议 · 更新：2026-12-12T16:23:44+08:00
+> 来源：微博热搜 · 排名：第 12 位 · 热度：117142 · 分类：艺人 · 更新：2026-12-13T08:25:06+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“霍启山娜然今日大婚”位列第 11 位，公开热度指标为 6762660，榜单分类为“热议”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据微博热搜当前公开榜单，“杨颖一块手表500万”位列第 12 位，公开热度指标为 117142，榜单分类为“艺人”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：12月12日，霍启山与娜然在香港君悦酒店举行大婚，婚宴以私人方式举行，全程谢绝媒体采访及拍照。此前网上已曝光二人喜帖。从被曝恋情到结婚，两人始终未作回应。
+微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯` `热议`
+`微博热搜` `实时热搜` `热点资讯` `艺人`
 
 ## 相关热点
 
-- [李佳琦吐槽脆皮捏捏太贵](dui-niu-tan-qin.md)
-- [网红小猴Punch离世 年仅1岁](mang-ren-mo-xiang.md)
-- [其实冷冻也可以杀菌为什么大家都在喝高温杀菌的水，很少有人喝冷冻杀菌的水？](yuan-mu-qiu-yu.md)
-- [尸潮将至｜《喋血复仇2》首曝PV](sha-ji-qu-luan.md)
+- [霍启山娜然婚礼照公布](dui-niu-tan-qin.md)
+- [Anthropic CEO 达里奥称「黄仁勋、扎克伯格不懂 AI」，他们背后的核心分歧是什么？](mang-ren-mo-xiang.md)
+- [异 界 处 地](yuan-mu-qiu-yu.md)
+- [霍启山娜然婚礼港姐团建](sha-ji-qu-luan.md)
 
 ## 站内推荐
 
-- [《白银之城》角色PV - 灰姑娘：灰烬的童话](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wu-gu-feng-deng.md)
-- [朱珠回应“斑秃富太”外貌争议](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/po-fu-chen-zhou.md)
-- [直击多地降雪](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ye-gong-hao-long.md)
-- [横店还有戏吗](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/cheng-men-li-xue.md)
-- [梁杰财儿子赴美前仍不知父亲死讯](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yun-chou-wei-wo.md)
+- [《猫咪代码解析》](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wu-gu-feng-deng.md)
+- [小狼舔铁管舌头被冻住](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/po-fu-chen-zhou.md)
+- [国际金价或创十多年来最大跌幅](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ye-gong-hao-long.md)
+- [耿同学举报深大医学院院长造假](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/cheng-men-li-xue.md)
+- [霍启刚致辞郭晶晶帮拿酒杯](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yun-chou-wei-wo.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [中纪委国家监委连打两“虎”](http://www.daogukj.com/4141941)
-- [马嘉祺宋亚轩身高差](http://www.play.hengshemaoyi.cn/kongbu/1560184.htm)
-- [朱珠回应“斑秃富太”外貌争议](http://www.movie.hkepx.cn/xiju/6168121.htm)
-- [李佳琦吐槽脆皮捏捏太贵](http://www.play.hengshemaoyi.cn/xiju/9169559.htm)
-- [如何造假一件国宝？](http://www.movie.hkepx.cn/xiju/3455382.htm)
-- [凡人修仙传动漫204集观众满意吗？](http://www.daogukj.com/7265089)
-- [付费AI短剧](http://www.daogukj.com/3085948)
-- [霍启山娜然婚礼酒会](http://www.play.hengshemaoyi.cn/xiju/9041824.htm)
-- [网红小猴Punch离世 年仅1岁](http://www.daogukj.com/jtbnzsng/)
-- [关于对外开放 有个新提法](http://www.play.hengshemaoyi.cn/kongbu/1753405.htm)
-- [尸潮将至｜《喋血复仇2》首曝PV](http://www.movie.hkepx.cn/xiju/3032776.htm)
-- [四级翻译 全程瞎写](http://www.daogukj.com/5882217)
-- [揭密梁杰财案顶级律师天团](http://www.play.hengshemaoyi.cn/kongbu/5165566.htm)
-- [网友喊话茶百道下架苹果糖，称苹果糖工艺繁琐却不给员工加薪，你觉得这算不算品牌跟风营销翻车了？](http://www.daogukj.com/0190432)
-- [朱玲玲106岁婆婆去世](http://www.movie.hkepx.cn/xiju/9120157.htm)
-- [《崩坏：星穹铁道》无名底片PV：「终点站：第1场」](http://www.daogukj.com/nzmqevzx/)
-- [其实冷冻也可以杀菌为什么大家都在喝高温杀菌的水，很少有人喝冷冻杀菌的水？](http://www.daogukj.com/qnzjxpsz/)
-- [GPT6.3 清明上河图](http://www.daogukj.com/7347029)
-- [孙颖莎回应把桥本帆乃香打哭](http://www.play.hengshemaoyi.cn/kongbu/6788785.htm)
-- [黄景瑜听王楚然唱歌表情](http://www.movie.hkepx.cn/movie/1119983.htm)
-- [张本美和：世界第三与自身实力不符](http://www.movie.hkepx.cn/xiju/8115054.htm)
-- [近十年真爆剧仅15部](http://www.play.hengshemaoyi.cn/kongbu/0135100.htm)
-- [实拍白内障手术，医生在你的眼球里做了什么？](http://www.play.hengshemaoyi.cn/kongbu/9341366.htm)
-- [这天气德爷跟贝爷来了也得喊爸爸](http://www.daogukj.com/2641155)
-- [我用10000张卡纸，做星月夜](http://www.movie.hkepx.cn/movie/4750298.htm)
-- [佛山音乐节](http://www.play.hengshemaoyi.cn/xiju/7971458.htm)
-- [【独家】《凡人修仙传之慕兰之战》第28集【总第204集】](http://www.play.hengshemaoyi.cn/kongbu/4213825.htm)
-- [四级翻译](http://www.daogukj.com/3850819)
-- [定调2027 中国经济这样干](http://www.movie.hkepx.cn/xiju/8710542.htm)
-- [如果我用一个月的时间从厦门出发徒步走到喀什，那我的身体素质是什么水平？](http://www.play.hengshemaoyi.cn/xiju/9114846.htm)
-- [舟山马拉松选手「喷水哥」因不文明行为被禁赛两年，如何看待马拉松赛事中的跑者文明与体育精神？](http://www.daogukj.com/9307696)
-- [Anthropic宣布推迟训练下一代模型6周，为什么这时候选择给竞争对手追赶时间？](http://www.play.hengshemaoyi.cn/kongbu/1696992.htm)
-- [孙颖莎说打完桥本有点累](http://www.play.hengshemaoyi.cn/kongbu/8017057.htm)
-- [《崩坏：星穹铁道》无名太空狂想：「流萤•末光」](http://www.movie.hkepx.cn/xiju/1094677.htm)
-- [2026年中央经济工作会议释放了哪些与普通人生活密切相关的政策信号？](http://www.movie.hkepx.cn/movie/2883011.htm)
-- [华为MateX8镜头下的珠海航展高光](http://www.play.hengshemaoyi.cn/xiju/7364308.htm)
-- [四级答案](http://www.movie.hkepx.cn/xiju/0265151.htm)
-- [歼-15T机翼折起来里面管线怎么办](http://www.play.hengshemaoyi.cn/xiju/4656677.htm)
-- [“滴滴代孝”120元/小时 创业者发声](http://www.movie.hkepx.cn/movie/6584812.htm)
-- [泽连斯基与特朗普通话敦促美方援助](http://www.play.hengshemaoyi.cn/kongbu/4126437.htm)
-- [幼儿园要招2岁娃了](http://www.daogukj.com/6360237)
-- [人血白蛋白能增强免疫力？不实](http://www.daogukj.com/7781714)
-- [梁杰财儿子赴美前仍不知父亲死讯](http://www.movie.hkepx.cn/xiju/0430082.htm)
-- [孙颖莎4-1桥本帆乃香晋级女单四强](http://www.movie.hkepx.cn/movie/1491579.htm)
-- [王楚钦4比1击败邱党晋级四强](http://www.play.hengshemaoyi.cn/kongbu/7929319.htm)
-- [王楚钦4-1邱党挺进WTT总决赛四强](http://www.movie.hkepx.cn/movie/3946221.htm)
-- [如何看待欧陆风云5制作人公开嘲讽还在玩欧陆风云4的玩家是因为没钱？](http://www.play.hengshemaoyi.cn/xiju/2647079.htm)
-- [当你穿进老钱班41](http://www.movie.hkepx.cn/xiju/7034358.htm)
-- [国家医保局：已追回医保基金312亿](http://www.movie.hkepx.cn/xiju/0218818.htm)
-- [情书](http://www.daogukj.com/nlksxqaw/)
+- [重庆市委：坚决拥护党中央决定](http://www.daogukj.com/4141941)
+- [马斯克出庭与前女友争儿子抚养权](http://www.play.hengshemaoyi.cn/kongbu/1560184.htm)
+- [小狼舔铁管舌头被冻住](http://www.movie.hkepx.cn/xiju/6168121.htm)
+- [霍启山娜然婚礼照公布](http://www.play.hengshemaoyi.cn/xiju/9169559.htm)
+- [在B站就能玩到的搜打撤，点击即玩！【B站AI创造公开赛】](http://www.movie.hkepx.cn/xiju/3455382.htm)
+- [在这个小镇上，每个人都玩战争雷霆......](http://www.daogukj.com/7265089)
+- [坐飞机带充电宝要求再升级](http://www.daogukj.com/3085948)
+- [霍启山娜然接吻霍启刚郭晶晶表情](http://www.play.hengshemaoyi.cn/xiju/9041824.htm)
+- [Anthropic CEO 达里奥称「黄仁勋、扎克伯格不懂 AI」，他们背后的核心分歧是什么？](http://www.daogukj.com/jtbnzsng/)
+- [【音乐剧】"我们早就是共犯了啊"|刻绫同人](http://www.play.hengshemaoyi.cn/kongbu/1753405.htm)
+- [霍启山娜然婚礼港姐团建](http://www.movie.hkepx.cn/xiju/3032776.htm)
+- [假如你一天只需要睡1分钟，会怎样？](http://www.daogukj.com/5882217)
+- [怎么看小米正式推出 MiMiMo，小米首个 Loop 模型架构？](http://www.play.hengshemaoyi.cn/kongbu/5165566.htm)
+- [国际金价或将创下十多年来最大跌幅](http://www.daogukj.com/0190432)
+- [77年杭州建工全员终止劳动合同](http://www.movie.hkepx.cn/xiju/9120157.htm)
+- [女子夜间打捞地沟油 当地回应](http://www.daogukj.com/nzmqevzx/)
+- [异 界 处 地](http://www.daogukj.com/qnzjxpsz/)
+- [19371213 一刻也不敢忘](http://www.daogukj.com/7347029)
+- [王一博排位赛破个人纪录](http://www.play.hengshemaoyi.cn/kongbu/6788785.htm)
+- [充电宝 新国标](http://www.movie.hkepx.cn/movie/1119983.htm)
+- [十年真爆剧没有现偶](http://www.movie.hkepx.cn/xiju/8115054.htm)
+- [国家公祭日](http://www.play.hengshemaoyi.cn/kongbu/0135100.htm)
+- [我逃离了全世界最恐怖的监狱](http://www.play.hengshemaoyi.cn/kongbu/9341366.htm)
+- [“南京大屠杀”正在日本消失](http://www.daogukj.com/2641155)
+- [如何看待电影《狂徒末路》伪造公章、违规调用警力，公安部新闻传媒中心严正声明？](http://www.movie.hkepx.cn/movie/4750298.htm)
+- [媒体：日本抹不掉侵略历史罪状](http://www.play.hengshemaoyi.cn/xiju/7971458.htm)
+- [如何看待华为今年营收有望首次突破万亿元，为何这几年华为发展如此迅速?](http://www.play.hengshemaoyi.cn/kongbu/4213825.htm)
+- [李家超现身霍启山婚礼酒会](http://www.daogukj.com/3850819)
+- [专家解读中央经济工作会议](http://www.movie.hkepx.cn/xiju/8710542.htm)
+- [最近为什么很多博主开始考古《还珠格格》和《情深深雨蒙蒙》了？](http://www.play.hengshemaoyi.cn/xiju/9114846.htm)
+- [考研政治抄材料（2小时速成大题）](http://www.daogukj.com/9307696)
+- [非洲的资源富国，还能越挖越穷？【东非07丨莫桑比克】](http://www.play.hengshemaoyi.cn/kongbu/1696992.htm)
+- [曼城3比3切尔西](http://www.play.hengshemaoyi.cn/kongbu/8017057.htm)
+- [我用10000张卡纸，做星月夜](http://www.movie.hkepx.cn/xiju/1094677.htm)
+- [内塔尼亚胡下台！还存在政治复活的风险嘛？](http://www.movie.hkepx.cn/movie/2883011.htm)
+- [朝鲜官员严厉谴责日本扩军活动](http://www.play.hengshemaoyi.cn/xiju/7364308.htm)
+- [韩剧一到冬天就神剧不断](http://www.movie.hkepx.cn/xiju/0265151.htm)
+- [如何看待2026最新自然指数排名，吉林大学位列全球第15？这个榜单的含金量到底如何？](http://www.play.hengshemaoyi.cn/xiju/4656677.htm)
+- [杭州两人一顿35元的老年食堂将停业](http://www.movie.hkepx.cn/movie/6584812.htm)
+- [AI影视能快速产出低成本短剧，长期来看，是拉低观众审美，还是给小众创作者更低门槛的创作机会？](http://www.play.hengshemaoyi.cn/kongbu/4126437.htm)
+- [女副部卢小青被查](http://www.daogukj.com/6360237)
+- [铁路畅行积分不会12月31日统一清零](http://www.daogukj.com/7781714)
+- [霍启刚致辞郭晶晶帮拿酒杯](http://www.movie.hkepx.cn/xiju/0430082.htm)
+- [手机店老板为何不建议买新千元机](http://www.movie.hkepx.cn/movie/1491579.htm)
+- [南京！南京！南京！](http://www.play.hengshemaoyi.cn/kongbu/7929319.htm)
+- [王楚钦回应与孙颖莎配合默契](http://www.movie.hkepx.cn/movie/3946221.htm)
+- [霍启山娜然大婚](http://www.play.hengshemaoyi.cn/xiju/2647079.htm)
+- [“儿子去世孙子疑非亲生”事件进展](http://www.movie.hkepx.cn/xiju/7034358.htm)
+- [南京大屠杀](http://www.movie.hkepx.cn/xiju/0218818.htm)
+- [我发现了动画中的奇葩细节？](http://www.daogukj.com/nlksxqaw/)
 
 </details>
 
 ## 原始来源
 
-- [霍启山娜然今日大婚](https://www.baidu.com/s?wd=%E9%9C%8D%E5%90%AF%E5%B1%B1%E5%A8%9C%E7%84%B6%E4%BB%8A%E6%97%A5%E5%A4%A7%E5%A9%9A&sa=fyb_news&rsv_dl=fyb_news)
+- [杨颖一块手表500万](https://s.weibo.com/weibo?q=%E6%9D%A8%E9%A2%96%E4%B8%80%E5%9D%97%E6%89%8B%E8%A1%A8500%E4%B8%87)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: cb22f419ca7a00fcd7d6 -->
+<!-- content-fingerprint: 528c80cfcdcc8871bc5f -->
