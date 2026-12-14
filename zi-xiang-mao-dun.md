@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 2026的哪个瞬间，让你重新认识了世界，重新认识了自己？
+# 甘肃会宁地震已致62人遇难
 
-> 来源：知乎热榜 · 排名：第 10 位 · 热度：178 万热度 · 分类：问答 · 更新：2026-12-14T12:43:49+08:00
+> 来源：今日头条热榜 · 排名：第 10 位 · 热度：29763612 · 分类：热门事件 · 更新：2026-12-15T05:43:38+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“2026的哪个瞬间，让你重新认识了世界，重新认识了自己？”位列第 10 位，公开热度指标为 178 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据今日头条热榜当前公开榜单，“甘肃会宁地震已致62人遇难”位列第 10 位，公开热度指标为 29763612，榜单分类为“热门事件”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：这一年，AI 以前所未有的速度改变着世界，但当技术越来越强，我们反而一次次重新看见了「人」。 当一切都在加速，有人开始倡议「慢科研」； 当越来越多人向AI倾诉，我们重新讨论什么才算陪伴； 当创作门槛降低，我们也重新追问：什么是创造？那些不完美，却只属于人的部分，为什么依然珍贵？ 因为当 AI 能做的事越来越多，我们也开始重新思考：人的感受、选择、缺点和创造力，究竟意味着什么？ 剑桥词典也将 human（人） 选为年度词，释义是「具有人所拥有的品质、缺点和情感的」，以区别于机器等。它记录了这个时代对「何以为人」的重新关注。 知乎 2026 年度之问：202
+今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`知乎热榜` `实时热搜` `热点资讯` `问答`
+`今日头条热榜` `实时热搜` `热点资讯` `热门事件`
 
 ## 相关热点
 
-- [我体验了美国华人警察的一天！随时准备清空弹夹？](bei-gong-she-ying.md)
-- [向飞机扔硬币？是祸不是福](jing-gong-zhi-niao.md)
-- [曝霍启山娜然伴手礼75块](hu-jia-hu-wei.md)
-- [如何看待福建漳州要求农村白事聚餐提前5个工作日报备，后因「无法预知死亡时间」引发争议并删除文章？](yu-mu-hun-zhu.md)
+- [如何看待饶议科学重新解封，并发表隐形文字？](bei-gong-she-ying.md)
+- [【勾指起誓】当我把同一套提示词分别交给gpt和claude做动画，谁更胜一筹？](jing-gong-zhi-niao.md)
+- [“铁路畅行积分12月31日清零”不实](hu-jia-hu-wei.md)
+- [郭晶晶在霍家的家庭地位有多高](yu-mu-hun-zhu.md)
 
 ## 站内推荐
 
-- [甘肃宁夏各预拨2000万应对抗震救灾](https://github.com/vlo808155/hua-she-tian-zu/blob/main/chun-nuan-hua-kai.md)
-- [如何看 MiniMax 订阅接入并推荐 DeepSeek，搭配 M4 可降低 72% 的成本？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-zi-qian-jin.md)
-- [8旬老人被震醒雪地光脚喊醒儿子](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mang-ren-mo-xiang.md)
-- [贾跃亭造车12年交付不足20辆车](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/chi-zhi-yi-heng.md)
-- [白银之城开服](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xu-xu-ru-sheng.md)
+- [财政部：明年适当提高养老金](https://github.com/vlo808155/hua-she-tian-zu/blob/main/chun-nuan-hua-kai.md)
+- [比亚迪全员缴纳五险一金意味着什么](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-zi-qian-jin.md)
+- [男子便秘5年猛吃香蕉西瓜反而加重](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mang-ren-mo-xiang.md)
+- [抛妻弃子30年老人失能后起诉子女](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/chi-zhi-yi-heng.md)
+- [如果歼10 真的击落了阵风，为什么法国达索股价创新高，成飞反而跌回 57 之前？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xu-xu-ru-sheng.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [甘肃地震救援最新情况](http://www.movie.hkepx.cn/movie/6811296.htm)
-- [救援者反被遇难家属告上法庭，4.21秦岭徒步穿越事件](http://www.play.hengshemaoyi.cn/xiju/3874824.htm)
-- [甘肃会宁5.8级地震已致39人遇难，目前救援进展如何？还有哪些信息值得关注？](http://www.movie.hkepx.cn/movie/3422828.htm)
-- [为什么叫G20却有21个成员](http://www.daogukj.com/ydwohxdl/)
-- [画家李晨切土豆插画被质疑用 AI 创作，写实画风遭误认，手绘创作者该如何自证？](http://www.movie.hkepx.cn/xiju/2720207.htm)
-- [直击甘肃会宁5.8级地震救援](http://www.movie.hkepx.cn/movie/8905156.htm)
-- [90后创始人凌晨潜逃机场被抓](http://www.play.hengshemaoyi.cn/kongbu/4650184.htm)
-- [为什么本科生明明没接受过论文写作训练，却被要求写论文？](http://www.movie.hkepx.cn/movie/6751227.htm)
-- [李在明抵美和夫人牵手下飞机](http://www.play.hengshemaoyi.cn/xiju/9709821.htm)
-- [中国地震局局长赴甘肃会宁震区](http://www.play.hengshemaoyi.cn/xiju/9998507.htm)
-- [如何看待比亚迪在丰田全球公开竞标中，正式获得丰田零部件订单？](http://www.movie.hkepx.cn/movie/6134002.htm)
-- [如何看 MiniMax 订阅接入并推荐 DeepSeek，搭配 M4 可降低 72% 的成本？](http://www.movie.hkepx.cn/xiju/5097281.htm)
-- [家长群里一句精神疾病致孩子被迫休学](http://www.movie.hkepx.cn/xiju/1723334.htm)
-- [《白银之城》公测PV | 破幕时刻](http://www.daogukj.com/8560862)
-- [自用](http://www.movie.hkepx.cn/movie/0534103.htm)
-- [12年花掉近 40 亿美元，贾跃亭宣布不再造车，转攻具身机器人，造车为何做不下去了？新赛道优势有多大？](http://www.daogukj.com/egppjxgx/)
-- [冯骥称GPT-6.3强到惨绝人寰，建议用AI节省的时间休息玩乐，未来将稀缺前沿模型，怎样看待他的观点？](http://www.daogukj.com/kdnhmkcj/)
-- [奥迪A6L为什么卖不动了](http://www.daogukj.com/khgfsqiu/)
-- [马刺胜快船 文班狂轰46分加时独揽8分](http://www.movie.hkepx.cn/xiju/9522986.htm)
-- [赛博朋克：大卫，你太依赖“使俺胃舒坦”了](http://www.daogukj.com/sygihuae/)
-- [Justin Bieber《库奇玛齐以给给，废废已废废》](http://www.daogukj.com/sucemorm/)
-- [深圳恒大首轮债权清偿率仅 0.027% ，欠 1 万还 2.7 元，对普通债权人意味着什么？](http://www.movie.hkepx.cn/xiju/6593136.htm)
-- [骆驼祥子早餐是油条豆浆，为什么很多老人说他们八十年代才第一次吃上豆浆油条？](http://www.daogukj.com/pencausq/)
-- [杭州下雪了](http://www.play.hengshemaoyi.cn/kongbu/7286865.htm)
-- [高市早苗带着“投名状”赴美](http://www.daogukj.com/2517745)
-- [如何看待福建漳州要求农村白事聚餐提前5个工作日报备，后因「无法预知死亡时间」引发争议并删除文章？](http://www.play.hengshemaoyi.cn/xiju/7099374.htm)
-- [为什么三国后期人才凋零？](http://www.movie.hkepx.cn/xiju/5387412.htm)
-- [云初令](http://www.movie.hkepx.cn/movie/2763004.htm)
-- [“福尔摩斯”会不会请神上身？【小约翰】](http://www.movie.hkepx.cn/xiju/8265001.htm)
-- [悟空：我留下的证据](http://www.daogukj.com/pbivxwuy/)
-- [央视曝光后苏州连夜核查处置](http://www.daogukj.com/msnbkunl/)
-- [东北三省为何能成为低物价的天堂?](http://www.play.hengshemaoyi.cn/xiju/7672549.htm)
-- [我体验了美国华人警察的一天！随时准备清空弹夹？](http://www.movie.hkepx.cn/movie/3294285.htm)
-- [高市早苗访美无红毯无高官接机](http://www.play.hengshemaoyi.cn/xiju/6588219.htm)
-- [甘肃雪中救出地震被困人员](http://www.daogukj.com/7751528)
-- [70秒看懂G20峰会是个什么会](http://www.movie.hkepx.cn/xiju/5949359.htm)
-- [习近平对甘肃5.8级地震作重要指示](http://www.movie.hkepx.cn/movie/9383605.htm)
-- [甘肃地震亲历者说吓得心脏快跳出来](http://www.daogukj.com/0705031)
-- [PEL刺激杯单挑王名单](http://www.play.hengshemaoyi.cn/xiju/5146269.htm)
-- [甘肃省委书记省长赶赴震区](http://www.daogukj.com/iaxbxgkd/)
-- [茶百道的苹果糖为何惹众怒](http://www.play.hengshemaoyi.cn/kongbu/4178422.htm)
-- [新三国up锐评楚汉传奇32：怎么全是新三国镜头？](http://www.play.hengshemaoyi.cn/kongbu/4736622.htm)
-- [中美元首将历史性实现年内四次会晤](http://www.play.hengshemaoyi.cn/kongbu/1310456.htm)
-- [全球经济治理的中国答卷](http://www.movie.hkepx.cn/xiju/9594303.htm)
-- [「战神」轰-6K 挂载鹰击-21 导弹亮相珠海航展，作战能力上有哪些改变？](http://www.daogukj.com/3727264)
-- [午评：三大指数集体冲高回落](http://www.movie.hkepx.cn/movie/8918029.htm)
-- [甘肃会宁地震已致甘肃6380间房屋倒损](http://www.daogukj.com/5225618)
-- [贾跃亭：辜负了大家的信任 我认错](http://www.daogukj.com/7483927)
-- [特朗普发文欢迎后补充专机抵达画面](http://www.daogukj.com/hmowpwmp/)
-- [曝霍启山娜然伴手礼75块](http://www.movie.hkepx.cn/movie/8474409.htm)
+- [提高养老金 向待遇较低群体倾斜](http://www.movie.hkepx.cn/movie/6811296.htm)
+- [我求你们都去吃水煮蛋](http://www.play.hengshemaoyi.cn/xiju/3874824.htm)
+- [南京4人被查](http://www.movie.hkepx.cn/movie/3422828.htm)
+- [冬季建议多吃这10种时令食物](http://www.daogukj.com/ydwohxdl/)
+- [悟空：我留下的证据【AI全民制作人】](http://www.movie.hkepx.cn/xiju/2720207.htm)
+- [【速凌宇宙大结局上】最终决战开启！暗星燃料计划浮出水面！凌霄近战模式！黑狼开启极限超载！](http://www.movie.hkepx.cn/movie/8905156.htm)
+- [老人在咖啡店无消费占座，摔倒骨折索赔 15 万被法院驳回，这个判决结果的依据是啥？商家应该赔钱吗？](http://www.play.hengshemaoyi.cn/kongbu/4650184.htm)
+- [中美大模型差距又拉开了](http://www.movie.hkepx.cn/movie/6751227.htm)
+- [谁不想工作一天急头白脸吃一碗美味盒饭呢](http://www.play.hengshemaoyi.cn/xiju/9709821.htm)
+- [我的乐队不可能那么二次元！【AI全民制作人】](http://www.play.hengshemaoyi.cn/xiju/9998507.htm)
+- [如何评价 Deepseek V4.1-Flash-1214？](http://www.movie.hkepx.cn/movie/6134002.htm)
+- [比亚迪全员缴纳五险一金意味着什么](http://www.movie.hkepx.cn/xiju/5097281.htm)
+- [李嘉欣全程低头没看何超琼](http://www.movie.hkepx.cn/xiju/1723334.htm)
+- [怎样看待浙大博士生孙俊涵宣布彻底解决JEPA难题，将开源全新多模态AI架构？如果属实意味着什么？](http://www.daogukj.com/8560862)
+- [调整消费税](http://www.movie.hkepx.cn/movie/0534103.htm)
+- [航拍甘肃震区 救援车辆点亮前行的路](http://www.daogukj.com/egppjxgx/)
+- [山姆399元的抗炎三件套火了](http://www.daogukj.com/kdnhmkcj/)
+- [自首无效](http://www.daogukj.com/khgfsqiu/)
+- [白银之城的生意有多黑暗？深度剧情解析](http://www.movie.hkepx.cn/xiju/9522986.htm)
+- [中央经济工作会议将就业优先政策提到新高度，整治外包乱象能托住打工人饭碗吗？](http://www.daogukj.com/sygihuae/)
+- [甲亢哥喜欢中国不是你们想的那样](http://www.daogukj.com/sucemorm/)
+- [“苹果糖 一步臭棋”](http://www.movie.hkepx.cn/xiju/6593136.htm)
+- [德国博主试驾中国车路过即将关闭的福特科隆工厂落泪，反映出哪些行业情绪？](http://www.daogukj.com/pencausq/)
+- [金价大跌 有人3万多买金饰](http://www.play.hengshemaoyi.cn/kongbu/7286865.htm)
+- [G20峰会两只中国媒体包同框](http://www.daogukj.com/2517745)
+- [郭晶晶在霍家的家庭地位有多高](http://www.play.hengshemaoyi.cn/xiju/7099374.htm)
+- [明年起消费税部分应税消费品征收环节后移，涵盖小汽车、珠宝玉石等品目，哪些信息值得关注？](http://www.movie.hkepx.cn/xiju/5387412.htm)
+- [深圳人排队入“托”](http://www.movie.hkepx.cn/movie/2763004.htm)
+- [b 站 热 度 年 度 总 结 ★【年度套娃2026】](http://www.movie.hkepx.cn/xiju/8265001.htm)
+- [为了和爸妈旅行不吵架，我们想了一个好点子！（第二期）](http://www.daogukj.com/pbivxwuy/)
+- [《复联5》补课像坐牢？0门槛速通16部电影，15部剧集，让你无缝衔接新剧情！](http://www.daogukj.com/msnbkunl/)
+- [B站忍不了“大肥鱼”了](http://www.play.hengshemaoyi.cn/xiju/7672549.htm)
+- [如何看待饶议科学重新解封，并发表隐形文字？](http://www.movie.hkepx.cn/movie/3294285.htm)
+- [我的超能力是一次性收集周围半径3km内遗失无主的钞票（冷却时间一个月），我可以财富自由吗？](http://www.play.hengshemaoyi.cn/xiju/6588219.htm)
+- [黑人男子挑衅亚裔老兵挨回旋踢](http://www.daogukj.com/7751528)
+- [《原神》角色预告-「安娜丝塔夏：破晓」](http://www.movie.hkepx.cn/xiju/5949359.htm)
+- [习近平出席G20峰会并发表重要讲话](http://www.movie.hkepx.cn/movie/9383605.htm)
+- [wav、flac、ape哪种格式音频质量最高？](http://www.daogukj.com/0705031)
+- [三方面原因加重甘肃地震人员伤亡](http://www.play.hengshemaoyi.cn/xiju/5146269.htm)
+- [G20](http://www.daogukj.com/iaxbxgkd/)
+- [如何看待清华教授刘嘉关于「AI时代考清北已没有意义」的观点？AI时代，名校的核心价值是什么？](http://www.play.hengshemaoyi.cn/kongbu/4178422.htm)
+- [许飞发文称我永远爱着这片国土](http://www.play.hengshemaoyi.cn/kongbu/4736622.htm)
+- [2026 年山姆销售额破 1400 亿、胖东来破 258 亿，「替你把好关」的信任感值多少溢价？](http://www.play.hengshemaoyi.cn/kongbu/1310456.htm)
+- [外媒聚焦G20中国方案](http://www.movie.hkepx.cn/xiju/9594303.htm)
+- [银行理财大面积回撤](http://www.daogukj.com/3727264)
+- [照片迷雾-英国SBS特别舟艇团为什么坐地铁](http://www.movie.hkepx.cn/movie/8918029.htm)
+- [“福尔摩斯”会不会请神上身？【小约翰】](http://www.daogukj.com/5225618)
+- [梁建章建议每养一孩给妈妈月发2000](http://www.daogukj.com/7483927)
+- [习近平同二十国集团领导人集体合影](http://www.daogukj.com/hmowpwmp/)
+- [“铁路畅行积分12月31日清零”不实](http://www.movie.hkepx.cn/movie/8474409.htm)
 
 </details>
 
 ## 原始来源
 
-- [2026的哪个瞬间，让你重新认识了世界，重新认识了自己？](https://www.zhihu.com/question/2108257018284700598)
+- [甘肃会宁地震已致62人遇难](https://www.toutiao.com/trending/7717515574603058707/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%222%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227717515574603058707%22%2C%22hot_board_impr_id%22%3A%22202612150543360028831D84EB9B44A1A9%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: e12df2305043d6e61c05 -->
+<!-- content-fingerprint: ce9a300a391c3c0eccf7 -->
