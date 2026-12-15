@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 高市突然向美国国旗鞠躬 美士兵懵了
+# 本期规则：一人只能说一个字！！！
 
-> 来源：百度热搜 · 排名：第 11 位 · 热度：6754761 · 更新：2026-12-15T05:43:38+08:00
+> 来源：哔哩哔哩热门 · 排名：第 11 位 · 热度：374788 · 分类：日常 · 更新：2026-12-15T23:46:50+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“高市突然向美国国旗鞠躬 美士兵懵了”位列第 11 位，公开热度指标为 6754761。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“本期规则：一人只能说一个字！！！”位列第 11 位，公开热度指标为 374788，榜单分类为“日常”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：当地时间12月14日上午，各国政要陆续抵达美国迈阿密20国集团领导人第21次峰会会场，日本首相高市早苗突然向美国国旗鞠躬，令在场美国士兵懵圈。
+来源公开摘要显示：一期视频遵守一个规则，本期的规则是：只能一个人说一个字！！！ 点赞5000万更新下一期！！！
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `日常`
 
 ## 相关热点
 
-- [男护工因百元嫖资杀害53岁女子](dui-niu-tan-qin.md)
-- [男子便秘5年猛吃香蕉西瓜反而加重](mang-ren-mo-xiang.md)
-- [网友发现 GPT6.3-Astra 可以通过笔头的轨迹、声音等判断写字的内容，是真的吗？这是啥原理？](yuan-mu-qiu-yu.md)
-- [【速凌宇宙大结局上】最终决战开启！暗星燃料计划浮出水面！凌霄近战模式！黑狼开启极限超载！](sha-ji-qu-luan.md)
+- [A股再度上演大奇迹日](dui-niu-tan-qin.md)
+- [中美领导人在G20晚宴上交谈](mang-ren-mo-xiang.md)
+- [高市早苗出席晚宴努力凹造型](yuan-mu-qiu-yu.md)
+- [如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？](sha-ji-qu-luan.md)
 
 ## 站内推荐
 
-- [b 站 热 度 年 度 总 结 ★【年度套娃2026】](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wu-gu-feng-deng.md)
-- [提高养老金 向待遇较低群体倾斜](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/po-fu-chen-zhou.md)
-- [深圳人排队入“托”](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ye-gong-hao-long.md)
-- [航拍甘肃震区 救援车辆点亮前行的路](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/cheng-men-li-xue.md)
-- [山姆399元的抗炎三件套火了](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yun-chou-wei-wo.md)
+- [《卫青传》实机首曝宣传片](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wu-gu-feng-deng.md)
+- [新 宿 决 战 E01](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/po-fu-chen-zhou.md)
+- [《原神》角色预告-「达妮卡：锚刃旋游」](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ye-gong-hao-long.md)
+- [上海市副市长卢山率团抵台](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/cheng-men-li-xue.md)
+- [水谷隼：炒股亏钱和孙颖莎拉球一样快](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yun-chou-wei-wo.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [南京4人被查](http://www.daogukj.com/4141941)
-- [白银之城的生意有多黑暗？深度剧情解析](http://www.play.hengshemaoyi.cn/kongbu/1560184.htm)
-- [提高养老金 向待遇较低群体倾斜](http://www.movie.hkepx.cn/xiju/6168121.htm)
-- [男护工因百元嫖资杀害53岁女子](http://www.play.hengshemaoyi.cn/xiju/9169559.htm)
-- [如果歼10 真的击落了阵风，为什么法国达索股价创新高，成飞反而跌回 57 之前？](http://www.movie.hkepx.cn/xiju/3455382.htm)
-- [我的超能力是一次性收集周围半径3km内遗失无主的钞票（冷却时间一个月），我可以财富自由吗？](http://www.daogukj.com/7265089)
-- [G20](http://www.daogukj.com/3085948)
-- [郭晶晶在霍家的家庭地位有多高](http://www.play.hengshemaoyi.cn/xiju/9041824.htm)
-- [男子便秘5年猛吃香蕉西瓜反而加重](http://www.daogukj.com/jtbnzsng/)
-- [《原神》角色预告-「安娜丝塔夏：破晓」](http://www.play.hengshemaoyi.cn/kongbu/1753405.htm)
-- [【速凌宇宙大结局上】最终决战开启！暗星燃料计划浮出水面！凌霄近战模式！黑狼开启极限超载！](http://www.movie.hkepx.cn/xiju/3032776.htm)
-- [“DeepSeek想要变成人了”](http://www.daogukj.com/5882217)
-- [调整消费税](http://www.play.hengshemaoyi.cn/kongbu/5165566.htm)
-- [美方称特朗普没时间与高市早苗会谈](http://www.daogukj.com/0190432)
-- [“苹果糖 一步臭棋”](http://www.movie.hkepx.cn/xiju/9120157.htm)
-- [老人在咖啡店无消费占座，摔倒骨折索赔 15 万被法院驳回，这个判决结果的依据是啥？商家应该赔钱吗？](http://www.daogukj.com/nzmqevzx/)
-- [网友发现 GPT6.3-Astra 可以通过笔头的轨迹、声音等判断写字的内容，是真的吗？这是啥原理？](http://www.daogukj.com/qnzjxpsz/)
-- [习近平同二十国集团领导人集体合影](http://www.daogukj.com/7347029)
-- [吴彤拿病危通知单后暂停工作](http://www.play.hengshemaoyi.cn/kongbu/6788785.htm)
-- [何超琼许晋亨离婚18年后再同框](http://www.movie.hkepx.cn/movie/1119983.htm)
-- [买车买首饰消费税新规来了](http://www.movie.hkepx.cn/xiju/8115054.htm)
-- [儿子400元帽子被亲妈给牛犊戴上了](http://www.play.hengshemaoyi.cn/kongbu/0135100.htm)
-- [为了和爸妈旅行不吵架，我们想了一个好点子！（第二期）](http://www.play.hengshemaoyi.cn/kongbu/9341366.htm)
-- [谁不想工作一天急头白脸吃一碗美味盒饭呢](http://www.daogukj.com/2641155)
-- [怎样看待浙大博士生孙俊涵宣布彻底解决JEPA难题，将开源全新多模态AI架构？如果属实意味着什么？](http://www.movie.hkepx.cn/movie/4750298.htm)
-- [B站忍不了“大肥鱼”了](http://www.play.hengshemaoyi.cn/xiju/7971458.htm)
-- [来到一家荒废游乐场里的动物园，没有热闹的人流，园长依旧按时喂食打扫，用心照顾每一只小动物，日复一日的坚持，希望能被更多人看见。](http://www.play.hengshemaoyi.cn/kongbu/4213825.htm)
-- [问GPT6.3如何毁掉年轻人](http://www.daogukj.com/3850819)
-- [外媒聚焦G20中国方案](http://www.movie.hkepx.cn/xiju/8710542.htm)
-- [于立军任全国工商联党组书记](http://www.play.hengshemaoyi.cn/xiju/9114846.htm)
-- [梁建章建议每养一孩给妈妈月发2000](http://www.daogukj.com/9307696)
-- [如何看待清华教授刘嘉关于「AI时代考清北已没有意义」的观点？AI时代，名校的核心价值是什么？](http://www.play.hengshemaoyi.cn/kongbu/1696992.htm)
-- [黑人男子挑衅亚裔老兵挨回旋踢](http://www.play.hengshemaoyi.cn/kongbu/8017057.htm)
-- [假如你每年增长一岁，会怎样？](http://www.movie.hkepx.cn/xiju/1094677.htm)
-- [抛妻弃子30年老人失能后起诉子女](http://www.movie.hkepx.cn/movie/2883011.htm)
-- [甘肃会宁地震已致62人遇难](http://www.play.hengshemaoyi.cn/xiju/7364308.htm)
-- [G20迈阿密峰会开幕](http://www.movie.hkepx.cn/xiju/0265151.htm)
-- [因百元嫖资被害母亲曾担心影响孩子](http://www.play.hengshemaoyi.cn/xiju/4656677.htm)
-- [三方面原因加重甘肃地震人员伤亡](http://www.movie.hkepx.cn/movie/6584812.htm)
-- [GPT6.3复原圆明园](http://www.play.hengshemaoyi.cn/kongbu/4126437.htm)
-- [聚焦G20峰会](http://www.daogukj.com/6360237)
-- [“铁路畅行积分12月31日清零”不实](http://www.daogukj.com/7781714)
-- [山姆399元的抗炎三件套火了](http://www.movie.hkepx.cn/xiju/0430082.htm)
-- [震前政府已为甘肃会宁40.16万人投保](http://www.movie.hkepx.cn/movie/1491579.htm)
-- [东北第一城 又迎“榜一大哥”](http://www.play.hengshemaoyi.cn/kongbu/7929319.htm)
-- [多方救援力量抵达甘肃会宁震中](http://www.movie.hkepx.cn/movie/3946221.htm)
-- [我求你们都去吃水煮蛋](http://www.play.hengshemaoyi.cn/xiju/2647079.htm)
-- [2026 年山姆销售额破 1400 亿、胖东来破 258 亿，「替你把好关」的信任感值多少溢价？](http://www.movie.hkepx.cn/xiju/7034358.htm)
-- [财政部：明年适当提高养老金](http://www.movie.hkepx.cn/xiju/0218818.htm)
-- [毁灭博士在漫威漫画里是个什么生态位的？](http://www.daogukj.com/nlksxqaw/)
+- [复联5口碑堪比黑暗骑士](http://www.daogukj.com/4141941)
+- [苹果 iOS 27.3 正式推送，国行版AI上线，如何评价最新版本 iOS ？你的使用感受如何？](http://www.play.hengshemaoyi.cn/kongbu/1560184.htm)
+- [新 宿 决 战 E01](http://www.movie.hkepx.cn/xiju/6168121.htm)
+- [A股再度上演大奇迹日](http://www.play.hengshemaoyi.cn/xiju/9169559.htm)
+- [男子自制空调房放羊一觉睡丢107只羊](http://www.movie.hkepx.cn/xiju/3455382.htm)
+- [媒体称猪排骨、牛腩等看起来不算肥，脂肪含量却可能很高，是真的吗？日常买肉时如何识别这些「隐形肥肉」？](http://www.daogukj.com/7265089)
+- [普京：俄罗斯已准备好实现和平](http://www.daogukj.com/3085948)
+- [这些降雪天气相关信息都是假的](http://www.play.hengshemaoyi.cn/xiju/9041824.htm)
+- [中美领导人在G20晚宴上交谈](http://www.daogukj.com/jtbnzsng/)
+- [S2新赛季PV首曝 | 诡秘之主游戏史诗级更新本周开启！](http://www.play.hengshemaoyi.cn/kongbu/1753405.htm)
+- [如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？](http://www.movie.hkepx.cn/xiju/3032776.htm)
+- [来到一家荒废游乐场里的动物园，没有热闹的人流，园长依旧按时喂食打扫，用心照顾每一只小动物，日复一日的坚持，希望能被更多人看见。](http://www.daogukj.com/5882217)
+- [刺激杯排名](http://www.play.hengshemaoyi.cn/kongbu/5165566.htm)
+- [明年稳楼市方向明确](http://www.daogukj.com/0190432)
+- [沈腾·斯内普在霍格沃茨的第一堂课](http://www.movie.hkepx.cn/xiju/9120157.htm)
+- [笔记本为何难以像台式机那样模块化？](http://www.daogukj.com/nzmqevzx/)
+- [高市早苗出席晚宴努力凹造型](http://www.daogukj.com/qnzjxpsz/)
+- [宇树科技：拟用35亿闲置资金理财](http://www.daogukj.com/7347029)
+- [G20会场上的这个细节 寓意十分深远](http://www.play.hengshemaoyi.cn/kongbu/6788785.htm)
+- [各方物资持续运抵会宁地震灾区](http://www.movie.hkepx.cn/movie/1119983.htm)
+- [此刻的生活大结局](http://www.movie.hkepx.cn/xiju/8115054.htm)
+- [穿羽绒服两层比穿多层更暖](http://www.play.hengshemaoyi.cn/kongbu/0135100.htm)
+- [如何看待高市早苗抵达迈阿密后现场冷清没有红毯，遭日本网友群嘲别丢人了？](http://www.play.hengshemaoyi.cn/kongbu/9341366.htm)
+- [【bilibilitoy】你可以在B站玩到MC酒鬼女神了！【B站AI创造公开赛】](http://www.daogukj.com/2641155)
+- [贤合庄关联公司被列为失信被执行人，门店从高峰期约800家缩至十几家，曾经的网红餐饮品牌为何走到这一步？](http://www.movie.hkepx.cn/movie/4750298.htm)
+- [中国足球值不值得投资？宋凯回应](http://www.play.hengshemaoyi.cn/xiju/7971458.htm)
+- [大众在印度年利润仅 1 亿元却被追税 80 亿且申诉遭驳回，这一判罚的依据是什么？](http://www.play.hengshemaoyi.cn/kongbu/4213825.htm)
+- [景甜真是跟谁同框都不输](http://www.daogukj.com/3850819)
+- [开局之年民生举措落地见效](http://www.movie.hkepx.cn/xiju/8710542.htm)
+- [在东北连湿巾也变板砖了](http://www.play.hengshemaoyi.cn/xiju/9114846.htm)
+- [天准科技实控人徐一华逝世](http://www.daogukj.com/9307696)
+- [记者爆哈兰德计划跳船转会，离开曼城，你认为他最可能得下家会是谁，曼城未来会如何？](http://www.play.hengshemaoyi.cn/kongbu/1696992.htm)
+- [2026年贺岁档票房破8亿元](http://www.play.hengshemaoyi.cn/kongbu/8017057.htm)
+- [男子捡到边牧后合拍视频成网红，两年后原主人来讨要，还起诉索要自媒体收益，原主人有权分享收益吗？](http://www.movie.hkepx.cn/xiju/1094677.htm)
+- [蒋万安：双城好、两岸好](http://www.movie.hkepx.cn/movie/2883011.htm)
+- [高市早苗G20尴尬之行](http://www.play.hengshemaoyi.cn/xiju/7364308.htm)
+- [六大行集体发声](http://www.movie.hkepx.cn/xiju/0265151.htm)
+- [为什么精子能在女性体内活那么久](http://www.play.hengshemaoyi.cn/xiju/4656677.htm)
+- [断眉劝你别读博](http://www.movie.hkepx.cn/movie/6584812.htm)
+- [井柏然没有否认有老婆](http://www.play.hengshemaoyi.cn/kongbu/4126437.htm)
+- [“中国最神秘的高铁”](http://www.daogukj.com/6360237)
+- [改画哪有不疯的！（第36期）](http://www.daogukj.com/7781714)
+- [水谷隼：炒股亏钱和孙颖莎拉球一样快](http://www.movie.hkepx.cn/xiju/0430082.htm)
+- [suk直播ob白小纯抽靶](http://www.movie.hkepx.cn/movie/1491579.htm)
+- [b 站 热 度 年 度 总 结 ★【年度套娃2026】](http://www.play.hengshemaoyi.cn/kongbu/7929319.htm)
+- [震情为令雪夜破冰](http://www.movie.hkepx.cn/movie/3946221.htm)
+- [田曦薇穿高跟鞋脚背变形了](http://www.play.hengshemaoyi.cn/xiju/2647079.htm)
+- [当你的经验也能被写成 Skill 一键复现，一个行业老手的「不可替代性」到底还剩什么？](http://www.movie.hkepx.cn/xiju/7034358.htm)
+- [AI或让癌症3年内迎来突破](http://www.movie.hkepx.cn/xiju/0218818.htm)
+- [如何看 OpenAI 宣布不追求完全 RSI，同一天 DeepSeek 高调宣布迈向国产 RSI？](http://www.daogukj.com/nlksxqaw/)
 
 </details>
 
 ## 原始来源
 
-- [高市突然向美国国旗鞠躬 美士兵懵了](https://www.baidu.com/s?wd=%E9%AB%98%E5%B8%82%E7%AA%81%E7%84%B6%E5%90%91%E7%BE%8E%E5%9B%BD%E5%9B%BD%E6%97%97%E9%9E%A0%E8%BA%AC+%E7%BE%8E%E5%A3%AB%E5%85%B5%E6%87%B5%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news)
+- [本期规则：一人只能说一个字！！！](https://b23.tv/BV1eBUPzCEfz)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 810141f4f550948def5d -->
+<!-- content-fingerprint: 9a2551927947e2669f56 -->
