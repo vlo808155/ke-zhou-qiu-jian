@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？
+# 老人帮继子还债80万后立遗嘱给亲生女
 
-> 来源：知乎热榜 · 排名：第 12 位 · 热度：113 万热度 · 分类：问答 · 更新：2026-12-15T23:46:50+08:00
+> 来源：微博热搜 · 排名：第 13 位 · 热度：290846 · 分类：民生新闻 · 更新：2026-12-16T15:34:43+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？”位列第 12 位，公开热度指标为 113 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据微博热搜当前公开榜单，“老人帮继子还债80万后立遗嘱给亲生女”位列第 13 位，公开热度指标为 290846，榜单分类为“民生新闻”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：12 月 15 日，OpenAI 正式发布 Skydive，一种全新的计算机交互方式，用户可以通过语音或文字，实时指挥 ChatGPT 操作自己的电脑。 相比此前的 Computer Use，Skydive 将整个桌面的实时视频流和用户的语音直接输入模型，AI 可以一边观察屏幕、一边听取指令、一边执行操作，甚至在用户还没说完话时就开始工作。 根据官方公布的数据：操作响应速度最高提升 26 倍，平均反应时间低至 178 毫秒。OSWorld 2.1 基准测试中，单项任务耗时从 11 分钟缩短至约 2 分钟。支持实时打断、纠正操作，以及直接在屏幕上绘图、标注
+微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`知乎热榜` `实时热搜` `热点资讯` `问答`
+`微博热搜` `实时热搜` `热点资讯` `民生新闻`
 
 ## 相关热点
 
-- [沈腾·斯内普在霍格沃茨的第一堂课](yin-zhen-zhi-ke.md)
-- [各方物资持续运抵会宁地震灾区](ke-zhou-qiu-jian.md)
-- [震情为令雪夜破冰](yan-er-dao-ling.md)
-- [“十五五”开局动能向新 结构向优](nan-yuan-bei-zhe.md)
+- [明年买卖房还能用过去的逻辑吗](yin-zhen-zhi-ke.md)
+- [怎么看待deepseek v4.1 flash 1214在AA榜单拿下41分？符合你心理预期吗？](ke-zhou-qiu-jian.md)
+- [《蓝色星原：旅谣》源千代PV | 此身此刃](yan-er-dao-ling.md)
+- [第四套人民币贰角纸币上的姑娘是谁](nan-yuan-bei-zhe.md)
 
 ## 站内推荐
 
-- [贤合庄关联公司被列为失信被执行人，门店从高峰期约800家缩至十几家，曾经的网红餐饮品牌为何走到这一步？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/jiu-niu-yi-mao.md)
-- [王励勤表示今年国乒「出色完成全年重大赛事任务」，以及「总决赛2金较正常」，对此你怎么看？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wan-bi-gui-zhao.md)
-- [为什么现在宅斗剧这么火，反而宫斗剧不火了？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/jing-gong-zhi-niao.md)
-- [为了和爸妈旅行不吵架，我们想了一个好点子！（第二期）](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wen-gu-zhi-xin.md)
-- [一个人去锦州溜达，3天吃了3顿烧烤认识了10个人](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/du-ju-hui-yan.md)
+- [以后，人们不再为了效率，去牺牲艺术。](https://github.com/vlo808155/hua-she-tian-zu/blob/main/jiu-niu-yi-mao.md)
+- [贝儿刚出道就官宣跨年晚会](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wan-bi-gui-zhao.md)
+- [美国家犬代孕生下灭绝1万多年恐狼](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/jing-gong-zhi-niao.md)
+- [金晨和王楚然同上节目黄景瑜的态度](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/wen-gu-zhi-xin.md)
+- [博主回应白虎宫百万被当地带走](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/du-ju-hui-yan.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [中美领导人在G20晚宴上交谈](http://www.movie.hkepx.cn/movie/8955570.htm)
-- [大众在印度年利润仅 1 亿元却被追税 80 亿且申诉遭驳回，这一判罚的依据是什么？](http://www.daogukj.com/krvvnboj/)
-- [G20会场上的这个细节 寓意十分深远](http://www.play.hengshemaoyi.cn/xiju/3242384.htm)
-- [“十五五”开局动能向新 结构向优](http://www.play.hengshemaoyi.cn/kongbu/4310856.htm)
-- [如何看 OpenAI 宣布不追求完全 RSI，同一天 DeepSeek 高调宣布迈向国产 RSI？](http://www.movie.hkepx.cn/movie/1401219.htm)
-- [如何看待高市早苗抵达迈阿密后现场冷清没有红毯，遭日本网友群嘲别丢人了？](http://www.movie.hkepx.cn/movie/1801460.htm)
-- [贤合庄关联公司被列为失信被执行人，门店从高峰期约800家缩至十几家，曾经的网红餐饮品牌为何走到这一步？](http://www.play.hengshemaoyi.cn/kongbu/4300817.htm)
-- [大国重器又刷新世界纪录](http://www.play.hengshemaoyi.cn/xiju/5723240.htm)
-- [水谷隼：炒股亏钱和孙颖莎拉球一样快](http://www.movie.hkepx.cn/xiju/0216852.htm)
-- [天准科技实控人徐一华逝世](http://www.play.hengshemaoyi.cn/kongbu/7432542.htm)
-- [G20“合照热”](http://www.daogukj.com/3303781)
-- [巴菲特遗嘱公开，分给妻子 1 亿、孩子每人 2000 万、员工数百万，如何看待他的安排？](http://www.play.hengshemaoyi.cn/kongbu/6701369.htm)
-- [苹果 iOS 27.3 正式推送，国行版AI上线，如何评价最新版本 iOS ？你的使用感受如何？](http://www.movie.hkepx.cn/movie/5835677.htm)
-- [特朗普亲自安排G20晚宴座次](http://www.daogukj.com/6841256)
-- [【bilibilitoy】你可以在B站玩到MC酒鬼女神了！【B站AI创造公开赛】](http://www.play.hengshemaoyi.cn/xiju/3201711.htm)
-- [新疆塔克拉玛干沙漠下雪了](http://www.play.hengshemaoyi.cn/kongbu/1934474.htm)
-- [假如我是美少女侦探！？丨魔法Zc目录](http://www.daogukj.com/8289580)
-- [为了和爸妈旅行不吵架，我们想了一个好点子！（第二期）](http://www.daogukj.com/ketbkhri/)
-- [马斯克纠正对中国一错误认知](http://www.play.hengshemaoyi.cn/xiju/4496785.htm)
-- [AI或让癌症3年内迎来突破](http://www.movie.hkepx.cn/movie/9768501.htm)
-- [普京：俄罗斯已准备好实现和平](http://www.movie.hkepx.cn/xiju/6011810.htm)
-- [-30℃露天市场商户一站就是一天](http://www.movie.hkepx.cn/xiju/6600784.htm)
-- [一个人去锦州溜达，3天吃了3顿烧烤认识了10个人](http://www.movie.hkepx.cn/xiju/0855885.htm)
-- [一律师沉迷AI短剧无法专注工作，一口气 3 倍速狂刷 500 多部后卸载APP，这种戒断办法有用吗？](http://www.play.hengshemaoyi.cn/xiju/2316309.htm)
-- [治疗糖尿病有望不打胰岛素](http://www.daogukj.com/vnsrnwfs/)
-- [此刻的生活大结局](http://www.movie.hkepx.cn/movie/9967199.htm)
-- [车主称比亚迪新车行驶中方向盘锁死，店方称是脚垫安装致线束破皮，到底是车有问题还是脚垫安装不当？](http://www.play.hengshemaoyi.cn/kongbu/2347273.htm)
-- [中国足球值不值得投资？宋凯回应](http://www.movie.hkepx.cn/movie/6293448.htm)
-- [suk直播ob白小纯抽靶](http://www.play.hengshemaoyi.cn/xiju/8836305.htm)
-- [当你的经验也能被写成 Skill 一键复现，一个行业老手的「不可替代性」到底还剩什么？](http://www.play.hengshemaoyi.cn/kongbu/1835415.htm)
-- [消费税新政落地带来哪些变化](http://www.play.hengshemaoyi.cn/xiju/0952353.htm)
-- [你管这叫观赏鱼???](http://www.movie.hkepx.cn/movie/5654110.htm)
-- [回顾展望G20贸易投资](http://www.play.hengshemaoyi.cn/kongbu/6410086.htm)
-- [《卫青传》实机首曝宣传片](http://www.daogukj.com/8061636)
-- [红果付费免广告](http://www.movie.hkepx.cn/xiju/3678798.htm)
-- [断眉劝你别读博](http://www.daogukj.com/4240143)
-- [蒋万安：双城好、两岸好](http://www.movie.hkepx.cn/xiju/6821618.htm)
-- [开局之年民生举措落地见效](http://www.movie.hkepx.cn/xiju/6143707.htm)
-- [《蓝色星原：旅谣》剧情动画 | 约定的夙愿之星](http://www.play.hengshemaoyi.cn/xiju/7730604.htm)
-- [高市早苗G20尴尬之行](http://www.daogukj.com/ipksuuvb/)
-- [六大行集体发声](http://www.play.hengshemaoyi.cn/xiju/5093983.htm)
-- [两个张亮联手也难让麻辣烫更好卖](http://www.movie.hkepx.cn/xiju/1798043.htm)
-- [大帅 狂魔哥旗下主播](http://www.play.hengshemaoyi.cn/xiju/7507016.htm)
-- [井柏然没有否认有老婆](http://www.play.hengshemaoyi.cn/xiju/0525381.htm)
-- [A股再度上演大奇迹日](http://www.movie.hkepx.cn/xiju/0765053.htm)
-- [来到一家荒废游乐场里的动物园，没有热闹的人流，园长依旧按时喂食打扫，用心照顾每一只小动物，日复一日的坚持，希望能被更多人看见。](http://www.play.hengshemaoyi.cn/xiju/9515640.htm)
-- [陈意礼被骗1700万](http://www.movie.hkepx.cn/xiju/3626228.htm)
-- [《原神》角色预告-「安娜丝塔夏：破晓」](http://www.play.hengshemaoyi.cn/xiju/5585985.htm)
-- [曾毅曾是李玉刚领导](http://www.movie.hkepx.cn/xiju/4004417.htm)
-- [为什么精子能在女性体内活那么久](http://www.play.hengshemaoyi.cn/kongbu/6902700.htm)
+- [混乱稀碎！《复联5》看完主观评价！电影到底如何？](http://www.movie.hkepx.cn/movie/8955570.htm)
+- [《卫青传》实机首曝宣传片](http://www.daogukj.com/krvvnboj/)
+- [G20晚宴以蟹肉、牛柳配海鲈鱼、苹果甜点等菜品招待各国领导人，如何评价这份菜单？菜品搭配有哪些讲究？](http://www.play.hengshemaoyi.cn/xiju/3242384.htm)
+- [第四套人民币贰角纸币上的姑娘是谁](http://www.play.hengshemaoyi.cn/kongbu/4310856.htm)
+- [特朗普称英伟达损害了经济](http://www.movie.hkepx.cn/movie/1401219.htm)
+- [“起初人们以为只是一场普通的雪...”](http://www.movie.hkepx.cn/movie/1801460.htm)
+- [以后，人们不再为了效率，去牺牲艺术。](http://www.play.hengshemaoyi.cn/kongbu/4300817.htm)
+- [复联5遭差评](http://www.play.hengshemaoyi.cn/xiju/5723240.htm)
+- [广东或将出现雨夹雪](http://www.movie.hkepx.cn/xiju/0216852.htm)
+- [我高先生一尺身，先生高我一昆仑](http://www.play.hengshemaoyi.cn/kongbu/7432542.htm)
+- [特朗普：不支持台湾地区领导人的举动](http://www.daogukj.com/3303781)
+- [咸鱼飞升](http://www.play.hengshemaoyi.cn/kongbu/6701369.htm)
+- [王楚然刮彩票中20万的第一想法](http://www.movie.hkepx.cn/movie/5835677.htm)
+- [12月25日 周年破界 | 袁和平指导，新武器「盘龙棍」幕后](http://www.daogukj.com/6841256)
+- [特朗普G20晚宴语出惊人](http://www.play.hengshemaoyi.cn/xiju/3201711.htm)
+- [特朗普批泽连斯基不是一个好总统](http://www.play.hengshemaoyi.cn/kongbu/1934474.htm)
+- [雪天有人点外卖存负罪感 外卖员回应](http://www.daogukj.com/8289580)
+- [金晨和王楚然同上节目黄景瑜的态度](http://www.daogukj.com/ketbkhri/)
+- [你管这叫观赏鱼???](http://www.play.hengshemaoyi.cn/xiju/4496785.htm)
+- [河南这场雪破纪录了](http://www.movie.hkepx.cn/movie/9768501.htm)
+- [12306回应铁路小站只停靠1分钟](http://www.movie.hkepx.cn/xiju/6011810.htm)
+- [“未央宫是后来堆的假遗址”系谣言](http://www.movie.hkepx.cn/xiju/6600784.htm)
+- [博主回应白虎宫百万被当地带走](http://www.movie.hkepx.cn/xiju/0855885.htm)
+- [精编回顾！白月魁大战马克燃炸现场【2026 灵笼盛典】](http://www.play.hengshemaoyi.cn/xiju/2316309.htm)
+- [G20经贸合作在全球形成良好示范效应](http://www.daogukj.com/vnsrnwfs/)
+- [中美元首达成重要共识](http://www.movie.hkepx.cn/movie/9967199.htm)
+- [中国经济基础稳韧性强后劲足](http://www.play.hengshemaoyi.cn/kongbu/2347273.htm)
+- [美警方破获英伟达芯片盗窃案](http://www.movie.hkepx.cn/movie/6293448.htm)
+- [英伟达暂停对华出货 L20、RTX Pro 5000 等四款合规芯片，合规型号为什么也要停？](http://www.play.hengshemaoyi.cn/xiju/8836305.htm)
+- [西安游客零下10度扮成艾莎和安娜](http://www.play.hengshemaoyi.cn/kongbu/1835415.htm)
+- [三个始终有利于为智能技术发展明方向](http://www.play.hengshemaoyi.cn/xiju/0952353.htm)
+- [AG官宣春季赛大名单](http://www.movie.hkepx.cn/movie/5654110.htm)
+- [湖北一企业拟用AI降低员工工作时长，称不降薪不减员，鼓励大家少工作多旅游，这个做法咋样？能长期落地吗？](http://www.play.hengshemaoyi.cn/kongbu/6410086.htm)
+- [这将是你见过最帅的宝可梦对战！甲贺忍蛙VS喷火龙！](http://www.daogukj.com/8061636)
+- [高市G20合影站最后一排让日网民破防](http://www.movie.hkepx.cn/xiju/3678798.htm)
+- [多国政要现场边吃边互动交谈](http://www.daogukj.com/4240143)
+- [💲如果有一天我变得很有钱...💲](http://www.movie.hkepx.cn/xiju/6821618.htm)
+- [全国用电突破历史 电力供应平稳](http://www.movie.hkepx.cn/xiju/6143707.htm)
+- [11月份经济运行总体平稳](http://www.play.hengshemaoyi.cn/xiju/7730604.htm)
+- [《大通透时代》《看完视频整个人都通透了》](http://www.daogukj.com/ipksuuvb/)
+- [GPT-6.3称毁掉一个年轻人就让其对「成为更好的自己」上瘾，有道理吗？如何判断自己的努力是否真有效？](http://www.play.hengshemaoyi.cn/xiju/5093983.htm)
+- [杭州二手豪车价格大幅跳水](http://www.movie.hkepx.cn/xiju/1798043.htm)
+- [腾讯NBA新签女主播在NBA官方直播中穿短裙高跟疯狂抽象尬舞，对此你怎么看，现在专业直播间也这么扯吗？](http://www.play.hengshemaoyi.cn/xiju/7507016.htm)
+- [《异环》妮夏角色PV丨努力](http://www.play.hengshemaoyi.cn/xiju/0525381.htm)
+- [5090 显卡从 4 万多跌至 2 万 8，中端显卡普遍降价 2000 元，现在适合入手显卡吗？](http://www.movie.hkepx.cn/xiju/0765053.htm)
+- [奶龙告了奶蛙](http://www.play.hengshemaoyi.cn/xiju/9515640.htm)
+- [美联储、英国央行、欧洲央行、日本央行或同月加息，为史上首次，其对市场或产生何种影响？](http://www.movie.hkepx.cn/xiju/3626228.htm)
+- [美方不支持台湾地区领导人的想法举动](http://www.play.hengshemaoyi.cn/xiju/5585985.htm)
+- [60万的保时捷卖13万都没人要](http://www.movie.hkepx.cn/xiju/4004417.htm)
+- [为什么中国电影至今没能打造出「漫威电影宇宙」那样的系列电影？](http://www.play.hengshemaoyi.cn/kongbu/6902700.htm)
 
 </details>
 
 ## 原始来源
 
-- [如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？](https://www.zhihu.com/question/2116092199033164333)
+- [老人帮继子还债80万后立遗嘱给亲生女](https://s.weibo.com/weibo?q=%E8%80%81%E4%BA%BA%E5%B8%AE%E7%BB%A7%E5%AD%90%E8%BF%98%E5%80%BA80%E4%B8%87%E5%90%8E%E7%AB%8B%E9%81%97%E5%98%B1%E7%BB%99%E4%BA%B2%E7%94%9F%E5%A5%B3)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: b559c59b4436d0468f47 -->
+<!-- content-fingerprint: 14d5632505a35219b533 -->
