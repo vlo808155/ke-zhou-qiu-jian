@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 印度女演员感叹凌晨1点中国这么安全
+# 怎么看Anthropic称，2027 年 AI 发展速度是今年的 10 倍，科学和机器人将迎来大变革？
 
-> 来源：今日头条热榜 · 排名：第 11 位 · 热度：6504087 · 更新：2026-12-18T06:31:36+08:00
+> 来源：知乎热榜 · 排名：第 11 位 · 热度：247 万热度 · 分类：问答 · 更新：2026-12-18T09:43:19+08:00
 
 ## 热点正文
 
-根据今日头条热榜当前公开榜单，“印度女演员感叹凌晨1点中国这么安全”位列第 11 位，公开热度指标为 6504087。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“怎么看Anthropic称，2027 年 AI 发展速度是今年的 10 倍，科学和机器人将迎来大变革？”位列第 11 位，公开热度指标为 247 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：12 月 15 日，Anthropic 联合创始人 Jack Clark 在接受英国 Sky News 采访时表示，2027 年 AI 带来的变化会让人感觉是今年的 10 倍，并建议大家趁圣诞节好好睡一觉。 他透露，目前已经有迹象表明，AI 即将在科学研究和机器人领域，重现它在编程领域带来的变革。 他认为，今年 AI 在数学领域取得的一系列突破，可能只是一个由 AI 主导前沿科学发现的新时代的开始。 此外，他还透露，自己越来越确信，AI 实现完全递归自我改进（RSI）的技术条件可能在 2027 年就会成熟，此前他的预期是 2028 年。 值得一提的是，J
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`今日头条热榜` `实时热搜` `热点资讯`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [如何看待人民日报发文《倘若加班常态化，可能需反思》？你身边有表演式加班吗？](qi-ren-you-tian.md)
-- [不用谢我 举手之劳](chao-san-mu-si.md)
-- [中国留学生死亡数月 已高度木乃伊化](dui-niu-tan-qin.md)
-- [死亡数月留学生曾向校方发性内容邮件](mang-ren-mo-xiang.md)
+- [代驾迎来最憋屈的一集](qi-ren-you-tian.md)
+- [24小时内 特朗普的一个重大失败](chao-san-mu-si.md)
+- [字节TikTok被欧盟罚137亿](dui-niu-tan-qin.md)
+- [网传“甘肃定西5.8级地震”不实](mang-ren-mo-xiang.md)
 
 ## 站内推荐
 
-- [国务院对哈尔滨濒死猪肉事件挂牌督办](https://github.com/vlo808155/hua-she-tian-zu/blob/main/san-xin-er-yi.md)
-- [2027立春除夕春节连一块了](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wen-ji-qi-wu.md)
-- [90岁焦晃再演乾隆](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/nan-yuan-bei-zhe.md)
-- [A股再现奇葩炒作](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zao-bi-tou-guang.md)
-- [2026年，你用 AI 做成的最有成就感的一件事是什么？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/gao-zhan-yuan-zhu.md)
+- [英伟达市值暴涨2.4万亿元](https://github.com/vlo808155/hua-she-tian-zu/blob/main/san-xin-er-yi.md)
+- [吴宜泽锁定年终世界第一](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wen-ji-qi-wu.md)
+- [实测结果来看，Deepseek v4.1flash1214究竟怎么样？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/nan-yuan-bei-zhe.md)
+- [一向以「真诚」打动消费者的胖东来，为何在卡蓓诺洗发水事件中翻车了？若造假属实，企业要承担哪些法律责任？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zao-bi-tou-guang.md)
+- [怎么看待多支团队再次各自报道三元 La–Sc–H 体系在超高压下近室温超导？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/gao-zhan-yuan-zhu.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [执行悬赏令上淘宝了](http://www.movie.hkepx.cn/xiju/5724796.htm)
-- [中国留学生死亡数月 已高度木乃伊化](http://www.play.hengshemaoyi.cn/kongbu/9332705.htm)
-- [我四级听力就这么听的](http://www.movie.hkepx.cn/xiju/9704910.htm)
-- [高市在G20告了中国三状被无视](http://www.movie.hkepx.cn/movie/6633099.htm)
-- [《潜伏》里边，谁最懂生活？](http://www.daogukj.com/qaspagub/)
-- [沈 腾·我 是 钢 铁 侠 我 摊 牌 啦！](http://www.daogukj.com/vbdopqig/)
-- [霍震霆卸任港奥委会会长霍启刚接棒](http://www.daogukj.com/gkqacstr/)
-- [如何看待湖北劲牌宣布2027年起全员每周工作4.5天、年涨薪6000元且不裁员，称这是AI带来的红利？](http://www.play.hengshemaoyi.cn/xiju/9242425.htm)
-- [“电脑能修就不换”](http://www.movie.hkepx.cn/xiju/7400834.htm)
-- [复旦副教授用Excel列公式编数据，公式忘删了，上传官网了！](http://www.movie.hkepx.cn/movie/0023586.htm)
-- [一顿好早餐要有“双蛋白”](http://www.daogukj.com/qkmfzgih/)
-- [劲牌全员涨薪6千元 每周工作4天半](http://www.movie.hkepx.cn/xiju/3554870.htm)
-- [网传“甘肃定西5.8级地震”不实](http://www.movie.hkepx.cn/movie/3762082.htm)
-- [苹果收紧Apple账户限制](http://www.daogukj.com/pgcqzahm/)
-- [黄仁勋对企业 5% 末等淘汰的看法有道理吗？](http://www.play.hengshemaoyi.cn/xiju/8334427.htm)
-- [女儿更新后变聪明了，聪明全用在偷看电视上【AI整活放映厅】](http://www.play.hengshemaoyi.cn/kongbu/1028259.htm)
+- [男子多次开房 每次拆一根内存条](http://www.movie.hkepx.cn/xiju/5724796.htm)
+- [字节TikTok被欧盟罚137亿](http://www.play.hengshemaoyi.cn/kongbu/9332705.htm)
+- [《长官我不想干了》](http://www.movie.hkepx.cn/xiju/9704910.htm)
+- [武契奇重任塞尔维亚前进党主席](http://www.movie.hkepx.cn/movie/6633099.htm)
+- [美股大涨之后真正的考验才刚开始](http://www.daogukj.com/qaspagub/)
+- [如果世界上的热武器全部消失，只能用冷兵器对抗，中国会是第一能打的吗？](http://www.daogukj.com/vbdopqig/)
+- [人工除冰VS机器人作业](http://www.daogukj.com/gkqacstr/)
+- [如何看待美国总统特朗普在《爱泼斯坦档案透明法案II》即将生效前几分钟将其否决？](http://www.play.hengshemaoyi.cn/xiju/9242425.htm)
+- [特朗普的否决被否决](http://www.movie.hkepx.cn/xiju/7400834.htm)
+- [王大陆发声](http://www.movie.hkepx.cn/movie/0023586.htm)
+- [高市在G20告了中国三状被无视](http://www.daogukj.com/qkmfzgih/)
+- [日本最害怕的事还是来了](http://www.movie.hkepx.cn/xiju/3554870.htm)
+- [菲律宾副总统莎拉被弹劾，菲律宾政坛将迎来怎样的改变？](http://www.movie.hkepx.cn/movie/3762082.htm)
+- [高迪晒账户余额](http://www.daogukj.com/pgcqzahm/)
+- [猪周期雪上加霜：这下猪肉可能更便宜了](http://www.play.hengshemaoyi.cn/xiju/8334427.htm)
+- [几十元手搓“保暖房”火了 太危险](http://www.play.hengshemaoyi.cn/kongbu/1028259.htm)
 - [统筹好近中远期发展](http://www.play.hengshemaoyi.cn/kongbu/5026604.htm)
-- [ai时代普通人何去何从？](http://www.daogukj.com/5083848)
-- [谁给黑粉说我死了的](http://www.play.hengshemaoyi.cn/kongbu/2968366.htm)
-- [子恒爸爸称子恒两岁半基本确诊自闭症](http://www.movie.hkepx.cn/xiju/6267009.htm)
-- [特厨探店|吃着特别踏实的饭是啥样？！](http://www.movie.hkepx.cn/movie/3929349.htm)
-- [欧盟同意全面开启乌入盟谈判](http://www.movie.hkepx.cn/xiju/3944087.htm)
-- [以军误击致联合国4名维和人员死亡，以军称系炮弹偏离目标所致，其行为将受到哪些处置？](http://www.daogukj.com/5655258)
-- [五粮液原董事长李曙光获刑14年](http://www.daogukj.com/5414627)
-- [大衣哥称已查清抹黑自己的人员](http://www.play.hengshemaoyi.cn/kongbu/5985910.htm)
-- [我国科研团队刷新氢基超导转变温度纪录，该突破对室温超导研究有哪些推动？](http://www.daogukj.com/4208506)
-- [白小纯手雷险胜凌杀](http://www.movie.hkepx.cn/movie/7582088.htm)
-- [个人养老金1.2万额度将清零](http://www.daogukj.com/7752186)
-- [当老婆买了件天湖蓝丝袜…](http://www.movie.hkepx.cn/xiju/4333023.htm)
-- [2名主播用直播打赏洗钱上千万获刑](http://www.movie.hkepx.cn/movie/1247606.htm)
-- [班主任允许学生打半小时雪仗](http://www.movie.hkepx.cn/movie/7511479.htm)
-- [英伟达美股盘前大涨](http://www.play.hengshemaoyi.cn/kongbu/6047889.htm)
-- [怪不得老一辈觉得考公简单](http://www.movie.hkepx.cn/movie/4507886.htm)
-- [国务院对哈尔滨濒死猪肉事件挂牌督办](http://www.movie.hkepx.cn/movie/4528248.htm)
-- [那些初中辍学的农村女生的路该往哪里走？【农村青年录】](http://www.play.hengshemaoyi.cn/xiju/0471860.htm)
+- [当老婆买了件天湖蓝丝袜…](http://www.daogukj.com/5083848)
+- [沈 腾·我 是 钢 铁 侠 我 摊 牌 啦！](http://www.play.hengshemaoyi.cn/kongbu/2968366.htm)
+- [周杰伦以前能捧红蔡依林、南拳妈妈等人，现在为何捧不红曹杨、派伟俊等人？](http://www.movie.hkepx.cn/xiju/6267009.htm)
+- [牌面拉满！空军一号、F-35轮番通场，特朗普亲自下场抛硬币，就为一场大学橄榄球赛！](http://www.movie.hkepx.cn/movie/3929349.htm)
+- [如何看待xQc 用 Claude “咆哮式编程”做游戏？](http://www.movie.hkepx.cn/xiju/3944087.htm)
+- [《我家闹人了》](http://www.daogukj.com/5655258)
+- [谁给黑粉说我死了的](http://www.daogukj.com/5414627)
+- [手机出现这行字 马上拔卡](http://www.play.hengshemaoyi.cn/kongbu/5985910.htm)
+- [【 新 宿 决 战 】前传 秤金次 VS 鹿紫云一【年度动画巡礼】](http://www.daogukj.com/4208506)
+- [哈尔滨冰雪大世界的震撼冰雪奇观](http://www.movie.hkepx.cn/movie/7582088.htm)
+- [广东女孩考上东北气象员爆火](http://www.daogukj.com/7752186)
+- [《复联5》难看到把全球观众都气哭了](http://www.movie.hkepx.cn/xiju/4333023.htm)
+- [复联5退票率](http://www.movie.hkepx.cn/movie/1247606.htm)
+- [伦纳德被曝左膝关节镜手术](http://www.movie.hkepx.cn/movie/7511479.htm)
+- [低温冰冻暴雪三预警齐发](http://www.play.hengshemaoyi.cn/kongbu/6047889.htm)
+- [莎拉39岁弟弟或接棒参加菲大选](http://www.movie.hkepx.cn/movie/4507886.htm)
+- [英伟达市值暴涨2.4万亿元](http://www.movie.hkepx.cn/movie/4528248.htm)
+- [⚡对 对 子 战 神 2026⚡](http://www.play.hengshemaoyi.cn/xiju/0471860.htm)
 - [欧盟因「成瘾性」对TikTok开出19.1亿欧元罚单，TikTok称将上诉，如何看待这一处罚？](http://www.daogukj.com/plfvnmnj/)
-- [不用谢我 举手之劳](http://www.movie.hkepx.cn/xiju/7539806.htm)
-- [点击看我的回应。](http://www.daogukj.com/5346308)
-- [2026年，你用 AI 做成的最有成就感的一件事是什么？](http://www.daogukj.com/mwxqddka/)
-- [薛记炒货被韩国人包围了](http://www.play.hengshemaoyi.cn/xiju/4058318.htm)
-- [2027立春除夕春节连一块了](http://www.play.hengshemaoyi.cn/xiju/4722727.htm)
-- [宇树科技35亿买理财研发不足3亿](http://www.play.hengshemaoyi.cn/kongbu/3811886.htm)
-- [菲律宾副总统莎拉被定罪免职](http://www.play.hengshemaoyi.cn/xiju/3487877.htm)
-- [⚡对 对 子 战 神 2026⚡](http://www.movie.hkepx.cn/xiju/8520841.htm)
-- [90岁焦晃再演乾隆](http://www.movie.hkepx.cn/xiju/7769163.htm)
-- [陈晓新剧4集拿下2个大后果](http://www.play.hengshemaoyi.cn/xiju/1898374.htm)
-- [TikTok回应欧盟委员会罚款19.1亿欧元](http://www.daogukj.com/ictnjmqu/)
-- [说好的暖冬怎么最近那么冷](http://www.movie.hkepx.cn/xiju/2398550.htm)
-- [男孩不想上学被爸爸带出海打渔吐到站不起，这种教育方式可取吗？](http://www.play.hengshemaoyi.cn/kongbu/2975593.htm)
-- [魔鬼加多宝质疑PEL赛训规则](http://www.movie.hkepx.cn/xiju/6233863.htm)
+- [24小时内 特朗普的一个重大失败](http://www.movie.hkepx.cn/xiju/7539806.htm)
+- [假如每天你的灵能都+1%你能在战锤40K的世界中走多远？第2集](http://www.daogukj.com/5346308)
+- [怎么看待多支团队再次各自报道三元 La–Sc–H 体系在超高压下近室温超导？](http://www.daogukj.com/mwxqddka/)
+- [后会友期正片删光文王线](http://www.play.hengshemaoyi.cn/xiju/4058318.htm)
+- [吴宜泽锁定年终世界第一](http://www.play.hengshemaoyi.cn/xiju/4722727.htm)
+- [国务院对哈尔滨猪肉事件挂牌督办](http://www.play.hengshemaoyi.cn/kongbu/3811886.htm)
+- [中国芯片用系统巧劲破解美国封锁](http://www.play.hengshemaoyi.cn/xiju/3487877.htm)
+- [全剧透锐评烂片：复仇者联盟](http://www.movie.hkepx.cn/xiju/8520841.htm)
+- [实测结果来看，Deepseek v4.1flash1214究竟怎么样？](http://www.movie.hkepx.cn/xiju/7769163.htm)
+- [霍启刚回应“接父亲岗位是否有压力”](http://www.play.hengshemaoyi.cn/xiju/1898374.htm)
+- [全年最后一次大促！超多劲爆新史低总有合适的价格能戳中你！【Steam冬促史低游戏推荐#1】](http://www.daogukj.com/ictnjmqu/)
+- [美光科技业绩](http://www.movie.hkepx.cn/xiju/2398550.htm)
+- [怎么看前 Google 首席科学家、吴恩达等联署公开信，反对美国要求下载中国 AI 模型实名登记？](http://www.play.hengshemaoyi.cn/kongbu/2975593.htm)
+- [LGD老板回应凌杀比赛争议](http://www.movie.hkepx.cn/xiju/6233863.htm)
 
 </details>
 
 ## 原始来源
 
-- [印度女演员感叹凌晨1点中国这么安全](https://www.toutiao.com/trending/7719838894184088102/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%2215%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227719838894184088102%22%2C%22hot_board_impr_id%22%3A%2220261218063135A4DA5B2D9C0E4D1FC071%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22)
+- [怎么看Anthropic称，2027 年 AI 发展速度是今年的 10 倍，科学和机器人将迎来大变革？](https://www.zhihu.com/question/2116588866421445398)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: c476382401f1d0353872 -->
+<!-- content-fingerprint: d68b083cc9a427ba60ba -->
