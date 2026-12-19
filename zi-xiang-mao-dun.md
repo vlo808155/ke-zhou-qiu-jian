@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 同事坐顺路车上班，该不该收钱？
+# 莎拉遭罢免后首次公开现身
 
-> 来源：知乎热榜 · 排名：第 10 位 · 热度：65 万热度 · 分类：问答 · 更新：2026-12-19T06:47:16+08:00
+> 来源：今日头条热榜 · 排名：第 10 位 · 热度：4255702 · 分类：热门事件 · 更新：2026-12-19T09:43:19+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“同事坐顺路车上班，该不该收钱？”位列第 10 位，公开热度指标为 65 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据今日头条热榜当前公开榜单，“莎拉遭罢免后首次公开现身”位列第 10 位，公开热度指标为 4255702，榜单分类为“热门事件”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：同事坐我车上下班，我还要绕路接和送，不是很远，我觉得都是同事，算是帮忙，可同事非要给我钱，说是油费，这个钱该收吗？如果不想收，怎么拒绝？
+今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`知乎热榜` `实时热搜` `热点资讯` `问答`
+`今日头条热榜` `实时热搜` `热点资讯` `热门事件`
 
 ## 相关热点
 
-- [互换家乡！东边粉丝勇闯雪山秘境，西边粉丝漫游中式园林](bei-gong-she-ying.md)
-- [涉喀什马鞍山两条文旅信息不实](jing-gong-zhi-niao.md)
-- [男子订婚后因是试管婴儿被退婚](hu-jia-hu-wei.md)
-- [涉喀什、马鞍山两条文旅信息均不实](yu-mu-hun-zhu.md)
+- [明明律师已经很难了，为什么有这么多的中年人义无反顾地投身法考？](bei-gong-she-ying.md)
+- [【纪录片】守护解放西·传承季 第5集 青春“修正”时](jing-gong-zhi-niao.md)
+- [涉喀什马鞍山两条文旅信息不实](hu-jia-hu-wei.md)
+- [汤家凤怒斥少儿读物丑化岳飞](yu-mu-hun-zhu.md)
 
 ## 站内推荐
 
-- [在外裤里穿宽松的裤子才会暖和](https://github.com/vlo808155/hua-she-tian-zu/blob/main/chun-nuan-hua-kai.md)
-- [日本北海道附近海域发生 7.2 级地震，目前情况如何？震感强烈吗？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-zi-qian-jin.md)
-- [星星人成为羊年春晚吉祥物，怎样看待潮玩 IP 与春晚的结合？从商业角度看对泡泡玛特意味着什么？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mang-ren-mo-xiang.md)
-- [如何评价四川一高校学生网购21套演出服，比赛穿过后以「尺码没选对」等为由集体退货？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/chi-zhi-yi-heng.md)
-- [伪人能不能上电梯得看我心情](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xu-xu-ru-sheng.md)
+- [尊界V800召回](https://github.com/vlo808155/hua-she-tian-zu/blob/main/chun-nuan-hua-kai.md)
+- [南方冷得入心入肺](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-zi-qian-jin.md)
+- [刘德华朱丽倩油画婚纱照](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/mang-ren-mo-xiang.md)
+- [人民日报：心疼骑手不点外卖有错吗](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/chi-zhi-yi-heng.md)
+- [你借的共享充电宝或连3C认证都没有](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/xu-xu-ru-sheng.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [大多数985高校已本研倒挂](http://www.movie.hkepx.cn/movie/6811296.htm)
-- [职工医保个人账户资金能买啥](http://www.play.hengshemaoyi.cn/xiju/3874824.htm)
-- [贝森特称：未来比H200更先进芯片或卖给中国，英伟达涨近12%，大空头伯里已买英伟达看涨期权，怎么看？](http://www.movie.hkepx.cn/movie/3422828.htm)
-- [博主举报货车闯红灯、遮号牌，被交警质问“你以为你这样很正义吗”，当地回应：已对货车处罚并记分，将依纪依规对当事民警进行问责（编辑：卓光）](http://www.daogukj.com/ydwohxdl/)
-- [虞书欣神之十秒](http://www.movie.hkepx.cn/xiju/2720207.htm)
-- [黄子韬徐艺洋儿子长这么高了](http://www.movie.hkepx.cn/movie/8905156.htm)
-- [我的角色【原神旅途正长 × bilibilionly】](http://www.play.hengshemaoyi.cn/kongbu/4650184.htm)
-- [5年初恋死在30分钟视频里](http://www.movie.hkepx.cn/movie/6751227.htm)
-- [鸠山由纪夫再次谢罪](http://www.play.hengshemaoyi.cn/xiju/9709821.htm)
-- [suk 青稚白小纯](http://www.play.hengshemaoyi.cn/xiju/9998507.htm)
-- [如何看安卓版微信被攻破，只需发送好友申请，无需同意即可执行恶意代码，腾讯是如何实现全量修复的？](http://www.movie.hkepx.cn/movie/6134002.htm)
-- [日本北海道附近海域发生 7.2 级地震，目前情况如何？震感强烈吗？](http://www.movie.hkepx.cn/xiju/5097281.htm)
-- [曝短剧演员赵早儿死因](http://www.movie.hkepx.cn/xiju/1723334.htm)
-- [如何看待 ISC 2027（国际超算竞赛）主办方静默移除所有入围的中国大陆高校队伍？](http://www.daogukj.com/8560862)
-- [日经发社论痛批高市政府近 40 年首度下调消费税「缺乏大局观、必留祸根」，谁来为高市的「慷慨」买单？](http://www.movie.hkepx.cn/movie/0534103.htm)
-- [孔刘宋慧乔新剧半裸镜头](http://www.daogukj.com/egppjxgx/)
-- [外交部回应卢卡申科涉华表态](http://www.daogukj.com/kdnhmkcj/)
-- [不建议贴“私密贴”泡温泉](http://www.daogukj.com/khgfsqiu/)
-- [八旬母亲寒夜陪50岁儿子摆摊洗车](http://www.movie.hkepx.cn/xiju/9522986.htm)
-- [“雨爱，但是冻雨”](http://www.daogukj.com/sygihuae/)
-- [为何越来越多老师不愿当班主任](http://www.daogukj.com/sucemorm/)
-- [917吨猪肉跨三省无人拦](http://www.movie.hkepx.cn/xiju/6593136.htm)
-- [普京与泽连斯基做出罕见政治表态](http://www.daogukj.com/pencausq/)
-- [中纪委连打两“虎”](http://www.play.hengshemaoyi.cn/kongbu/7286865.htm)
-- [杜特尔特狱中哀叹：那可是我的女儿](http://www.daogukj.com/2517745)
-- [涉喀什、马鞍山两条文旅信息均不实](http://www.play.hengshemaoyi.cn/xiju/7099374.htm)
+- [【深渊的呼唤Ⅹ】宣传视频——《狱城狂欢-Chrome Rebellion》首发： —— “你，对就是你！你对周遭感到憎恶吗？”](http://www.movie.hkepx.cn/movie/6811296.htm)
+- [男子订婚后因是试管婴儿被退婚](http://www.play.hengshemaoyi.cn/xiju/3874824.htm)
+- [江汽集团致歉](http://www.movie.hkepx.cn/movie/3422828.htm)
+- [日本7.2级强震：监控镜头明显晃动](http://www.daogukj.com/ydwohxdl/)
+- [伪人能不能上电梯得看我心情](http://www.movie.hkepx.cn/xiju/2720207.htm)
+- [【微电影】星河外卖员：智械危机](http://www.movie.hkepx.cn/movie/8905156.htm)
+- [如何评价四川一高校学生网购21套演出服，比赛穿过后以「尺码没选对」等为由集体退货？](http://www.play.hengshemaoyi.cn/kongbu/4650184.htm)
+- [游乐场多名男子隔玻璃亲吻美人鱼](http://www.movie.hkepx.cn/movie/6751227.htm)
+- [2026年的3D打印，进化成什么样了？](http://www.play.hengshemaoyi.cn/xiju/9709821.htm)
+- [博主举报货车闯红灯、遮号牌，被交警质问“你以为你这样很正义吗”，当地回应：已对货车处罚并记分，将依纪依规对当事民警进行问责（编辑：卓光）](http://www.play.hengshemaoyi.cn/xiju/9998507.htm)
+- [三部门联合调查组发布「尊界V800事件」调查结果，因结构强度设计问题断裂，哪些信息值得关注？](http://www.movie.hkepx.cn/movie/6134002.htm)
+- [南方冷得入心入肺](http://www.movie.hkepx.cn/xiju/5097281.htm)
+- [章莹颖遇害近10年连头发都找不到](http://www.movie.hkepx.cn/xiju/1723334.htm)
+- [南京地铁机场线列车进站时发生弓网打火，乘客破窗逃生，故障可能由什么引起？遇到类似情况该不该破窗？](http://www.daogukj.com/8560862)
+- [马思纯拍的李沁绝美](http://www.movie.hkepx.cn/movie/0534103.htm)
+- [武汉交警提示：非必要不出门](http://www.daogukj.com/egppjxgx/)
+- [章莹颖父亲怒问凶手凭什么活着](http://www.daogukj.com/kdnhmkcj/)
+- [《我家闹人了》](http://www.daogukj.com/khgfsqiu/)
+- [小伙全麻手术后狂飙英文，清醒后称完全不知道说了什么，为啥会这样？](http://www.movie.hkepx.cn/xiju/9522986.htm)
+- [如果《复联5》按原计划拍成康之王朝，观感会不会好很多？因演员风波舍弃征服者康主线，对MCU影响有多大？](http://www.daogukj.com/sygihuae/)
+- [张昊玥 虞书欣](http://www.daogukj.com/sucemorm/)
+- [花洒长期不清洁 当心洗出肺感染](http://www.movie.hkepx.cn/xiju/6593136.htm)
+- [石破茂嘲讽高市早苗又站最后一排](http://www.daogukj.com/pencausq/)
+- [尊界刹车踏板断裂原因公布](http://www.play.hengshemaoyi.cn/kongbu/7286865.htm)
+- [考研](http://www.daogukj.com/2517745)
+- [汤家凤怒斥少儿读物丑化岳飞](http://www.play.hengshemaoyi.cn/xiju/7099374.htm)
 - [三张图读懂中央农村工作会议](http://www.movie.hkepx.cn/xiju/5387412.htm)
-- [刘宇宁回丹东哭了](http://www.movie.hkepx.cn/movie/2763004.htm)
-- [《我家闹人了》](http://www.movie.hkepx.cn/xiju/8265001.htm)
-- [《你看我像啥》](http://www.daogukj.com/pbivxwuy/)
-- [明年5000万部新手机用二手内存](http://www.daogukj.com/msnbkunl/)
-- [何猷君甲亢哥因C罗相互攀比](http://www.play.hengshemaoyi.cn/xiju/7672549.htm)
-- [互换家乡！东边粉丝勇闯雪山秘境，西边粉丝漫游中式园林](http://www.movie.hkepx.cn/movie/3294285.htm)
-- [聚众银乱？荣梓杉涉嫌强奸罪被刑拘！从朱朝阳到荣某某，荣梓杉经历了什么？](http://www.play.hengshemaoyi.cn/xiju/6588219.htm)
-- [人民日报谈百万捐款实为1毛](http://www.daogukj.com/7751528)
-- [苏轼×辛弃疾｜两大豪放派词人，以词会友，言出即法随](http://www.movie.hkepx.cn/xiju/5949359.htm)
-- [日本北海道发生7.2级地震](http://www.movie.hkepx.cn/movie/9383605.htm)
-- [游乐场多名男子隔玻璃亲吻美人鱼](http://www.daogukj.com/0705031)
-- [日本北海道7.2级地震现场画面](http://www.play.hengshemaoyi.cn/xiju/5146269.htm)
-- [日本北海道7.2级地震](http://www.daogukj.com/iaxbxgkd/)
-- [胡桃单曲《嗷》最终版【原神旅途正长 × bilibilionly】](http://www.play.hengshemaoyi.cn/kongbu/4178422.htm)
-- [广西降温有多冷 猫猫狗狗组团烤火](http://www.play.hengshemaoyi.cn/kongbu/4736622.htm)
-- [雨雪将进最强时段 湖北“黑得发紫”](http://www.play.hengshemaoyi.cn/kongbu/1310456.htm)
+- [尊界刹车结构强度设计问题导致断裂](http://www.movie.hkepx.cn/movie/2763004.htm)
+- [《你看我像啥》](http://www.movie.hkepx.cn/xiju/8265001.htm)
+- [2027 考研初试开考，今年共有347万人报名，你有什么话想送给今年的考研人？](http://www.daogukj.com/pbivxwuy/)
+- [一口气跳完2026年热门舞蹈！](http://www.daogukj.com/msnbkunl/)
+- [大多数985高校已本研倒挂](http://www.play.hengshemaoyi.cn/xiju/7672549.htm)
+- [明明律师已经很难了，为什么有这么多的中年人义无反顾地投身法考？](http://www.movie.hkepx.cn/movie/3294285.htm)
+- [如何评价蔡浩宇的AI新游《Whispers from the Star》（《群星低语》）宣布停服？](http://www.play.hengshemaoyi.cn/xiju/6588219.htm)
+- [田曦薇星光大赏待遇](http://www.daogukj.com/7751528)
+- [“雨爱，但是冻雨”](http://www.movie.hkepx.cn/xiju/5949359.htm)
+- [“尊界V800事件”调查结果发布](http://www.movie.hkepx.cn/movie/9383605.htm)
+- [Creme 官宣加盟 JDG，如何评价他在 TES 时期的整体表现？你对他的未来有哪些期待？](http://www.daogukj.com/0705031)
+- [3元一条的差评拖垮60万小店](http://www.play.hengshemaoyi.cn/xiju/5146269.htm)
+- [外交部连发4个严重](http://www.daogukj.com/iaxbxgkd/)
+- [自二十世纪以来，物理学最大的失误是什么？](http://www.play.hengshemaoyi.cn/kongbu/4178422.htm)
+- [曝短剧演员赵早儿死因](http://www.play.hengshemaoyi.cn/kongbu/4736622.htm)
+- [为什么唐诗喜欢以“汉”指代“唐”？](http://www.play.hengshemaoyi.cn/kongbu/1310456.htm)
 - [2027年三农工作怎么干](http://www.movie.hkepx.cn/xiju/9594303.htm)
-- [甲亢哥问何猷君是不是亿万富翁](http://www.daogukj.com/3727264)
-- [高迪公关晒与大美聊天记录](http://www.movie.hkepx.cn/movie/8918029.htm)
-- [下雪之后记得及时洗车](http://www.daogukj.com/5225618)
-- [以色列新总理何许人也](http://www.daogukj.com/7483927)
-- [南方冷得入心入肺](http://www.daogukj.com/hmowpwmp/)
-- [男子订婚后因是试管婴儿被退婚](http://www.movie.hkepx.cn/movie/8474409.htm)
+- [多地鼓励休一周休2.5天](http://www.daogukj.com/3727264)
+- [兄弟，这次是真的没办法了......](http://www.movie.hkepx.cn/movie/8918029.htm)
+- [⚡《新念诗之王》｜ 赵本山巡演美国场⚡【AI MV大赛】](http://www.daogukj.com/5225618)
+- [本溪市委书记王永威当选辽宁省委常委](http://www.daogukj.com/7483927)
+- [江淮：召回25321辆尊界汽车](http://www.daogukj.com/hmowpwmp/)
+- [涉喀什马鞍山两条文旅信息不实](http://www.movie.hkepx.cn/movie/8474409.htm)
 
 </details>
 
 ## 原始来源
 
-- [同事坐顺路车上班，该不该收钱？](https://www.zhihu.com/question/2048365150541976010)
+- [莎拉遭罢免后首次公开现身](https://www.toutiao.com/trending/7720241005304152118/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%221%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227720241005304152118%22%2C%22hot_board_impr_id%22%3A%2220261219094318E4AC71725347A947A36B%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 63a3af9206d5b1efde41 -->
+<!-- content-fingerprint: bab00eff5dcd7eeeef1a -->
