@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 印度公布军用机器人「塔拉」，可手持步枪行进，这一军用机器人属于什么水平的？
+# 当你梦见在商场被丧尸包围【第一人称一镜到底】（胆小慎入）【AI全民制作人】
 
-> 来源：知乎热榜 · 排名：第 11 位 · 热度：177 万热度 · 分类：问答 · 更新：2026-12-21T09:25:13+08:00
+> 来源：哔哩哔哩热门 · 排名：第 11 位 · 热度：942298 · 分类：GMV · 更新：2026-12-21T15:44:51+08:00
 
 ## 热点正文
 
-根据知乎热榜当前公开榜单，“印度公布军用机器人「塔拉」，可手持步枪行进，这一军用机器人属于什么水平的？”位列第 11 位，公开热度指标为 177 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“当你梦见在商场被丧尸包围【第一人称一镜到底】（胆小慎入）【AI全民制作人】”位列第 11 位，公开热度指标为 942298，榜单分类为“GMV”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：据印度《经济时报》当地时间12月16日报道，在印度“胜利日”庆祝前夕，陆军参谋长迪拉杰·塞思将军的官邸内展出了一批武装机器人及先进军事技术。 总部位于班加罗尔的初创公司“通用自主”所研发的人形机器人“塔拉”亮相，现场同时展出的还有机器骡、无人机及其他各类防务装备。
+来源公开摘要显示：喜欢的可以投个币支持一下，做这种一镜到底还是挺费积分的，币可以换积分，感谢。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`知乎热榜` `实时热搜` `热点资讯` `问答`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `GMV`
 
 ## 相关热点
 
-- [得了癌症，我们医生可能死的最快，因为太过了解，所以对它的恐惧远超普通人](han-dan-xue-bu.md)
-- [公务员等三类人员不得弹性延迟退休](qi-ren-you-tian.md)
-- [黄景瑜问沈腾李宛妲是胡先煦女友吗](chao-san-mu-si.md)
-- [如何看待媒体最新重大发现称「中文是可以编程的」？](dui-niu-tan-qin.md)
+- [80岁罗家英自曝肌肉流失已站不稳](han-dan-xue-bu.md)
+- [胡先煦李宛妲是圈内公开了吧](qi-ren-you-tian.md)
+- [沈腾孙红雷于和伟退场偷感好重](chao-san-mu-si.md)
+- [女子在出租房做饭时离开厨房，返回后不到2分钟发生燃气爆炸，法院认定其全责，爆炸原因可能是啥？如何解读？](dui-niu-tan-qin.md)
 
 ## 站内推荐
 
-- [上海出租车司机称收入明显增加](https://github.com/vlo808155/hua-she-tian-zu/blob/main/yi-xin-yi-yi.md)
-- [梅拉尼娅发G20合影高市早苗只露头发](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wang-mei-zhi-ke.md)
-- [吴宜泽苏格兰公开赛夺冠](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yan-er-dao-ling.md)
-- [执意独自登顶结果酿成悲剧，926川西贡嘎金银山登山事故](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/xuan-liang-ci-gu.md)
-- [全国多地气温创下半年新低 何时回升](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hai-kuo-tian-kong.md)
+- [甲亢哥日本行遇冷](https://github.com/vlo808155/hua-she-tian-zu/blob/main/yi-xin-yi-yi.md)
+- [嫌母丑员工被辞退后下跪认错被拒](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wang-mei-zhi-ke.md)
+- [网传漫威迪士尼计划发行《复仇者联盟 5》3小时45分钟导演剪辑版，补回超75分钟删减内容，可信度如何？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yan-er-dao-ling.md)
+- [《子弹般の拳头》](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/xuan-liang-ci-gu.md)
+- [GPT6.3+可灵4.5所做出的神级电锯人打雪仗动画。我先眩晕瘫坐了。](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/hai-kuo-tian-kong.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [沈腾黄景瑜知道自己闯祸了吗](http://www.play.hengshemaoyi.cn/kongbu/9638512.htm)
-- [2027 考研初试结束，这一路你有什么经历和感受想与大家分享？现在最想做的一件事是什么？](http://www.play.hengshemaoyi.cn/kongbu/5255973.htm)
-- [41岁C罗身体年龄只有28.9岁](http://www.play.hengshemaoyi.cn/xiju/1323390.htm)
-- [根本没有这样的联动方式！！！！！](http://www.movie.hkepx.cn/movie/5991338.htm)
-- [天理看好了，打个响指你不炸了么？](http://www.daogukj.com/lxoougkn/)
-- [全国多地气温创下半年新低 何时回升](http://www.daogukj.com/8326428)
-- [中国不打第一枪也绝不让日本打第二枪](http://www.movie.hkepx.cn/xiju/5072880.htm)
-- [如何理解“两个更好统筹”](http://www.play.hengshemaoyi.cn/kongbu/4154286.htm)
-- [隋坡做菜|一块羊肉五种做法!看完就是羊肉精通！](http://www.daogukj.com/1022614)
-- [如何看待中科大本科生曾之豪举报北大数院院长刘若川？](http://www.movie.hkepx.cn/xiju/7621812.htm)
-- [养老金明年将适当提高](http://www.movie.hkepx.cn/movie/2413887.htm)
-- [于和伟星光大赏内场与宋佳热聊](http://www.movie.hkepx.cn/xiju/7532931.htm)
-- [黄景瑜问沈腾李宛妲是胡先煦女友吗](http://www.daogukj.com/kbhgllhh/)
-- [我们拍到了蓝鲸！](http://www.play.hengshemaoyi.cn/kongbu/9138600.htm)
-- [“80后死亡人数”刷屏 背后谁是推手](http://www.daogukj.com/1222828)
-- [笔记本电脑价格疯涨愁死商家，商家称销量下滑四成，你也会因涨价而延迟购机吗？电脑可能最早何时迎降价？](http://www.daogukj.com/ttvulxwh/)
-- [尊界「刹车门」水落石出，懂车帝仅回复「唉」，这声叹息背后有哪些未尽之意？](http://www.movie.hkepx.cn/xiju/9490112.htm)
-- [安雯9年替夫偿还千万债务](http://www.play.hengshemaoyi.cn/kongbu/2448364.htm)
-- [说方言真的影响面相吗？有什么依据？](http://www.play.hengshemaoyi.cn/kongbu/7077924.htm)
-- [小时候我就这样打架](http://www.daogukj.com/qxdtupzr/)
-- [复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】](http://www.movie.hkepx.cn/xiju/3795229.htm)
-- [宫百万饲主被指撒谎，曝负责抓捕的系基辅警方，该案已刑事立案，到底啥情况？在乌克兰私养白虎到底合不合法？](http://www.play.hengshemaoyi.cn/xiju/9364806.htm)
-- [美星舰第16次试飞被叫停](http://www.play.hengshemaoyi.cn/kongbu/6374223.htm)
-- [AI的钱到底被谁赚走了](http://www.daogukj.com/8473621)
-- [现在怎么没有C919的消息了？](http://www.play.hengshemaoyi.cn/xiju/8338406.htm)
-- [《崩坏：星穹铁道》×《绝区零》联动PV——「戏剧之王」](http://www.movie.hkepx.cn/xiju/0754538.htm)
-- [沈腾这么小的字给谁看呢](http://www.play.hengshemaoyi.cn/kongbu/5781488.htm)
-- [超人嘘嘘模拟器](http://www.daogukj.com/nddpfxtw/)
-- [PEL按闹分配处罚太傲慢](http://www.play.hengshemaoyi.cn/xiju/9984950.htm)
-- [上海出租车司机称流水翻倍](http://www.play.hengshemaoyi.cn/xiju/2491157.htm)
-- [人民日报谈濒死猪肉事件](http://www.daogukj.com/0923785)
-- [87版红楼梦晴雯饰演者安雯去世](http://www.daogukj.com/ytapmyxr/)
-- [周瑜真的是被诸葛亮气死的吗？为什么正史里说他“性度恢廓”，演义里却成了小气鬼？](http://www.play.hengshemaoyi.cn/xiju/1851076.htm)
-- [“山西大同出现野生豹子”系谣言](http://www.daogukj.com/3735760)
-- [婴儿心脏手术被做肺组织剥离后病逝](http://www.play.hengshemaoyi.cn/xiju/3653492.htm)
-- [直接或推动返还群众财物3132.1亿元](http://www.play.hengshemaoyi.cn/kongbu/9516440.htm)
-- [浴帽式保鲜膜增塑剂超标不能用？不实](http://www.play.hengshemaoyi.cn/xiju/3976579.htm)
-- [87版红楼梦已有多位演员离世](http://www.play.hengshemaoyi.cn/xiju/6722922.htm)
-- [郭帆透露《流浪地球 3》还在赶工，此前发布的为正片片段，最晚上映前 11 天必须交片，这么赶吗？](http://www.daogukj.com/0437875)
-- [张嘉益秦海璐获年度影响力剧集演员](http://www.play.hengshemaoyi.cn/xiju/2841762.htm)
-- [租客做饭遇燃气爆炸离世 法院判了](http://www.movie.hkepx.cn/xiju/4010771.htm)
-- [“谁的蓝牙耳机掉这了？”](http://www.daogukj.com/cvgkgyqv/)
-- [上海出租车新规](http://www.daogukj.com/afffhqsf/)
-- [脑婆，你带我走吧带我走吧！！！【泛式】](http://www.movie.hkepx.cn/movie/4359740.htm)
-- [多位艺人没绷住](http://www.daogukj.com/zaudsbpz/)
-- [“大睡理论”火到国外](http://www.daogukj.com/riicnlnn/)
-- [梅拉尼娅发G20合影高市早苗只露头发](http://www.movie.hkepx.cn/movie/3461436.htm)
-- [粉色小蛋糕制作中...](http://www.movie.hkepx.cn/xiju/6388091.htm)
-- [AI视频对日本动漫的冲击到底有多大？](http://www.play.hengshemaoyi.cn/kongbu/2494793.htm)
-- [有没有大佬能预测一下3年后的AI？](http://www.daogukj.com/9288361)
+- [花3万多装的楼梯像满地掉头发](http://www.play.hengshemaoyi.cn/kongbu/9638512.htm)
+- [韶山毛泽东同志纪念馆延长开放时间](http://www.play.hengshemaoyi.cn/kongbu/5255973.htm)
+- [AG领域风波不能一罚了之](http://www.play.hengshemaoyi.cn/xiju/1323390.htm)
+- [“再来一次”](http://www.movie.hkepx.cn/movie/5991338.htm)
+- [为什么现在越来越少宣传老师这个职业是「园丁」「蜡烛」了？](http://www.daogukj.com/lxoougkn/)
+- [GPT6.3+可灵4.5所做出的神级电锯人打雪仗动画。我先眩晕瘫坐了。](http://www.daogukj.com/8326428)
+- [2026最“荒诞”的网红城市，去了一趟我不烧心了](http://www.movie.hkepx.cn/xiju/5072880.htm)
+- [超人嘘嘘模拟器](http://www.play.hengshemaoyi.cn/kongbu/4154286.htm)
+- [独居](http://www.daogukj.com/1022614)
+- [脑婆，你带我走吧带我走吧！！！【泛式】](http://www.movie.hkepx.cn/xiju/7621812.htm)
+- [横店被“杀死”了吗](http://www.movie.hkepx.cn/movie/2413887.htm)
+- [金店忙疯了](http://www.movie.hkepx.cn/xiju/7532931.htm)
+- [沈腾孙红雷于和伟退场偷感好重](http://www.daogukj.com/kbhgllhh/)
+- [高位截瘫 13 年消防员朱铭骏去世，年仅 34 岁，你有什么想对他说的？](http://www.play.hengshemaoyi.cn/kongbu/9138600.htm)
+- [上海市交通委：清退8万人、8万辆车不实](http://www.daogukj.com/1222828)
+- [现场给松伦秀操作，竟只能不完全通关？不完全燃烧上手体验究竟如何？](http://www.daogukj.com/ttvulxwh/)
+- [新质生产力等重点领域投资较快增长](http://www.movie.hkepx.cn/xiju/9490112.htm)
+- [当一个城市中大量出现乘客拿着手机在出租车旁叫网约车的现象，说明了什么问题？](http://www.play.hengshemaoyi.cn/kongbu/2448364.htm)
+- [中国第一个广播节目主持人徐曼去世](http://www.play.hengshemaoyi.cn/kongbu/7077924.htm)
+- [伤膝盖的2种运动很多人天天做](http://www.daogukj.com/qxdtupzr/)
+- [地方政府隐性债务于 2028 年底前清零，意味着什么？如何解读？](http://www.movie.hkepx.cn/xiju/3795229.htm)
+- [台南竟给安倍晋三立铜像](http://www.play.hengshemaoyi.cn/xiju/9364806.htm)
+- [亲戚总是给我的小孩喂酒，我该如何委婉地拒绝呢？](http://www.play.hengshemaoyi.cn/kongbu/6374223.htm)
+- [上海打车新规下的司机与乘客](http://www.daogukj.com/8473621)
+- [加拿大将向乌克兰提供31.5亿美元资金](http://www.play.hengshemaoyi.cn/xiju/8338406.htm)
+- [如何看待媒体最新重大发现称「中文是可以编程的」？](http://www.movie.hkepx.cn/xiju/0754538.htm)
+- [老虎踩塌冰面乱七八糟地跑了](http://www.play.hengshemaoyi.cn/kongbu/5781488.htm)
+- [对台湾广播主持人徐曼逝世](http://www.daogukj.com/nddpfxtw/)
+- [高速上凌晨三车逆行 正向司机懵了](http://www.play.hengshemaoyi.cn/xiju/9984950.htm)
+- [根本没有这样的联动方式！！！！！](http://www.play.hengshemaoyi.cn/xiju/2491157.htm)
+- [为什么睡够8小时还是疲惫](http://www.daogukj.com/0923785)
+- [初代跑男五哈合体](http://www.daogukj.com/ytapmyxr/)
+- [王嘉尔演唱会](http://www.play.hengshemaoyi.cn/xiju/1851076.htm)
+- [如何看待某央企高管为给女儿准备「体面嫁妆」，把上市公司重组内幕消息告诉准女婿，最终翁婿双双获刑？](http://www.daogukj.com/3735760)
+- [2026，你最想分享的一段人文漫游经历是什么？](http://www.play.hengshemaoyi.cn/xiju/3653492.htm)
+- [湖南卫视跨年第四波阵容](http://www.play.hengshemaoyi.cn/kongbu/9516440.htm)
+- [“山西大同出现野生豹子”系谣言](http://www.play.hengshemaoyi.cn/xiju/3976579.htm)
+- [倘若我分别不用笔、墨、纸、砚、手写字呢？](http://www.play.hengshemaoyi.cn/xiju/6722922.htm)
+- [董洁潘粤明儿子留长发](http://www.daogukj.com/0437875)
+- [王楚然座位从第六排到第一排](http://www.play.hengshemaoyi.cn/xiju/2841762.htm)
+- [复联5前传：蜘蛛侠大战死侍＆金刚狼【复联5平行宇宙】](http://www.movie.hkepx.cn/xiju/4010771.htm)
+- [如何看待 21 日江淮汽车开盘跌超 7%？后续还会继续下跌吗？](http://www.daogukj.com/cvgkgyqv/)
+- [拼多多年度好物分享](http://www.daogukj.com/afffhqsf/)
+- [上海交通委称新规后运力供应基本充足，市民却反馈打车难，市民体感和监控数据为什么有这么大的差异？](http://www.movie.hkepx.cn/movie/4359740.htm)
+- [毛宁向世界分享AI复原后的圆明园](http://www.daogukj.com/zaudsbpz/)
+- [【汪汪队立大功大电影3：勇闯恐龙岛】汪汪队是驯龙高手！](http://www.daogukj.com/riicnlnn/)
+- [嫌母丑员工被辞退后下跪认错被拒](http://www.movie.hkepx.cn/movie/3461436.htm)
+- [找对象千万不能找岁数大的](http://www.movie.hkepx.cn/xiju/6388091.htm)
+- [霍启刚接郭晶晶下班](http://www.play.hengshemaoyi.cn/kongbu/2494793.htm)
+- [安雯曾9年替夫偿还千万债务](http://www.daogukj.com/9288361)
 
 </details>
 
 ## 原始来源
 
-- [印度公布军用机器人「塔拉」，可手持步枪行进，这一军用机器人属于什么水平的？](https://www.zhihu.com/question/2116793710335878443)
+- [当你梦见在商场被丧尸包围【第一人称一镜到底】（胆小慎入）【AI全民制作人】](https://b23.tv/BV1zymSzGEaZ)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 813a1e01c59750bca882 -->
+<!-- content-fingerprint: 934d85df28e609a68cea -->
