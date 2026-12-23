@@ -2,11 +2,11 @@
 
 # “霍尔果斯数万车辆滞留”不实
 
-> 来源：百度热搜 · 排名：第 10 位 · 热度：6851982 · 分类：辟谣 · 更新：2026-12-23T07:46:57+08:00
+> 来源：百度热搜 · 排名：第 10 位 · 热度：6856131 · 分类：辟谣 · 更新：2026-12-23T12:12:13+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，““霍尔果斯数万车辆滞留”不实”位列第 10 位，公开热度指标为 6851982，榜单分类为“辟谣”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，““霍尔果斯数万车辆滞留”不实”位列第 10 位，公开热度指标为 6856131，榜单分类为“辟谣”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
 来源公开摘要显示：近日，网传霍尔果斯数万车辆滞留、运费暴跌是谣言，车辆为预约排号等候通关，口岸正常有序。
 
@@ -18,74 +18,74 @@
 
 ## 相关热点
 
-- [多地医保缴费年限延至男30女25](yu-mu-hun-zhu.md)
-- [新疆霍尔果斯“运费暴跌”不实](dong-shi-xiao-pin.md)
-- [如何看待许昕在直播中要找官方封网友号，并表示「被普通老百姓这么贬低」「上海队有几个成绩比我好的」？](han-dan-xue-bu.md)
-- [“我想守护他们，仅此而已！”](qi-ren-you-tian.md)
+- [厉娜20年老粉脱粉](yu-mu-hun-zhu.md)
+- [3名男子编造中金公司谣言被罚](dong-shi-xiao-pin.md)
+- [美国国会通过《2026 年出口管制现代化法案》，意味着什么？](han-dan-xue-bu.md)
+- [老中，你终于觉醒系统了！](qi-ren-you-tian.md)
 
 ## 站内推荐
 
-- [老中，你终于觉醒系统了！](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ri-xin-yue-yi.md)
-- [别把豪车降价当捡漏](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-jian-shuang-diao.md)
-- [泰国一荒岛被曝超200人遭拘禁](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yin-zhen-zhi-ke.md)
-- [教师形象不该靠统一发型和服装塑造](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/fen-fa-tu-qiang.md)
-- [俄罗斯一地近零下60度被冻雾笼罩](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yin-ren-ru-sheng.md)
+- [交警怒吼“快走开” 10秒后车祸发生](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ri-xin-yue-yi.md)
+- [刘强东决定注资后 追觅安全了吗](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-jian-shuang-diao.md)
+- [造景贴纸成为年轻人的解压新宠](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yin-zhen-zhi-ke.md)
+- [国际空间站冷却系统发生故障](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/fen-fa-tu-qiang.md)
+- [朝鲜：日本再次暴露危险侵略意图](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yin-ren-ru-sheng.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [存12万元被点钞机震落1700元](http://www.daogukj.com/1906233)
-- [台南安倍铜像放山上区 刺客也姓山上](http://www.movie.hkepx.cn/movie/8207551.htm)
-- [妈妈，只求你平安喜乐：](http://www.daogukj.com/dztmbdzh/)
-- [孟晚舟夫妇现身刘德华演唱会](http://www.play.hengshemaoyi.cn/xiju/8938178.htm)
-- [为什么中国人能占据着世界最好的一块土地？](http://www.movie.hkepx.cn/xiju/7262543.htm)
-- [苏梅岛](http://www.play.hengshemaoyi.cn/xiju/2968049.htm)
-- [装机确定要 32GB 内存，为以后升级到 64GB 留余地，该选单条 32GB 还是两条 16GB？](http://www.movie.hkepx.cn/xiju/4947300.htm)
-- [我国邮政快递市场规模持续壮大](http://www.movie.hkepx.cn/xiju/5761043.htm)
-- [知情人：京东注资追觅约20亿](http://www.play.hengshemaoyi.cn/xiju/6262773.htm)
-- [油价将于12月24日24时调整](http://www.play.hengshemaoyi.cn/xiju/1312342.htm)
-- [影视剧换掉一位女主角有多贵](http://www.movie.hkepx.cn/movie/5688642.htm)
-- [美股收盘：芯片股暴跌 英伟达跌超4%](http://www.daogukj.com/jvdbiekb/)
-- [王楚然 出圈](http://www.play.hengshemaoyi.cn/xiju/5739203.htm)
-- [如何看待许昕在直播中要找官方封网友号，并表示「被普通老百姓这么贬低」「上海队有几个成绩比我好的」？](http://www.movie.hkepx.cn/xiju/4016086.htm)
-- [谁能吃到最大的“追觅红利”](http://www.movie.hkepx.cn/movie/2656990.htm)
-- [东北万能胶水 H₂O原浆](http://www.play.hengshemaoyi.cn/kongbu/7891766.htm)
-- [《七界梦谭》公测定档1月8日 | 请神赴会，此生无忧](http://www.movie.hkepx.cn/movie/6948720.htm)
-- [【BLG】Diable，菠萝来啦！](http://www.movie.hkepx.cn/movie/3077263.htm)
-- [如果异种病毒入侵世界，十二星座决定你的专属变身 第一期 （中）](http://www.movie.hkepx.cn/movie/1951037.htm)
-- [研究发现脑溢血患者多半爱干这8事](http://www.daogukj.com/0012222)
-- [“我想守护他们，仅此而已！”](http://www.movie.hkepx.cn/movie/6159585.htm)
-- [王鸥新造型惊艳出圈](http://www.movie.hkepx.cn/xiju/3354539.htm)
-- [李健喊话《再别康桥》作曲者收版权费](http://www.movie.hkepx.cn/movie/4882379.htm)
-- [蒙淇淇力挺肖战](http://www.movie.hkepx.cn/movie/1975079.htm)
-- [不存在的“公车上书”！营销大师康有为卑鄙的一生](http://www.play.hengshemaoyi.cn/xiju/7696476.htm)
-- [星舰飞船与助推器被“筷子”夹住](http://www.movie.hkepx.cn/xiju/1921854.htm)
-- [SpaceX“筷子”夹完助推器夹飞船](http://www.daogukj.com/4901061)
-- [曝一汽车品牌方向盘加热功能仅提供两次试用机会，永久使用需要额外付费，是真的吗？这合理吗？](http://www.daogukj.com/jetdabgu/)
-- [浏阳烟花厂爆炸 73名公职人员被问责](http://www.daogukj.com/7091816)
-- [这谁看了不迷糊？！爆肝1000+张原画 古法手搓](http://www.movie.hkepx.cn/movie/5119801.htm)
-- [内塔尼亚胡呼吁推翻以色列新政府，特拉维夫再爆反政府示威活动，以色列政局可能如何变动？](http://www.daogukj.com/eozvjcki/)
-- [女子租房要求必须安静，入住第二天被鸟吵醒，起诉中介要求赔偿被法院驳回，如何从法律角度解读？](http://www.movie.hkepx.cn/movie/3647409.htm)
-- [李乃文在暗示谁](http://www.daogukj.com/olnmglro/)
-- [如何看待比亚迪「西安号」4472台新车运抵西班牙港口，卸货6天后遭遇风暴海浪侵袭起火受损严重？](http://www.movie.hkepx.cn/movie/0305763.htm)
-- [苹果Vision Pro多个门店几个月卖不出一台，美国99%门店已无法到店取货，如何评价这一战略收缩？](http://www.movie.hkepx.cn/xiju/5270802.htm)
-- [新疆霍尔果斯“运费暴跌”不实](http://www.daogukj.com/novgnuvs/)
-- [三个月减四十斤考上却不快乐](http://www.movie.hkepx.cn/movie/5479779.htm)
-- [泰国一荒岛被曝超200人遭拘禁](http://www.daogukj.com/pimnqdhd/)
-- [教师形象不该靠统一发型和服装塑造](http://www.movie.hkepx.cn/movie/9614078.htm)
-- [认识9天就订婚的新娘已婚欠债](http://www.play.hengshemaoyi.cn/kongbu/5509722.htm)
-- [“"男生不回消息的时候都在干嘛"”](http://www.play.hengshemaoyi.cn/kongbu/9393992.htm)
-- [春晚小品“机器人包饺子”](http://www.play.hengshemaoyi.cn/kongbu/0517308.htm)
-- [浏阳烟花厂爆炸致38死调查报告公布](http://www.play.hengshemaoyi.cn/xiju/1782616.htm)
-- [小店唯一员工刚交社保就说怀孕](http://www.movie.hkepx.cn/xiju/1743642.htm)
-- [深圳一公立学校被曝要求教师统一着装、强制指定发型，不达标将通报，如何平衡校方管理与教师权益？](http://www.play.hengshemaoyi.cn/kongbu/9473879.htm)
-- [男子路遇百余斤大蟒蛇连人带车摔倒](http://www.movie.hkepx.cn/movie/7048621.htm)
-- [明年养老金上调多少怎么调](http://www.play.hengshemaoyi.cn/kongbu/7352088.htm)
-- [别把豪车降价当捡漏](http://www.movie.hkepx.cn/movie/9217518.htm)
-- [结婚前2天收到去世6年爷爷的红包](http://www.daogukj.com/mmmeuyql/)
-- [【时间系巅峰对决】DIO×神父 VS 迪亚波罗×吉良吉影](http://www.movie.hkepx.cn/xiju/2283933.htm)
+- [京东上线追觅清仓专题页](http://www.daogukj.com/1906233)
+- [京东集团宣布向追觅科技注资，双方能从这笔交易中得到什么？](http://www.movie.hkepx.cn/movie/8207551.htm)
+- [《望父成龙》【年度动画巡礼】](http://www.daogukj.com/dztmbdzh/)
+- [我从未如此讨厌AI](http://www.play.hengshemaoyi.cn/xiju/8938178.htm)
+- [我妈结婚那天【AI全民制作人】](http://www.movie.hkepx.cn/xiju/7262543.htm)
+- [张萌自曝得了10年激素依赖性皮炎](http://www.play.hengshemaoyi.cn/xiju/2968049.htm)
+- [‌SpaceX 股票现已交到 920 万美国儿童手中‌，会形成卖压吗？](http://www.movie.hkepx.cn/xiju/4947300.htm)
+- [数说2026年身边新变化](http://www.movie.hkepx.cn/xiju/5761043.htm)
+- [如何看待耿同学最新视频说：生物学这门学科，AI来了也得造假，且具备博士“造假”水平？](http://www.play.hengshemaoyi.cn/xiju/6262773.htm)
+- [台南安倍铜像放山上区 刺客也姓山上](http://www.play.hengshemaoyi.cn/xiju/1312342.htm)
+- [朝鲜：已就日本的军事妄动发出警告](http://www.movie.hkepx.cn/movie/5688642.htm)
+- [好莱坞传奇克林特·伊斯特伍德去世](http://www.daogukj.com/jvdbiekb/)
+- [恒大海花岛即将易主](http://www.play.hengshemaoyi.cn/xiju/5739203.htm)
+- [美国国会通过《2026 年出口管制现代化法案》，意味着什么？](http://www.movie.hkepx.cn/xiju/4016086.htm)
+- [上课吃馒头被停学1个月？多方回应](http://www.movie.hkepx.cn/movie/2656990.htm)
+- [原来断掉的腿是这样接回去的](http://www.play.hengshemaoyi.cn/kongbu/7891766.htm)
+- [微光原创寓言·古埃及系列｜替法老疼的人](http://www.movie.hkepx.cn/movie/6948720.htm)
+- [“我想守护他们，仅此而已！”](http://www.movie.hkepx.cn/movie/3077263.htm)
+- [参议院现场录色情片，两党一致通过禁黄令](http://www.movie.hkepx.cn/movie/1951037.htm)
+- [孟晚舟夫妇现身刘德华演唱会](http://www.daogukj.com/0012222)
+- [老中，你终于觉醒系统了！](http://www.movie.hkepx.cn/movie/6159585.htm)
+- [吴京妻子谢楠发文后秒删](http://www.movie.hkepx.cn/xiju/3354539.htm)
+- [特朗普评价以色列新总理是不错的人](http://www.movie.hkepx.cn/movie/4882379.htm)
+- [孙千一分钟过六个品](http://www.movie.hkepx.cn/movie/1975079.htm)
+- [当舞王可以召唤舞王，斐波那契数列植物还能守住吗？](http://www.play.hengshemaoyi.cn/xiju/7696476.htm)
+- [如何评价莫言将其作品《檀香刑》更名为《甲乙丙丁》？](http://www.movie.hkepx.cn/xiju/1921854.htm)
+- [白小纯破亿](http://www.daogukj.com/4901061)
+- [自然界是否存在捕食者被被捕食者反杀的案例？](http://www.daogukj.com/jetdabgu/)
+- [追觅部分产品在京东近半价清仓](http://www.daogukj.com/7091816)
+- [《严苛的躲避几乎要了我的命》](http://www.movie.hkepx.cn/movie/5119801.htm)
+- [可爱的兔子为什么没能成为阿猫和阿狗那样的大众宠物？](http://www.daogukj.com/eozvjcki/)
+- [鹰角做游戏没有工时限制的吗？？😨😨😨](http://www.movie.hkepx.cn/movie/3647409.htm)
+- [成毅李乃文对词走戏完整过程](http://www.daogukj.com/olnmglro/)
+- [为啥小孩会被叫做"吞金巨兽"，"行走的碎钞机"?](http://www.movie.hkepx.cn/movie/0305763.htm)
+- [我想徒步去西藏，不带一分钱，一路靠帮人干点活换口饭吃就行，然后通过写作，记录些沿途的风景人文，可行吗？](http://www.movie.hkepx.cn/xiju/5270802.htm)
+- [3名男子编造中金公司谣言被罚](http://www.daogukj.com/novgnuvs/)
+- [大王别慌张2定档](http://www.movie.hkepx.cn/movie/5479779.htm)
+- [造景贴纸成为年轻人的解压新宠](http://www.daogukj.com/pimnqdhd/)
+- [国际空间站冷却系统发生故障](http://www.movie.hkepx.cn/movie/9614078.htm)
+- [央媒：中日关系不存在什么政经分离](http://www.play.hengshemaoyi.cn/kongbu/5509722.htm)
+- [【撒谎合集1】盘点厉娜的谎言，发现她的内核是日本耻文化！](http://www.play.hengshemaoyi.cn/kongbu/9393992.htm)
+- [NBA扩军：第31支球队将落户拉斯维加斯](http://www.play.hengshemaoyi.cn/kongbu/0517308.htm)
+- [大学体育老师郭芮辰成乒乓全锦赛黑马](http://www.play.hengshemaoyi.cn/xiju/1782616.htm)
+- [王安宇被那英公开处刑](http://www.movie.hkepx.cn/xiju/1743642.htm)
+- [一颗只有韩国大小的陨石以三十分之一c的速度撞击东京，会怎么样，人类该怎么拦，如果是半个印度大小的呢？](http://www.play.hengshemaoyi.cn/kongbu/9473879.htm)
+- [两度获得奥斯卡最佳导演奖的克林特·伊斯特伍德去世，享年 96 岁，你对他的电影有哪些难忘的回忆？](http://www.movie.hkepx.cn/movie/7048621.htm)
+- [传奇导演伊斯特伍德去世](http://www.play.hengshemaoyi.cn/kongbu/7352088.htm)
+- [刘强东决定注资后 追觅安全了吗](http://www.movie.hkepx.cn/movie/9217518.htm)
+- [女孩表演时滑板不见了 临场反应获赞](http://www.daogukj.com/mmmeuyql/)
+- [悟吉塔VS贝吉特！超长版！耗费8000元！这才是龙珠该有的打戏！夯爆了！【bilibilionly同人扶持计划】](http://www.movie.hkepx.cn/xiju/2283933.htm)
 
 </details>
 
@@ -95,4 +95,4 @@
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 50e8d903b5e491b68232 -->
+<!-- content-fingerprint: fa94c89ebdc0288087a5 -->
