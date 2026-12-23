@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 吴佳妮回应与马景涛离婚原因
+# 别在厨房偷吃东西！但不吃你就会饿死！
 
-> 来源：百度热搜 · 排名：第 11 位 · 热度：6760386 · 更新：2026-12-24T02:14:19+08:00
+> 来源：哔哩哔哩热门 · 排名：第 11 位 · 热度：359288 · 分类：单机游戏 · 更新：2026-12-24T07:13:55+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“吴佳妮回应与马景涛离婚原因”位列第 11 位，公开热度指标为 6760386。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“别在厨房偷吃东西！但不吃你就会饿死！”位列第 11 位，公开热度指标为 359288，榜单分类为“单机游戏”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：12月23日，吴佳妮在直播中回应与马景涛离婚原因，表示两人只是不合适，现仍是朋友。此前，两人于2007年2月在上海注册结婚，2017年3月离婚，两个儿子由女方抚养。吴佳妮强调靠谁都不如靠自己。
+来源公开摘要显示：@耳朵有超能力 @蛙之歌 @小猪-0v0 游戏：老鼠游戏 喜欢本期内容！欢迎各位点赞！投币！充电！
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `单机游戏`
 
 ## 相关热点
 
-- [丈夫裸辞半年妻子想离婚却离不起](dui-niu-tan-qin.md)
-- [吴京妻子谢楠发文后秒删](mang-ren-mo-xiang.md)
-- [31岁女子做游戏陪玩被父亲送戒瘾机构，机构及父母或担何责？为何子女已成年，有些父母仍要干涉其人生？](yuan-mu-qiu-yu.md)
-- [根本没有这样的复联😭【复联5平行宇宙】](sha-ji-qu-luan.md)
+- [哭哭马已被羊羊羊包围](dui-niu-tan-qin.md)
+- [丈夫裸辞半年妻子想离婚却离不起](mang-ren-mo-xiang.md)
+- [吴京妻子谢楠发文后秒删](yuan-mu-qiu-yu.md)
+- [如何评价2027广州零模语文作文题目：「马车制造专业」毕业那天，汽车已经发明出来了？](sha-ji-qu-luan.md)
 
 ## 站内推荐
 
 - [现发团一致好评的冰版冷面！吃过一碗想两碗，根本停不下来~](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wu-gu-feng-deng.md)
-- [最近有点爱上这鸭子了…](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/po-fu-chen-zhou.md)
-- [一天赚多少？脆皮捏捏老板笑而不语](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ye-gong-hao-long.md)
-- [居民类养老金中位数125元](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/cheng-men-li-xue.md)
-- [胡衡华被双开 重庆表态](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yun-chou-wei-wo.md)
+- [「玲珑心愿」特别纪念PV](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/po-fu-chen-zhou.md)
+- [根本没有这样的复联😭【复联5平行宇宙】](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ye-gong-hao-long.md)
+- [「特别的一天」纪念录像2026](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/cheng-men-li-xue.md)
+- [《望父成龙》【年度动画巡礼】](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yun-chou-wei-wo.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [得癌的人多半和这8个坏习惯有关](http://www.daogukj.com/4141941)
-- [河南景区、加油站等纷纷尝试「胖东来化」，这股风潮为何集中出现在河南？是行业竞争倒逼出的经营转型吗？](http://www.play.hengshemaoyi.cn/kongbu/1560184.htm)
-- [最近有点爱上这鸭子了…](http://www.movie.hkepx.cn/xiju/6168121.htm)
-- [丈夫裸辞半年妻子想离婚却离不起](http://www.play.hengshemaoyi.cn/xiju/9169559.htm)
-- [上海回应网约车运力](http://www.movie.hkepx.cn/xiju/3455382.htm)
-- [外国网友送修 96GB 内存电脑，折腾四个月却因内存涨价只能重新配到 32GB，这样的售后合理吗？](http://www.daogukj.com/7265089)
-- [刘德华演唱会唱嗨了忘记走位](http://www.daogukj.com/3085948)
-- [张萌给白小纯当保镖](http://www.play.hengshemaoyi.cn/xiju/9041824.htm)
-- [吴京妻子谢楠发文后秒删](http://www.daogukj.com/jtbnzsng/)
-- [「玲珑心愿」特别纪念PV](http://www.play.hengshemaoyi.cn/kongbu/1753405.htm)
-- [根本没有这样的复联😭【复联5平行宇宙】](http://www.movie.hkepx.cn/xiju/3032776.htm)
+- [红果短剧严管AI短剧](http://www.daogukj.com/4141941)
+- [上海回应网约车运力](http://www.play.hengshemaoyi.cn/kongbu/1560184.htm)
+- [「玲珑心愿」特别纪念PV](http://www.movie.hkepx.cn/xiju/6168121.htm)
+- [哭哭马已被羊羊羊包围](http://www.play.hengshemaoyi.cn/xiju/9169559.htm)
+- [虞书欣贴脸开大林更新好敢说](http://www.movie.hkepx.cn/xiju/3455382.htm)
+- [高市早苗叉腰喝奶秀惹日本网友反感](http://www.daogukj.com/7265089)
+- [沈阳保洁大叔和高伟光合体拍广告](http://www.daogukj.com/3085948)
+- [“三亚最低气温0℃”不实](http://www.play.hengshemaoyi.cn/xiju/9041824.htm)
+- [丈夫裸辞半年妻子想离婚却离不起](http://www.daogukj.com/jtbnzsng/)
+- [《权御天下》经典开唱，洛天依联动实机来袭！](http://www.play.hengshemaoyi.cn/kongbu/1753405.htm)
+- [如何评价2027广州零模语文作文题目：「马车制造专业」毕业那天，汽车已经发明出来了？](http://www.movie.hkepx.cn/xiju/3032776.htm)
 - [【独家】《三体短篇集：平行之境》第1集 一天【12月国创】](http://www.daogukj.com/5882217)
-- [肉眼可见孙千的时尚资源好起来了](http://www.play.hengshemaoyi.cn/kongbu/5165566.htm)
-- [美国对华芯片禁令日本为何反对](http://www.daogukj.com/0190432)
-- [非必要不建议种睫毛](http://www.movie.hkepx.cn/xiju/9120157.htm)
-- [上海出租车新规实施后，有司机称努努力日赚上千元，生意好到赶上十年前，新规对上海出租车行业有何影响？](http://www.daogukj.com/nzmqevzx/)
-- [31岁女子做游戏陪玩被父亲送戒瘾机构，机构及父母或担何责？为何子女已成年，有些父母仍要干涉其人生？](http://www.daogukj.com/qnzjxpsz/)
-- [国家级都市圈再+1](http://www.daogukj.com/7347029)
-- [金靖说不去拍戏可能连配角都保不住了](http://www.play.hengshemaoyi.cn/kongbu/6788785.htm)
-- [白鹿撒娇裙子开了](http://www.movie.hkepx.cn/movie/1119983.htm)
-- [村驴麻辣烫商品下架](http://www.movie.hkepx.cn/xiju/8115054.htm)
-- [程序员被AI烤到0.74](http://www.play.hengshemaoyi.cn/kongbu/0135100.htm)
-- [八部门发文鼓励民营企业参与国家重大项目建设，释放了哪些信号？将带来哪些新机会？](http://www.play.hengshemaoyi.cn/kongbu/9341366.htm)
-- [【绝区零】听说哲要结婚，13个人冲进教堂抢婚！怎么一看见新娘就要退票？！](http://www.daogukj.com/2641155)
-- [女子存 12 万，柜员两次清点少 1700 元，后在点钞机背后找回，银行称是震动滑落，真有这么巧吗？](http://www.movie.hkepx.cn/movie/4750298.htm)
-- [被传最重恐判死刑 王大陆发文澄清](http://www.play.hengshemaoyi.cn/xiju/7971458.htm)
-- [山西运城新绛县一厂区发生爆炸，周围多个建筑窗户被震碎，目前情况怎么样？爆炸原因可能是什么？](http://www.play.hengshemaoyi.cn/kongbu/4213825.htm)
-- [虞书欣贴脸开大林更新好敢说](http://www.daogukj.com/3850819)
+- [吴佳妮回应与马景涛离婚原因](http://www.play.hengshemaoyi.cn/kongbu/5165566.htm)
+- [胡衡华被双开：搞家族式腐败](http://www.daogukj.com/0190432)
+- [悟吉塔VS贝吉特！超长版！耗费8000元！这才是龙珠该有的打戏！夯爆了！【bilibilionly同人扶持计划】](http://www.movie.hkepx.cn/xiju/9120157.htm)
+- [二手车商：燃油车客户都去买新能源了](http://www.daogukj.com/nzmqevzx/)
+- [吴京妻子谢楠发文后秒删](http://www.daogukj.com/qnzjxpsz/)
+- [多地延长职工医保最低缴费年限](http://www.daogukj.com/7347029)
+- [一天赚多少？脆皮捏捏老板笑而不语](http://www.play.hengshemaoyi.cn/kongbu/6788785.htm)
+- [国家级都市圈再+1](http://www.movie.hkepx.cn/movie/1119983.htm)
+- [程序员被AI烤到0.74](http://www.movie.hkepx.cn/xiju/8115054.htm)
+- [山西运城一厂区爆炸](http://www.play.hengshemaoyi.cn/kongbu/0135100.htm)
+- [郑州 9 岁和 16 岁孩子相继确诊肾衰竭，家长该如何引导孩子养成健康习惯？](http://www.play.hengshemaoyi.cn/kongbu/9341366.htm)
+- [林高远杀入乒乓球全锦赛决赛，这是否证明国乒的老将的油箱还有油，依然在高水平比赛尚可一战？](http://www.daogukj.com/2641155)
+- [为什么DeepSeek Harness 热门插件DSH Go作者被Github封号？有解决办法吗？](http://www.movie.hkepx.cn/movie/4750298.htm)
+- [最近有点爱上这鸭子了…](http://www.play.hengshemaoyi.cn/xiju/7971458.htm)
+- [31岁女子做游戏陪玩被父亲送戒瘾机构，机构及父母或担何责？为何子女已成年，有些父母仍要干涉其人生？](http://www.play.hengshemaoyi.cn/kongbu/4213825.htm)
+- [9岁男孩得知邻居爷爷去世：惊讶后哭了](http://www.daogukj.com/3850819)
 - [以制度确定性提振民企信心](http://www.movie.hkepx.cn/xiju/8710542.htm)
-- [春节前上海将再投放约1万辆出租车](http://www.play.hengshemaoyi.cn/xiju/9114846.htm)
-- [国产半导体自主可控再提速](http://www.daogukj.com/9307696)
-- [尊界调查结果发布，对中国汽车行业造成了多大损失？](http://www.play.hengshemaoyi.cn/kongbu/1696992.htm)
-- [郭二娃被执行死刑](http://www.play.hengshemaoyi.cn/kongbu/8017057.htm)
-- [电影里的菜都是真的吗？国宴大厨点评美食电影](http://www.movie.hkepx.cn/xiju/1094677.htm)
-- [武契奇：我就是下一个被抓的](http://www.movie.hkepx.cn/movie/2883011.htm)
-- [孙颖莎连续五年都是年终世界第一](http://www.play.hengshemaoyi.cn/xiju/7364308.htm)
-- [郭艾伦说打了十多年最后换来几百条罪名](http://www.movie.hkepx.cn/xiju/0265151.htm)
-- [住院114天44万账单自付9万4](http://www.play.hengshemaoyi.cn/xiju/4656677.htm)
-- [中国明星侧颜火到海外](http://www.movie.hkepx.cn/movie/6584812.htm)
-- [高市早苗叉腰喝奶秀惹日本网友反感](http://www.play.hengshemaoyi.cn/kongbu/4126437.htm)
-- [9岁男孩得知邻居爷爷去世：惊讶后哭了](http://www.daogukj.com/6360237)
-- [“三亚最低气温0℃”不实](http://www.daogukj.com/7781714)
-- [胡衡华被双开 重庆表态](http://www.movie.hkepx.cn/xiju/0430082.htm)
-- [赵丽颖一级演员](http://www.movie.hkepx.cn/movie/1491579.htm)
-- [男子想一夜暴富 偷4万元彩票刮到天亮](http://www.play.hengshemaoyi.cn/kongbu/7929319.htm)
-- [媒体：理发岂能无法无天](http://www.movie.hkepx.cn/movie/3946221.htm)
-- [哭哭马已被羊羊羊包围](http://www.play.hengshemaoyi.cn/xiju/2647079.htm)
-- [如何看待长城汽车魏建军称国产车企在海外打价格战，有的成了「孤儿车」，而欧、日车企坐等国产车把品牌做烂？](http://www.movie.hkepx.cn/xiju/7034358.htm)
-- [Anthropic宣布将对人类实施知识禁运](http://www.movie.hkepx.cn/xiju/0218818.htm)
-- [如何评价美国国会通过《2026 年出口管制现代化法案》，会带来什么影响？](http://www.daogukj.com/nlksxqaw/)
+- [C罗回应夺沙特超级杯冠军](http://www.play.hengshemaoyi.cn/xiju/9114846.htm)
+- [上海深夜打车等1个半小时](http://www.daogukj.com/9307696)
+- [白敬亭与沈腾夫妇聚餐被拍](http://www.play.hengshemaoyi.cn/kongbu/1696992.htm)
+- [刘德华演唱会唱嗨了忘记走位](http://www.play.hengshemaoyi.cn/kongbu/8017057.htm)
+- [身体不舒服了，使劲饿一下，就感觉到会好多，饥饿对健康有好处吗？](http://www.movie.hkepx.cn/xiju/1094677.htm)
+- [恨意是真的不离婚也是理性的](http://www.movie.hkepx.cn/movie/2883011.htm)
+- [后会友期全员上桌](http://www.play.hengshemaoyi.cn/xiju/7364308.htm)
+- [中国明星侧颜火到海外](http://www.movie.hkepx.cn/xiju/0265151.htm)
+- [非必要不建议种睫毛](http://www.play.hengshemaoyi.cn/xiju/4656677.htm)
+- [《最后的无上至尊》01](http://www.movie.hkepx.cn/movie/6584812.htm)
+- [金靖说不去拍戏可能连配角都保不住了](http://www.play.hengshemaoyi.cn/kongbu/4126437.htm)
+- [全都是杂口](http://www.daogukj.com/6360237)
+- [微光原创寓言·古埃及系列｜替法老疼的人](http://www.daogukj.com/7781714)
+- [《望父成龙》【年度动画巡礼】](http://www.movie.hkepx.cn/xiju/0430082.htm)
+- [村驴麻辣烫商品下架](http://www.movie.hkepx.cn/movie/1491579.htm)
+- [《反向入侵》第一集](http://www.play.hengshemaoyi.cn/kongbu/7929319.htm)
+- [追觅 迪士尼](http://www.movie.hkepx.cn/movie/3946221.htm)
+- [在进入羊村之前，一定要知道的事...](http://www.play.hengshemaoyi.cn/xiju/2647079.htm)
+- [副局长退休后“领薪”120万](http://www.movie.hkepx.cn/xiju/7034358.htm)
+- [新绛爆炸至少造成2人死亡](http://www.movie.hkepx.cn/xiju/0218818.htm)
+- [刘强东为何救俞浩于水火](http://www.daogukj.com/nlksxqaw/)
 
 </details>
 
 ## 原始来源
 
-- [吴佳妮回应与马景涛离婚原因](https://www.baidu.com/s?wd=%E5%90%B4%E4%BD%B3%E5%A6%AE%E5%9B%9E%E5%BA%94%E4%B8%8E%E9%A9%AC%E6%99%AF%E6%B6%9B%E7%A6%BB%E5%A9%9A%E5%8E%9F%E5%9B%A0&sa=fyb_news&rsv_dl=fyb_news)
+- [别在厨房偷吃东西！但不吃你就会饿死！](https://b23.tv/BV1wUUDzpEqh)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 1b9a596555a047b511e0 -->
+<!-- content-fingerprint: 5673d5319fbcc5e4d53e -->
