@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 2026B站最美的夜跨年主题片《笑忘歌》｜bilibili×五月天阿信
+# 《权御天下》经典开唱，洛天依联动实机来袭！
 
-> 来源：哔哩哔哩热门 · 排名：第 11 位 · 热度：3101848 · 分类：综艺 · 更新：2026-12-24T18:52:38+08:00
+> 来源：哔哩哔哩热门 · 排名：第 11 位 · 热度：1460713 · 分类：国产动画 · 更新：2026-12-25T01:32:17+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“2026B站最美的夜跨年主题片《笑忘歌》｜bilibili×五月天阿信”位列第 11 位，公开热度指标为 3101848，榜单分类为“综艺”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“《权御天下》经典开唱，洛天依联动实机来袭！”位列第 11 位，公开热度指标为 1460713，榜单分类为“国产动画”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：2026那些放不下的遗憾，那些终会释怀的小事，对想翻篇的过去说声再见，把美好的都留下，把伤心的都忘记～ 在五月天阿信的旋律中，期待美好2027 12月31日19:30， 在B站一起跨年吧！
+来源公开摘要显示：12月25日，洛天依跨次元步入江湖，2027国风线上演唱会燃爆开唱！ 👗权御天下同款古风打歌服、华美二创演出服与精美配饰等外观华丽登场 🎉除了联动外观，您甚至还可以亲自成为“洛天依” ⭐更有逆水侠棋、联动福宝宝、洛天依定制语音包、打歌应援动作等丰富内容待您体验 一起换上新装，随天依唱响这片会呼吸的江湖！🎶⚔️
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`哔哩哔哩热门` `实时热搜` `热点资讯` `综艺`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `国产动画`
 
 ## 相关热点
 
-- [大S生前购入豪宅以6930万卖出](dui-niu-tan-qin.md)
-- [胖颖飞刀向两位赵丽颖道歉](mang-ren-mo-xiang.md)
-- [追觅再获巨额贷款](yuan-mu-qiu-yu.md)
-- [东北方言“干啥”，是否已经在全国范围替代了“干什么”、“做什么”？](sha-ji-qu-luan.md)
+- [鹦鹉看视频自学在家跳钢管舞](dui-niu-tan-qin.md)
+- [中国女子印尼遭快艇螺旋桨切断身亡](mang-ren-mo-xiang.md)
+- [谷爱凌染回黑发](yuan-mu-qiu-yu.md)
+- [为什么国内动物园很少引进北美的代表性动物？](sha-ji-qu-luan.md)
 
 ## 站内推荐
 
-- [《猫咪代码开源》](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wu-gu-feng-deng.md)
-- [宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/po-fu-chen-zhou.md)
-- [「白首共此约」PV公开——今缔良缘，两情不移。](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ye-gong-hao-long.md)
-- [2027羊年福字来啦！简单又好看，适合带孩子一起画。#新年福字 #羊年福字 #写福字](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/cheng-men-li-xue.md)
-- [12月25日 周年破界 | 杨紫琼首次参演游戏Boss先导预告](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yun-chou-wei-wo.md)
+- [宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】](https://github.com/vlo808155/hua-she-tian-zu/blob/main/wu-gu-feng-deng.md)
+- [《猫咪代码开源》](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/po-fu-chen-zhou.md)
+- [搞政变为什么不能砍预算？【奇葩小国54】](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/ye-gong-hao-long.md)
+- [王老菊教你激光笔](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/cheng-men-li-xue.md)
+- [蓝可儿案｜一张截图传了十年，翻开27页法医报告，看看第15页到底划掉了什么](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yun-chou-wei-wo.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [学生之间AI的使用差距已经拉开了](http://www.daogukj.com/4141941)
-- [日本为何不愿配合美国芯片禁令](http://www.play.hengshemaoyi.cn/kongbu/1560184.htm)
-- [宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】](http://www.movie.hkepx.cn/xiju/6168121.htm)
-- [大S生前购入豪宅以6930万卖出](http://www.play.hengshemaoyi.cn/xiju/9169559.htm)
-- [崔然竣郑成灿开场舞台](http://www.movie.hkepx.cn/xiju/3455382.htm)
-- [特朗普为何不在古巴复制委内瑞拉模式](http://www.daogukj.com/7265089)
-- [上2个月课发现体育老师是冬奥冠军](http://www.daogukj.com/3085948)
+- [金靖生产后不让张凌赫探望自己](http://www.daogukj.com/4141941)
+- [我国癌症患者5年生存率升至43.7%](http://www.play.hengshemaoyi.cn/kongbu/1560184.htm)
+- [《猫咪代码开源》](http://www.movie.hkepx.cn/xiju/6168121.htm)
+- [鹦鹉看视频自学在家跳钢管舞](http://www.play.hengshemaoyi.cn/xiju/9169559.htm)
+- [央视起底社保挂靠代缴](http://www.movie.hkepx.cn/xiju/3455382.htm)
+- [追觅再获巨额贷款](http://www.daogukj.com/7265089)
+- [女子查出肺结节没在意两年后确诊肺癌](http://www.daogukj.com/3085948)
 - [网民用AI编造“大厂裁员内幕”](http://www.play.hengshemaoyi.cn/xiju/9041824.htm)
-- [胖颖飞刀向两位赵丽颖道歉](http://www.daogukj.com/jtbnzsng/)
-- [《明日方舟》EP - December Will Shine](http://www.play.hengshemaoyi.cn/kongbu/1753405.htm)
-- [东北方言“干啥”，是否已经在全国范围替代了“干什么”、“做什么”？](http://www.movie.hkepx.cn/xiju/3032776.htm)
+- [中国女子印尼遭快艇螺旋桨切断身亡](http://www.daogukj.com/jtbnzsng/)
+- [沈腾·斯内普与魁地奇比赛](http://www.play.hengshemaoyi.cn/kongbu/1753405.htm)
+- [为什么国内动物园很少引进北美的代表性动物？](http://www.movie.hkepx.cn/xiju/3032776.htm)
 - [【纪录片】人生一串 第四季 08 扬名立万](http://www.daogukj.com/5882217)
-- [谭乔确诊抑郁症8年后近况](http://www.play.hengshemaoyi.cn/kongbu/5165566.htm)
-- [125名志愿军战斗姿势冻死在阵地](http://www.daogukj.com/0190432)
+- [钱永刚谈父亲钱学森：出生脑子就好使](http://www.play.hengshemaoyi.cn/kongbu/5165566.htm)
+- [特朗普对华芯片管控态度为何生变](http://www.daogukj.com/0190432)
 - [消失这么久我去复活仓鼠店了](http://www.movie.hkepx.cn/xiju/9120157.htm)
-- [上海交通委回应打车变慢](http://www.daogukj.com/nzmqevzx/)
-- [追觅再获巨额贷款](http://www.daogukj.com/qnzjxpsz/)
-- [人民日报评“心疼打工人”](http://www.daogukj.com/7347029)
-- [“七连长”回应《士兵突击》火了20年](http://www.play.hengshemaoyi.cn/kongbu/6788785.htm)
-- [98年大学老师辞职手搓“白菜”小洋裙](http://www.movie.hkepx.cn/movie/1119983.htm)
-- [青稚的信只有反思](http://www.movie.hkepx.cn/xiju/8115054.htm)
-- [特斯拉销量44万小米38万](http://www.play.hengshemaoyi.cn/kongbu/0135100.htm)
-- [为什么很多人会惊讶于东北人经常吃海鲜？](http://www.play.hengshemaoyi.cn/kongbu/9341366.htm)
-- [打工人怎么看上海地铁涨价后，出租车新规又出台？你觉得对你上班通勤有影响吗？](http://www.daogukj.com/2641155)
-- [字节跳动23.32亿元上海再拿地，规划建筑面积超10万㎡，字节为何再布局上海？此番大动作释放哪些信号？](http://www.movie.hkepx.cn/movie/4750298.htm)
-- [鬼灭之刃·无限城篇 实弥VS黑死眸（3）](http://www.play.hengshemaoyi.cn/xiju/7971458.htm)
-- [腾讯版「龙虾」QClaw 正式停止运营，如何看待它的退场？为什么这款产品最终没能长期运营下去？](http://www.play.hengshemaoyi.cn/kongbu/4213825.htm)
-- [刘强东的20亿 既是义气也是生意](http://www.daogukj.com/3850819)
-- [何以中国长城脊梁](http://www.movie.hkepx.cn/xiju/8710542.htm)
-- [黄霄雲把工作人员脑袋当蛋糕底座](http://www.play.hengshemaoyi.cn/xiju/9114846.htm)
-- [央视起底社保挂靠代缴](http://www.daogukj.com/9307696)
-- [谢霆锋惊喜探班Twins演唱会](http://www.play.hengshemaoyi.cn/kongbu/1696992.htm)
-- [年度最大满月登场](http://www.play.hengshemaoyi.cn/kongbu/8017057.htm)
+- [这届年轻人为什么偏爱只工作不上班](http://www.daogukj.com/nzmqevzx/)
+- [谷爱凌染回黑发](http://www.daogukj.com/qnzjxpsz/)
+- [中国小学生数量前10省份出炉](http://www.daogukj.com/7347029)
+- [研究生过剩了吗](http://www.play.hengshemaoyi.cn/kongbu/6788785.htm)
+- [花1.5万抽120单盲盒全是钥匙扣](http://www.movie.hkepx.cn/movie/1119983.htm)
+- [PEL退票公告](http://www.movie.hkepx.cn/xiju/8115054.htm)
+- [PEL](http://www.play.hengshemaoyi.cn/kongbu/0135100.htm)
+- [东北方言“干啥”，是否已经在全国范围替代了“干什么”、“做什么”？](http://www.play.hengshemaoyi.cn/kongbu/9341366.htm)
+- [京东上线追觅「历史最低价」年终清仓专题页，1300 个 SKU 库存待消化以缓解资金压力，怎么看？](http://www.daogukj.com/2641155)
+- [腾讯版「龙虾」QClaw 正式停止运营，如何看待它的退场？为什么这款产品最终没能长期运营下去？](http://www.movie.hkepx.cn/movie/4750298.htm)
+- [「玲珑心愿」特别纪念PV](http://www.play.hengshemaoyi.cn/xiju/7971458.htm)
+- [收养「宫百万」的救助中心开通国内账号，发文称「从未索要钱财」，说法可信吗？白虎后续能得到妥善安置吗？](http://www.play.hengshemaoyi.cn/kongbu/4213825.htm)
+- [广州阿姨在家整理花盆被眼镜蛇咬伤](http://www.daogukj.com/3850819)
+- [让世界看见我们的节日](http://www.movie.hkepx.cn/xiju/8710542.htm)
+- [女员工转正怀孕个体户承担高额社保](http://www.play.hengshemaoyi.cn/xiju/9114846.htm)
+- [村支书婚内出轨起诉抚养3非婚生子女](http://www.daogukj.com/9307696)
+- [俄乌为何对奥列霍沃控制权说法不一](http://www.play.hengshemaoyi.cn/kongbu/1696992.htm)
+- [这款中国玩具让美国孩子疯狂](http://www.play.hengshemaoyi.cn/kongbu/8017057.htm)
 - [持续低温广东人仍坚持天天洗澡，这一习惯背后有哪些现实考量？](http://www.movie.hkepx.cn/xiju/1094677.htm)
-- [许飞卖掉了写给厉娜的歌](http://www.movie.hkepx.cn/movie/2883011.htm)
-- [东宫 嫁金钗](http://www.play.hengshemaoyi.cn/xiju/7364308.htm)
-- [今晚油价下调](http://www.movie.hkepx.cn/xiju/0265151.htm)
-- [外滩保安大叔成上海新“落地签”](http://www.play.hengshemaoyi.cn/xiju/4656677.htm)
-- [【BLG.Bin续约仪式嘉宾寄语】](http://www.movie.hkepx.cn/movie/6584812.htm)
-- [爸爸刚还清贷款就突然走了](http://www.play.hengshemaoyi.cn/kongbu/4126437.htm)
-- [我好不容易打的连胜啊，竟然遇到外挂了](http://www.daogukj.com/6360237)
+- [后会友期大结局集体破防](http://www.movie.hkepx.cn/movie/2883011.htm)
+- [后会友期大结局提前](http://www.play.hengshemaoyi.cn/xiju/7364308.htm)
+- [林高远发文：接受自己不再年轻](http://www.movie.hkepx.cn/xiju/0265151.htm)
+- [古装男神陈晓也开始演变态了](http://www.play.hengshemaoyi.cn/xiju/4656677.htm)
+- [这个技艺不能失手，会它的只剩一个70岁老人](http://www.movie.hkepx.cn/movie/6584812.htm)
+- [现发4怎么能做到这么不体面](http://www.play.hengshemaoyi.cn/kongbu/4126437.htm)
+- [【特效向】新宿·终鸡之战](http://www.daogukj.com/6360237)
 - [【独家】《第一序列 第二季》第3集 必须有人牺牲【12月国创】](http://www.daogukj.com/7781714)
-- [12月25日 周年破界 | 杨紫琼首次参演游戏Boss先导预告](http://www.movie.hkepx.cn/xiju/0430082.htm)
-- [厉娜被易立竞看穿了](http://www.movie.hkepx.cn/movie/1491579.htm)
-- [搞政变为什么不能砍预算？【奇葩小国54】](http://www.play.hengshemaoyi.cn/kongbu/7929319.htm)
-- [LV回应考虑降价入驻天猫](http://www.movie.hkepx.cn/movie/3946221.htm)
-- [就你小子叫胖虎啊？【AI MV大赛】](http://www.play.hengshemaoyi.cn/xiju/2647079.htm)
-- [山东92号汽油将调为每升7.76元](http://www.movie.hkepx.cn/xiju/7034358.htm)
-- [27岁紫雅在家中被捅10刀身亡](http://www.movie.hkepx.cn/xiju/0218818.htm)
-- [A股真能“地量见地价”吗](http://www.daogukj.com/nlksxqaw/)
+- [蓝可儿案｜一张截图传了十年，翻开27页法医报告，看看第15页到底划掉了什么](http://www.movie.hkepx.cn/xiju/0430082.htm)
+- [金晨团队让她不要再提节目了](http://www.movie.hkepx.cn/movie/1491579.htm)
+- [《假如你是一个破骨细胞》你身上有个细胞，专门啃老？](http://www.play.hengshemaoyi.cn/kongbu/7929319.htm)
+- [退休副总两次申请返岗被拒](http://www.movie.hkepx.cn/movie/3946221.htm)
+- [《郭海皇vs皮克》 太昂贵了 可灵4.5 大家感觉这套打斗设计的怎么样【AI MV大赛】](http://www.play.hengshemaoyi.cn/xiju/2647079.htm)
+- [雷军为何瞄准东北市场](http://www.movie.hkepx.cn/xiju/7034358.htm)
+- [卫健局介入15岁少年做CT摔落后身亡](http://www.movie.hkepx.cn/xiju/0218818.htm)
+- [125名志愿军战斗姿势冻死在阵地](http://www.daogukj.com/nlksxqaw/)
 
 </details>
 
 ## 原始来源
 
-- [2026B站最美的夜跨年主题片《笑忘歌》｜bilibili×五月天阿信](https://b23.tv/BV11XUezyEjh)
+- [《权御天下》经典开唱，洛天依联动实机来袭！](https://b23.tv/BV1cSUDzQEcY)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: c4e70493cb0efa6807f9 -->
+<!-- content-fingerprint: 993c878df9a57e341ccb -->
