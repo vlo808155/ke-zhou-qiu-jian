@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 普京：希望与乌克兰永久和平
+# 少年做CT摔落后身亡，家属质疑医务人员失职导致孩子摔跤并怀疑药物影响，卫健局已介入，如何认定事故责任？
 
-> 来源：今日头条热榜 · 排名：第 10 位 · 热度：6045161 · 更新：2026-12-25T10:36:11+08:00
+> 来源：知乎热榜 · 排名：第 10 位 · 热度：125 万热度 · 分类：问答 · 更新：2026-12-25T17:32:14+08:00
 
 ## 热点正文
 
-根据今日头条热榜当前公开榜单，“普京：希望与乌克兰永久和平”位列第 10 位，公开热度指标为 6045161。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“少年做CT摔落后身亡，家属质疑医务人员失职导致孩子摔跤并怀疑药物影响，卫健局已介入，如何认定事故责任？”位列第 10 位，公开热度指标为 125 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-今日头条热榜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：近日，广东湛江的小邹（化名）反映，12月21日下午，15岁的侄子小骏（化名）在广东医科大学附属医院湛江海东院区进行CT检查时从床上摔落，经数小时抢救无效后宣告死亡。据医学证明（推断）书显示，死因初步判断为心脏停搏。 姑姑小邹回忆，当时小骏因下巴长出淋巴结前往医院进行增强CT检查，到号时被告知需要通过静脉留置针推注造影剂（碘对比剂），注射完毕等待了约1人后进入CT室做检查。过了一会，CT室的门缓缓打开，与此同时等在门外的小骏父亲看到孩子从CT床上翻滚下来，“我哥就跑进去想接住孩子也接不到，孩子头着地，摔下来的那一刻全脸发黑。”小邹说，家属被告知事发CT室内
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`今日头条热榜` `实时热搜` `热点资讯`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [你有没有那种把自己「吹过的牛」实现了的经历?](jing-gong-zhi-niao.md)
-- [【独家】《第一序列 第二季》第3集 必须有人牺牲【12月国创】](hu-jia-hu-wei.md)
-- [网民用AI编造“大厂裁员内幕”](yu-mu-hun-zhu.md)
-- [华为财经22岁女员工疑遭霸凌跳楼](dong-shi-xiao-pin.md)
+- [【独家】《第一序列 第二季》第3集 必须有人牺牲【12月国创】](jing-gong-zhi-niao.md)
+- [“没挣到钱不带对象不准回”系恶搞](hu-jia-hu-wei.md)
+- [金晨 海底捞](yu-mu-hun-zhu.md)
+- [铜陵6人吃毒狗死亡？假的](dong-shi-xiao-pin.md)
 
 ## 站内推荐
 
-- [“青鸟”攻击吴克群跪迎老兵骨灰遭批](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qiu-gao-qi-shuang.md)
-- [零下41度的漠河北极村游人如织](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-fan-feng-shun.md)
-- [刘德华唱嗨忘了走位被伴舞拽回](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yuan-mu-qiu-yu.md)
-- [倪妮素颜刮脸](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jian-ren-bu-ba.md)
-- [上海交通委回应打车变慢](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/huo-ling-huo-xian.md)
+- [毛泽东同志诞辰133周年](https://github.com/vlo808155/hua-she-tian-zu/blob/main/qiu-gao-qi-shuang.md)
+- [为什么超级有钱人的衣服，看起来都不贵？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-fan-feng-shun.md)
+- [如何看待河北承德网友匿名举报后个人信息被泄露至被举报单位？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yuan-mu-qiu-yu.md)
+- [为什么现在几乎很少听到斜杠青年、交叉学科、复合型人才等话题？](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/jian-ren-bu-ba.md)
+- [黄仁勋透露英伟达在制定接班人体系，曾称不需要接班人计划，为何发生了转变？这套体系会带来哪些影响？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/huo-ling-huo-xian.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [张玉宁接近留在北京国安](http://www.play.hengshemaoyi.cn/kongbu/6234628.htm)
-- [PEL补偿方案](http://www.daogukj.com/0517179)
-- [为什么现在年轻人越来越反感公司团建？难道真的是大家不合群了吗？](http://www.daogukj.com/yzfviyov/)
-- [【纪录片】人生一串 第四季 08 扬名立万](http://www.movie.hkepx.cn/xiju/0529283.htm)
-- [金晨午餐肉言论引争议](http://www.play.hengshemaoyi.cn/xiju/9396843.htm)
-- [美国孕妇吸毒后身体歪曲似丧尸](http://www.daogukj.com/1191355)
-- [山姆取暖神器卖爆了](http://www.movie.hkepx.cn/xiju/7511993.htm)
-- [评论员：特朗普难阻中美贸易战升级](http://www.daogukj.com/2850206)
-- [【独家】《第一序列 第二季》第3集 必须有人牺牲【12月国创】](http://www.play.hengshemaoyi.cn/xiju/6098260.htm)
-- [刘德华唱嗨忘了走位被伴舞拽回](http://www.daogukj.com/5364901)
-- [七旬老人贷款买880万保险无力续保](http://www.play.hengshemaoyi.cn/xiju/6849988.htm)
-- [你有没有那种把自己「吹过的牛」实现了的经历?](http://www.daogukj.com/nisjsldl/)
-- [也就是说...](http://www.daogukj.com/xvspcmfq/)
-- [Claude 被曝对中文降智且官方暗改代码被抓现行，用户该怎么规避这类使用限制？](http://www.daogukj.com/4116400)
-- [那个天生就不喜欢吵架的朋友：](http://www.daogukj.com/nncunhqi/)
-- [搞好股市也是捂好千家万户的钱袋子](http://www.movie.hkepx.cn/movie/4671908.htm)
-- [上海交通委回应打车变慢](http://www.daogukj.com/svuwbdap/)
-- [逃遍90后小时候最想看完的动画片，你都还记得吗？【AI整活放映厅】](http://www.daogukj.com/qvipjsxc/)
-- [金晨团队让她不要再提节目了](http://www.play.hengshemaoyi.cn/kongbu/3336632.htm)
-- [郭二娃被处极刑 纸面服刑难逃清算](http://www.movie.hkepx.cn/movie/2146522.htm)
-- [特朗普将签署芯片出口管制法案](http://www.play.hengshemaoyi.cn/kongbu/8212878.htm)
-- [网传“校外培训退费公告”图片系伪造](http://www.daogukj.com/wvyvpuql/)
-- [家长称学校反复施压接种9价HPV疫苗](http://www.play.hengshemaoyi.cn/xiju/5620870.htm)
-- [当地通报村支书被举报出轨生三胞胎](http://www.daogukj.com/yktxglwn/)
-- [年终奖10万到账](http://www.play.hengshemaoyi.cn/kongbu/3159881.htm)
-- [蒙古国11个省遭遇“白灾”](http://www.daogukj.com/2377613)
-- [特朗普称不会否决芯片管制法案，此前他表示该法案会引发大规模贸易战，原因有哪些？还可能有什么影响？](http://www.movie.hkepx.cn/movie/4178444.htm)
-- [如何看待Deepseek拿着最少的卡却被抱着最大的期望？](http://www.movie.hkepx.cn/xiju/1015974.htm)
-- [《复联 5》结尾毁灭博士创造的「斗界」（Battleworld）是什么？它将如何影响《复联 6》？](http://www.play.hengshemaoyi.cn/kongbu/3105128.htm)
-- [王楚然把金晨拉到大家中间](http://www.play.hengshemaoyi.cn/xiju/1066200.htm)
-- [钱塘区成立工作组进驻娃哈哈下沙基地进行协调，最终可能会怎样收场？](http://www.play.hengshemaoyi.cn/kongbu/3231190.htm)
-- [王楚然星光大赏邀请函就是午餐肉](http://www.movie.hkepx.cn/xiju/0230554.htm)
-- [零下41度的漠河北极村游人如织](http://www.daogukj.com/qkjpzqjb/)
-- [李乃文方回应言论争议](http://www.movie.hkepx.cn/movie/5245486.htm)
-- [追觅再获巨额贷款](http://www.movie.hkepx.cn/xiju/8042790.htm)
-- [天津一幼儿园被曝老师拿针扎小朋友虐待儿童，警方已立案，涉事者将承担哪些责任？为何此类事件屡禁不止？](http://www.play.hengshemaoyi.cn/xiju/4544842.htm)
-- [树 ？！](http://www.daogukj.com/opgycgjr/)
-- [华为财经](http://www.play.hengshemaoyi.cn/xiju/5602264.htm)
-- [“青鸟”攻击吴克群跪迎老兵骨灰遭批](http://www.play.hengshemaoyi.cn/xiju/8625899.htm)
-- [李乃文应该点名吗](http://www.daogukj.com/3894638)
-- [谷爱凌染回黑发](http://www.daogukj.com/ihugvxjr/)
-- [蓝可儿案｜一张截图传了十年，翻开27页法医报告，看看第15页到底划掉了什么](http://www.movie.hkepx.cn/movie/4579345.htm)
-- [“能不能喊我们几个一声爷们”](http://www.movie.hkepx.cn/movie/4397885.htm)
-- [如何评价新华社文章《让尊界事件成为中国汽车向上的一个“支点”》?](http://www.daogukj.com/owscegnp/)
-- [山东一个村一半人姓主父](http://www.movie.hkepx.cn/xiju/7089965.htm)
-- [沈腾马丽听到热巴杨超越名字的反应](http://www.movie.hkepx.cn/movie/8160414.htm)
-- [为什么中国电影再也不会出现像张艺谋、陈凯歌那样能够在一定时期作为行业标杆的好导演了？](http://www.play.hengshemaoyi.cn/kongbu/3610880.htm)
-- [男子想迷晕少女却引爆燃 获刑6年半](http://www.daogukj.com/9324764)
-- [《琴吹䌷 新宿决战打宿傩》完。](http://www.daogukj.com/awlcbyru/)
-- [网民用AI编造“大厂裁员内幕”](http://www.daogukj.com/5750670)
+- [做CT摔落身亡15岁少年患恶性淋巴瘤](http://www.play.hengshemaoyi.cn/kongbu/6234628.htm)
+- [学者：特朗普看清与中国硬耗赢不了](http://www.daogukj.com/0517179)
+- [【王昭君-梦江南】皮肤PV上线，邀请林俊杰为皮肤创作特别版《江南》！](http://www.daogukj.com/yzfviyov/)
+- [【独家】《镇魂街 第五季》第4集 西楚霸王【12月国创】](http://www.movie.hkepx.cn/xiju/0529283.htm)
+- [马斯克再度警告日本人口危机，「日本可能成地球上首个自然消失国家」会应验吗？](http://www.play.hengshemaoyi.cn/xiju/9396843.htm)
+- [上海司机一天跑3600像回十年前](http://www.daogukj.com/1191355)
+- [香港中文大学深圳经管学院发声](http://www.movie.hkepx.cn/xiju/7511993.htm)
+- [金晨在直播中对着一盘午餐肉说「怎么这么像假的」，这到底是什么意思？](http://www.daogukj.com/2850206)
+- [“没挣到钱不带对象不准回”系恶搞](http://www.play.hengshemaoyi.cn/xiju/6098260.htm)
+- [如何看待河北承德网友匿名举报后个人信息被泄露至被举报单位？](http://www.daogukj.com/5364901)
+- [后会友期 耍我](http://www.play.hengshemaoyi.cn/xiju/6849988.htm)
+- [【独家】《第一序列 第二季》第3集 必须有人牺牲【12月国创】](http://www.daogukj.com/nisjsldl/)
+- [机器人在俄罗斯铲雪铲到一半跑了](http://www.daogukj.com/xvspcmfq/)
+- [“你怎么知道我打了47%的输出？”《不完全燃烧》广州线下试玩会丨魔法Zc目录](http://www.daogukj.com/4116400)
+- [央视曝光洗钱套路：50万股票变300头猪](http://www.daogukj.com/nncunhqi/)
+- [特朗普为何不否决最严芯片法案](http://www.movie.hkepx.cn/movie/4671908.htm)
+- [黄仁勋透露英伟达在制定接班人体系，曾称不需要接班人计划，为何发生了转变？这套体系会带来哪些影响？](http://www.daogukj.com/svuwbdap/)
+- [韩国人为何爱生娃了](http://www.daogukj.com/qvipjsxc/)
+- [A股弱势下跌问题出在哪](http://www.play.hengshemaoyi.cn/kongbu/3336632.htm)
+- [外交部：若美芯片法案生效 中方必反制](http://www.movie.hkepx.cn/movie/2146522.htm)
+- [AI的发展速度被严重低估了](http://www.play.hengshemaoyi.cn/kongbu/8212878.htm)
+- [特朗普称不会否决芯片管制法案，此前他表示该法案会引发大规模贸易战，原因有哪些？还可能有什么影响？](http://www.daogukj.com/wvyvpuql/)
+- [男子收1300万拆迁款后被抓，羁押 541 天终判无罪，法院瞒着他到村委会宣读道歉公告，该做法合理吗？](http://www.play.hengshemaoyi.cn/xiju/5620870.htm)
+- [若美方芯片法案生效 中方必将反制](http://www.daogukj.com/yktxglwn/)
+- [刘德华香港演唱会台下亮起襄阳灯牌](http://www.play.hengshemaoyi.cn/kongbu/3159881.htm)
+- [上海7米C罗雕像连夜拆除](http://www.daogukj.com/2377613)
+- [如何评价新晋网红文王，她是如何做到一夜爆火，增粉数百万的？](http://www.movie.hkepx.cn/movie/4178444.htm)
+- [男子订婚后因是试管婴儿遭退婚，试管婴儿会对生育有影响吗？我国法律对婚前需告知的重大疾病是如何界定的？](http://www.movie.hkepx.cn/xiju/1015974.htm)
+- [逃遍90后小时候最想看完的动画片，你都还记得吗？【AI整活放映厅】](http://www.play.hengshemaoyi.cn/kongbu/3105128.htm)
+- [马天宇回应不和好](http://www.play.hengshemaoyi.cn/xiju/1066200.htm)
+- [美国队长：宇宙毁灭怎么不找找自己问题](http://www.play.hengshemaoyi.cn/kongbu/3231190.htm)
+- [美孕晚期女子因吸食芬太尼犹如丧尸](http://www.movie.hkepx.cn/xiju/0230554.htm)
+- [为什么超级有钱人的衣服，看起来都不贵？](http://www.daogukj.com/qkjpzqjb/)
+- [如今消费者还在购买5～6年前的12代、锐龙5000系CPU以及30系显卡，是因为消费级科技停滞了么？](http://www.movie.hkepx.cn/movie/5245486.htm)
+- [为什么中国电影再也不会出现像张艺谋、陈凯歌那样能够在一定时期作为行业标杆的好导演了？](http://www.movie.hkepx.cn/xiju/8042790.htm)
+- [宿傩！我从地狱回来了！咒术回战真结局漏出【年度动画巡礼】](http://www.play.hengshemaoyi.cn/xiju/4544842.htm)
+- [老人买880万保险无力续保 张雪调侃](http://www.daogukj.com/opgycgjr/)
+- [老兵回忆长津湖战役：-50℃冻掉脚趾](http://www.play.hengshemaoyi.cn/xiju/5602264.htm)
+- [毛泽东同志诞辰133周年](http://www.play.hengshemaoyi.cn/xiju/8625899.htm)
+- [黄雅琼为迎接宝宝入手享界V8](http://www.daogukj.com/3894638)
+- [你有没有那种把自己「吹过的牛」实现了的经历?](http://www.daogukj.com/ihugvxjr/)
+- [后会友期下期才是真结局](http://www.movie.hkepx.cn/movie/4579345.htm)
+- [新疆五胞胎时隔77天重返武汉](http://www.movie.hkepx.cn/movie/4397885.htm)
+- [数万年来，善恶标准是如何被人类定义的？](http://www.daogukj.com/owscegnp/)
+- [雷军点错了直播间](http://www.movie.hkepx.cn/xiju/7089965.htm)
+- [中纪委：深挖细查新型腐败和隐性腐败](http://www.movie.hkepx.cn/movie/8160414.htm)
+- [“能不能喊我们几个一声爷们”](http://www.play.hengshemaoyi.cn/kongbu/3610880.htm)
+- [马斯克称日本正走向消亡](http://www.daogukj.com/9324764)
+- [李乃文方回应争议：真听、真看、真感受](http://www.daogukj.com/awlcbyru/)
+- [金晨 海底捞](http://www.daogukj.com/5750670)
 
 </details>
 
 ## 原始来源
 
-- [普京：希望与乌克兰永久和平](https://www.toutiao.com/trending/7722943393256817179/?category_name=topic_innerflow&event_type=hot_board&log_pb=%7B%22category_name%22%3A%22topic_innerflow%22%2C%22cluster_type%22%3A%220%22%2C%22enter_from%22%3A%22click_category%22%2C%22entrance_hotspot%22%3A%22outside%22%2C%22event_type%22%3A%22hot_board%22%2C%22hot_board_cluster_id%22%3A%227722943393256817179%22%2C%22hot_board_impr_id%22%3A%22202612251036105A4AF03537FB2E29ECD2%22%2C%22jump_page%22%3A%22hot_board_page%22%2C%22location%22%3A%22n)
+- [少年做CT摔落后身亡，家属质疑医务人员失职导致孩子摔跤并怀疑药物影响，卫健局已介入，如何认定事故责任？](https://www.zhihu.com/question/2119533660726752234)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: cb8ea95a6f630a048c87 -->
+<!-- content-fingerprint: 9b713210edc7979aa2c2 -->
