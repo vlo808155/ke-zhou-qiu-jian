@@ -1,14 +1,14 @@
 [热点索引](README.md)
 
-# 老人每月可领数千元生活补助不实
+# “四川泸县地震致2死”不实
 
-> 来源：百度热搜 · 排名：第 10 位 · 热度：6850698 · 分类：辟谣 · 更新：2026-12-28T15:58:08+08:00
+> 来源：百度热搜 · 排名：第 10 位 · 热度：6850752 · 分类：辟谣 · 更新：2026-12-29T02:54:22+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“老人每月可领数千元生活补助不实”位列第 10 位，公开热度指标为 6850698，榜单分类为“辟谣”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，““四川泸县地震致2死”不实”位列第 10 位，公开热度指标为 6850752，榜单分类为“辟谣”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：近日，网传“2026社保新规，老人每月领千元补助”是骗局，以养老补贴引流，实则推销高价理财课。
+来源公开摘要显示：近日，网传四川泸县6.0级地震、致两人死亡、6.2万户停电均为谣言，实际为4.5级地震，无人员伤亡。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
@@ -18,81 +18,81 @@
 
 ## 相关热点
 
-- [古巴](yu-mu-hun-zhu.md)
-- [老人每月可领数千元生活补助？假的](dong-shi-xiao-pin.md)
-- [如何评价比亚迪天神之眼 C 的准城市领航12 月陆续全量推送，300 万辆老车主这次能真正用上吗？](han-dan-xue-bu.md)
-- [手绘785张！跑起来吧鸣人！](qi-ren-you-tian.md)
+- [日本一女议员穿内衣拍照引争议](yu-mu-hun-zhu.md)
+- [怎么看谷歌也开始限制 Gemini 进行部分数学研究，类似 P=NP 这样的千禧年难题不允许再研究？](dong-shi-xiao-pin.md)
+- [贝利亚奥特曼：第一集](han-dan-xue-bu.md)
+- [特朗普称对古巴的打击“完全成功”](qi-ren-you-tian.md)
 
 ## 站内推荐
 
-- [新华社记者在古巴哈瓦那听到爆炸声](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ri-xin-yue-yi.md)
-- [“再给我留一套”的局长被免职](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-jian-shuang-diao.md)
-- [女子3个月不交物业费怼哑物业](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yin-zhen-zhi-ke.md)
-- [贾国龙旗下“天边羊多”首店停业](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/fen-fa-tu-qiang.md)
-- [杭州延安路学士路口发生车祸，多人受伤，具体情况如何？涉事者将承担哪些法律责任？](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yin-ren-ru-sheng.md)
+- [古巴革命领袖和国家主席均在古巴](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ri-xin-yue-yi.md)
+- [演员终将回归普通职业](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-jian-shuang-diao.md)
+- [白小纯青稚跨年彩排0互动](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yin-zhen-zhi-ke.md)
+- [杨采钰难怪生产之后就立刻复出了](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/fen-fa-tu-qiang.md)
+- [多地宣布结婚发钱了](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yin-ren-ru-sheng.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [男子为讨吉利在新房放烟花女儿气炸](http://www.daogukj.com/1906233)
-- [试卷上问「10℃ 的两倍是多少」，侄子写「293.15℃」被老师判「错」，怎么办？](http://www.movie.hkepx.cn/movie/8207551.htm)
+- [黄轩新剧相亲对象是张雪迎](http://www.daogukj.com/1906233)
+- [美国打击古巴，古巴宣布将予以军事回应，特朗普称或发动更多军事打击，以古巴的军事力量能撑多久？](http://www.movie.hkepx.cn/movie/8207551.htm)
 - [高市早苗这下玩大了](http://www.daogukj.com/dztmbdzh/)
-- [特朗普称古巴所有进攻性武器被摧毁](http://www.play.hengshemaoyi.cn/xiju/8938178.htm)
-- [《绝区零》卡芙卡角色展示 | 蛛丝码迹](http://www.movie.hkepx.cn/xiju/7262543.htm)
-- [特朗普发布被打击的古巴目标照片](http://www.play.hengshemaoyi.cn/xiju/2968049.htm)
-- [中科院原院士徐红星被查](http://www.movie.hkepx.cn/xiju/4947300.htm)
-- [政策“含金量”提升发展获得感](http://www.movie.hkepx.cn/xiju/5761043.htm)
-- [一部治愈心灵的法国佳作，被人否定半生，也别急着否定自己](http://www.play.hengshemaoyi.cn/xiju/6262773.htm)
-- [电视剧《美顺与长生》今日播出](http://www.play.hengshemaoyi.cn/xiju/1312342.htm)
-- [武亮披露峰学蔚来真实情况](http://www.movie.hkepx.cn/movie/5688642.htm)
-- [曝内娱大部分明星都接不到剧本](http://www.daogukj.com/jvdbiekb/)
-- [美媒称美对古巴无进一步行动计划](http://www.play.hengshemaoyi.cn/xiju/5739203.htm)
-- [如何评价比亚迪天神之眼 C 的准城市领航12 月陆续全量推送，300 万辆老车主这次能真正用上吗？](http://www.movie.hkepx.cn/xiju/4016086.htm)
-- [第三代回合《代号：齐天》首曝PV｜三界风起，人人皆可齐天](http://www.movie.hkepx.cn/movie/2656990.htm)
-- [杭州延安路车祸有人员受伤](http://www.play.hengshemaoyi.cn/kongbu/7891766.htm)
-- [特朗普称古巴所有进攻性武器均被摧毁](http://www.movie.hkepx.cn/movie/6948720.htm)
-- [杭州警方通报轿车冲撞行人事故](http://www.movie.hkepx.cn/movie/3077263.htm)
-- [千万别穿珊瑚绒睡衣做饭了](http://www.movie.hkepx.cn/movie/1951037.htm)
-- [美军22架加油机扑向佛罗里达有何意图](http://www.daogukj.com/0012222)
-- [手绘785张！跑起来吧鸣人！](http://www.movie.hkepx.cn/movie/6159585.htm)
-- [特朗普拒签《2026 年出口管制现代化法案》，却允许其自动成为法律，意味着什么？释放了什么信号？](http://www.movie.hkepx.cn/xiju/3354539.htm)
-- [下肢水肿可能是身体发出的预警](http://www.movie.hkepx.cn/movie/4882379.htm)
-- [假如黄眉如愿以偿吃了唐僧并代替唐僧去取经，到了西天大雷音寺他敢推门进去吗？](http://www.movie.hkepx.cn/movie/1975079.htm)
-- [文王被指辱女](http://www.play.hengshemaoyi.cn/xiju/7696476.htm)
-- [高空抛物砸残骑车男子，找不到抛物人，55 户邻居各赔 1437 元，如何评价此事？](http://www.movie.hkepx.cn/xiju/1921854.htm)
-- [沈阳保洁大叔登上时尚芭莎](http://www.daogukj.com/4901061)
-- [【导剪完整版】灭建国，一起去吃午饭！！！](http://www.daogukj.com/jetdabgu/)
+- [曝后会友期2原班人马](http://www.play.hengshemaoyi.cn/xiju/8938178.htm)
+- [复联5这么拍！影院炸了我都夸它响！](http://www.movie.hkepx.cn/xiju/7262543.htm)
+- [章子怡回应增肥变胖](http://www.play.hengshemaoyi.cn/xiju/2968049.htm)
+- [互相暗恋的爱情【可灵AI动画百万挑战赛】](http://www.movie.hkepx.cn/xiju/4947300.htm)
+- [提升全民科学素质实施方案来了](http://www.movie.hkepx.cn/xiju/5761043.htm)
+- [国力上升期的中国，为什么反而更“不用”武力？](http://www.play.hengshemaoyi.cn/xiju/6262773.htm)
+- [海南省长：必须查清谁在通风报信](http://www.play.hengshemaoyi.cn/xiju/1312342.htm)
+- [宋雨琦竟然和关晓彤看起来差不多高](http://www.movie.hkepx.cn/movie/5688642.htm)
+- [古巴：将军事回应任何侵略](http://www.daogukj.com/jvdbiekb/)
+- [DeepSeek研究员：明年AI将强到无法想象](http://www.play.hengshemaoyi.cn/xiju/5739203.htm)
+- [贝利亚奥特曼：第一集](http://www.movie.hkepx.cn/xiju/4016086.htm)
+- [当国产新能源车集体冲向“532”，为什么 Model 3/Y 的“尺寸克制”反而成了杀伤力？](http://www.movie.hkepx.cn/movie/2656990.htm)
+- [李飞 马东](http://www.play.hengshemaoyi.cn/kongbu/7891766.htm)
+- [中方强烈谴责美国对古巴发动打击](http://www.movie.hkepx.cn/movie/6948720.htm)
+- [手机厂商正重新做“宽”手机](http://www.movie.hkepx.cn/movie/3077263.htm)
+- [“考公第一股”走到退市边缘](http://www.movie.hkepx.cn/movie/1951037.htm)
+- [蒙古国白灾为何逼得黄羊跨国逃命](http://www.daogukj.com/0012222)
+- [特朗普称对古巴的打击“完全成功”](http://www.movie.hkepx.cn/movie/6159585.htm)
+- [古巴否认与美国进行任何谈判，宣布与美方断交，本场记者会还有哪些信息值得关注？](http://www.movie.hkepx.cn/xiju/3354539.htm)
+- [山姆499元羊毛大衣被疯抢](http://www.movie.hkepx.cn/movie/4882379.htm)
+- [古巴称未研发攻击美国的进攻性武器](http://www.movie.hkepx.cn/movie/1975079.htm)
+- [古巴：美国外交人员必须立即撤离古巴](http://www.play.hengshemaoyi.cn/xiju/7696476.htm)
+- [如何评价 Deepseek 刘胜与的年终总结《在这广袤的原野上，在这时代的浪涛中》？](http://www.movie.hkepx.cn/xiju/1921854.htm)
+- [文王美颜掉了](http://www.daogukj.com/4901061)
+- [这段前奏,能让多少人在同一秒开口?《爱爱爱》20周年纪念视频丨HOPICO](http://www.daogukj.com/jetdabgu/)
 - [美国总统特朗普称对古巴的打击完全成功，所有进攻性武器均已被摧毁，有哪些信息值得关注？](http://www.daogukj.com/7091816)
-- [许飞 退群](http://www.movie.hkepx.cn/movie/5119801.htm)
-- [你蹲的“自家果园”可能是1000块布景](http://www.daogukj.com/eozvjcki/)
-- [男子马拉松中途上厕所回来狂追夺冠](http://www.movie.hkepx.cn/movie/3647409.htm)
-- [各位卷王答主们，来说说今年都在知乎上写了多少字吧？](http://www.daogukj.com/olnmglro/)
-- [京沪高铁告别和谐号，仅需 4 小时 08 分即可「一站直达」，意味着啥？将给乘客带来哪些便利？](http://www.movie.hkepx.cn/movie/0305763.htm)
-- [特朗普在海湖庄园下令打击古巴](http://www.movie.hkepx.cn/xiju/5270802.htm)
-- [老人每月可领数千元生活补助？假的](http://www.daogukj.com/novgnuvs/)
-- [郑合惠子叫任宥纶老公](http://www.movie.hkepx.cn/movie/5479779.htm)
-- [女子3个月不交物业费怼哑物业](http://www.daogukj.com/pimnqdhd/)
-- [贾国龙旗下“天边羊多”首店停业](http://www.movie.hkepx.cn/movie/9614078.htm)
-- [【青青草原永远在】王者喜羊羊联动PV来啦](http://www.play.hengshemaoyi.cn/kongbu/5509722.htm)
-- [美媒称美军打击古巴“规模有限”](http://www.play.hengshemaoyi.cn/kongbu/9393992.htm)
-- [古巴不希望但也不惧怕战争](http://www.play.hengshemaoyi.cn/kongbu/0517308.htm)
-- [一口气了解2026全球经济](http://www.play.hengshemaoyi.cn/xiju/1782616.htm)
-- [「求你们都去吃水煮蛋」登上社交平台热搜，水煮蛋有什么营养价值？水煮蛋最好该怎么吃？什么时候吃？](http://www.movie.hkepx.cn/xiju/1743642.htm)
-- [有冬瓜、南瓜和西瓜，那么“北瓜”这个名字为什么没有流传开来？](http://www.play.hengshemaoyi.cn/kongbu/9473879.htm)
-- [何刚称余承东当年临时宣布只做鸿蒙未提前和团队商量，这类决策有哪些利弊？](http://www.movie.hkepx.cn/movie/7048621.htm)
-- [马尔代夫永久禁止以色列公民入境](http://www.play.hengshemaoyi.cn/kongbu/7352088.htm)
-- [“再给我留一套”的局长被免职](http://www.movie.hkepx.cn/movie/9217518.htm)
-- [特朗普发多张疑似古巴哈瓦那港照片](http://www.daogukj.com/mmmeuyql/)
-- [米津玄师疑似发表不当言论](http://www.movie.hkepx.cn/xiju/2283933.htm)
+- [“这鞋子怎么看起来又冷又暖和”](http://www.movie.hkepx.cn/movie/5119801.htm)
+- [一部治愈心灵的法国佳作，被人否定半生，也别急着否定自己](http://www.daogukj.com/eozvjcki/)
+- [普通人防呆指南](http://www.movie.hkepx.cn/movie/3647409.htm)
+- [特朗普：所有人都视台湾为中国一部分](http://www.daogukj.com/olnmglro/)
+- [如何理解比亚迪表示，当下销售的 L3 级架构车未来也无法通过 OTA 升级至 L3 级？](http://www.movie.hkepx.cn/movie/0305763.htm)
+- [《绝区零》卡芙卡角色展示 | 蛛丝码迹](http://www.movie.hkepx.cn/xiju/5270802.htm)
+- [怎么看谷歌也开始限制 Gemini 进行部分数学研究，类似 P=NP 这样的千禧年难题不允许再研究？](http://www.daogukj.com/novgnuvs/)
+- [特朗普把台湾放进括号里](http://www.movie.hkepx.cn/movie/5479779.htm)
+- [白小纯青稚跨年彩排0互动](http://www.daogukj.com/pimnqdhd/)
+- [杨采钰难怪生产之后就立刻复出了](http://www.movie.hkepx.cn/movie/9614078.htm)
+- [如何评价韩剧《信号 第二季》？](http://www.play.hengshemaoyi.cn/kongbu/5509722.htm)
+- [河南“蹲行医生”新诊所开业](http://www.play.hengshemaoyi.cn/kongbu/9393992.htm)
+- [美国可能会对古巴进行更多军事打击](http://www.play.hengshemaoyi.cn/kongbu/0517308.htm)
+- [个人所得税 App 更名为「个人税费」，为什么改名？](http://www.play.hengshemaoyi.cn/xiju/1782616.htm)
+- [媒体：演员终将回归普通职业](http://www.movie.hkepx.cn/xiju/1743642.htm)
+- [既然病毒不能在体外生存，那么第一个病毒是怎么来的？](http://www.play.hengshemaoyi.cn/kongbu/9473879.htm)
+- [宋朝官员被贬岭南，都说岭南瘴气弥漫,现在广东怎么没有瘴气之说了?](http://www.movie.hkepx.cn/movie/7048621.htm)
+- [伊朗谴责美国侵略古巴](http://www.play.hengshemaoyi.cn/kongbu/7352088.htm)
+- [演员终将回归普通职业](http://www.movie.hkepx.cn/movie/9217518.htm)
+- [古巴宣布将予以军事回应](http://www.daogukj.com/mmmeuyql/)
+- [特朗普把台湾放括号里 民进党吓跪了](http://www.movie.hkepx.cn/xiju/2283933.htm)
 
 </details>
 
 ## 原始来源
 
-- [老人每月可领数千元生活补助不实](https://www.baidu.com/s?wd=%E8%80%81%E4%BA%BA%E6%AF%8F%E6%9C%88%E5%8F%AF%E9%A2%86%E6%95%B0%E5%8D%83%E5%85%83%E7%94%9F%E6%B4%BB%E8%A1%A5%E5%8A%A9%E4%B8%8D%E5%AE%9E&sa=fyb_news&rsv_dl=fyb_news)
+- [“四川泸县地震致2死”不实](https://www.baidu.com/s?wd=%E2%80%9C%E5%9B%9B%E5%B7%9D%E6%B3%B8%E5%8E%BF%E5%9C%B0%E9%9C%87%E8%87%B42%E6%AD%BB%E2%80%9D%E4%B8%8D%E5%AE%9E&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 410b5e1a5c6ca9103125 -->
+<!-- content-fingerprint: dadce3e472e7876acf33 -->
