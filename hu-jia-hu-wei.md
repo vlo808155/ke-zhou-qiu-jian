@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 孙怡之前发的手机壳写着远离男人
+# “跨年期间有人传播艾滋病”系谣言
 
-> 来源：微博热搜 · 排名：第 11 位 · 热度：339760 · 分类：艺人 · 更新：2026-12-31T11:54:46+08:00
+> 来源：百度热搜 · 排名：第 10 位 · 热度：6847247 · 分类：辟谣 · 更新：2026-12-31T20:00:09+08:00
 
 ## 热点正文
 
-根据微博热搜当前公开榜单，“孙怡之前发的手机壳写着远离男人”位列第 11 位，公开热度指标为 339760，榜单分类为“艺人”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据百度热搜当前公开榜单，““跨年期间有人传播艾滋病”系谣言”位列第 10 位，公开热度指标为 6847247，榜单分类为“辟谣”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
+来源公开摘要显示：近日，网传“跨年期间有人抹血、扎针传播艾滋”系谣言。HIV传播途径固定，病毒离体后很快失活，不必恐慌。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`微博热搜` `实时热搜` `热点资讯` `艺人`
+`百度热搜` `实时热搜` `热点资讯` `辟谣`
 
 ## 相关热点
 
-- [“湖南耒阳供水注入有害物质”系谣言](yu-mu-hun-zhu.md)
-- [如何看待演员孙怡回应与吴宜泽恋情，称「我承认对他有过好感，当小三我不认」？](dong-shi-xiao-pin.md)
-- [网上下的盗版复仇者联盟4](han-dan-xue-bu.md)
-- [“你喜欢2026年吗”](qi-ren-you-tian.md)
+- [跨年节目单](yu-mu-hun-zhu.md)
+- [31国发言仅一国完全支持美国](dong-shi-xiao-pin.md)
+- [央视跨年晚会节目单公布，孙楠、易烊千玺、王鹤棣、白鹿、Knight 等在内，你最期待哪个节目？](han-dan-xue-bu.md)
+- [刚听还是2024 在听就快2027了 提前祝大家新年快乐！](qi-ren-you-tian.md)
 
 ## 站内推荐
 
-- [【独家】《三体短篇集：平行之境》第3集 弥望塔【12月国创】](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ri-xin-yue-yi.md)
-- [车主喊话李斌回应十年前承诺](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-jian-shuang-diao.md)
-- [GUCCI母公司CEO称客户为疯子后道歉](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yin-zhen-zhi-ke.md)
-- [金正恩：2027年更重视同中国关系](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/fen-fa-tu-qiang.md)
-- [这一年为何全网都在找“活人感”](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yin-ren-ru-sheng.md)
+- [好日子不仅要物质富足 还要精神富有](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ri-xin-yue-yi.md)
+- [国防部：已向日方提出严正交涉](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-jian-shuang-diao.md)
+- [浙江卫视跨年晚会](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yin-zhen-zhi-ke.md)
+- [国防部回应南天门计划](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/fen-fa-tu-qiang.md)
+- [每天吃一个苹果会升高血糖吗](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yin-ren-ru-sheng.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [2027 你有哪些愿望](http://www.daogukj.com/1906233)
-- [美议员：每任总统都坚持一个中国政策](http://www.movie.hkepx.cn/movie/8207551.htm)
-- [2026认真生活的人都发光](http://www.daogukj.com/dztmbdzh/)
-- [华为Mate90系列降价](http://www.play.hengshemaoyi.cn/xiju/8938178.htm)
-- [如何评价清华近10届特奖公开论文核查报告：47.9%有严重问题，23.6%开源代码与正文矛盾？](http://www.movie.hkepx.cn/xiju/7262543.htm)
-- [三毛演员孟智超直言收入不够生活](http://www.play.hengshemaoyi.cn/xiju/2968049.htm)
-- [补蛋白不只是肉蛋奶](http://www.movie.hkepx.cn/xiju/4947300.htm)
-- [九张海报看见非遗中国](http://www.movie.hkepx.cn/xiju/5761043.htm)
-- [马斯克称Grok5已超越所有公开模型](http://www.play.hengshemaoyi.cn/xiju/6262773.htm)
-- [如何评价周杰伦12月30日零点发布的新的单曲《摇滚圣徒》？](http://www.play.hengshemaoyi.cn/xiju/1312342.htm)
-- [六部门联合发文促进居民消费](http://www.movie.hkepx.cn/movie/5688642.htm)
-- [2027江苏卫视跨年节目单官宣](http://www.daogukj.com/jvdbiekb/)
-- [内塔尼亚胡拒搬官邸 新总理住酒店](http://www.play.hengshemaoyi.cn/xiju/5739203.htm)
-- [网上下的盗版复仇者联盟4](http://www.movie.hkepx.cn/xiju/4016086.htm)
-- [悬疑神剧，高分完结！两季剧情无缝衔接，10年伏笔回收续写！韩剧《信号》续作《第二个信号》第四期](http://www.movie.hkepx.cn/movie/2656990.htm)
-- [吴宜泽藏了十三年的秘密](http://www.play.hengshemaoyi.cn/kongbu/7891766.htm)
-- [我的第一个视频](http://www.movie.hkepx.cn/movie/6948720.htm)
-- [如何看待《林冲：风雪山神庙》预售票房依旧惨淡，热度还是起不来？追光动画如何才能逆袭？](http://www.movie.hkepx.cn/movie/3077263.htm)
-- [谭秦东妻子回应网友捐助](http://www.movie.hkepx.cn/movie/1951037.htm)
-- [金正恩：朝中关系发展目标“5个最”](http://www.daogukj.com/0012222)
-- [“你喜欢2026年吗”](http://www.movie.hkepx.cn/movie/6159585.htm)
-- [《美顺与长生》原著被指美化「未成年女性远嫁傻子」情节？这类创作的合理边界该如何界定？](http://www.movie.hkepx.cn/xiju/3354539.htm)
-- [根本没有这样的超次元姐妹！！【绝区零×星穹铁道】](http://www.movie.hkepx.cn/movie/4882379.htm)
-- [2627赛季英超联赛第18轮曼联 2:0 桑德兰，如何评价这场比赛？](http://www.movie.hkepx.cn/movie/1975079.htm)
-- [湖南跨年彩排节目单](http://www.play.hengshemaoyi.cn/xiju/7696476.htm)
-- [外卖补贴「十条」落地，平台不得强制商家骑手承担补贴成本，商家、骑手和消费者将受到哪些影响？](http://www.movie.hkepx.cn/xiju/1921854.htm)
-- [金价700多专柜1000多的原因](http://www.daogukj.com/4901061)
-- [明天就2027年了](http://www.daogukj.com/jetdabgu/)
-- [31国发言仅一国完全支持美国](http://www.daogukj.com/7091816)
-- [中药材种植违规使用膨大](http://www.movie.hkepx.cn/movie/5119801.htm)
-- [湖北340名被澄清正名干部获提拔重用](http://www.daogukj.com/eozvjcki/)
-- [多国提醒民众备些现金](http://www.movie.hkepx.cn/movie/3647409.htm)
-- [如何看待上海九院华夏医学科技奖一等奖团队第一代表作Nature子刊论文遭PubPeer数十条质疑?](http://www.daogukj.com/olnmglro/)
-- [美国对古巴本土发起军事行动，传统避险货币日元反而大幅贬值，原因是啥？日本经济和产业结构发生了哪些变化？](http://www.movie.hkepx.cn/movie/0305763.htm)
-- [华为MateX8五色开运](http://www.movie.hkepx.cn/xiju/5270802.htm)
-- [如何看待演员孙怡回应与吴宜泽恋情，称「我承认对他有过好感，当小三我不认」？](http://www.daogukj.com/novgnuvs/)
-- [曝鲁比奥是美国袭击古巴主要策划者](http://www.movie.hkepx.cn/movie/5479779.htm)
-- [GUCCI母公司CEO称客户为疯子后道歉](http://www.daogukj.com/pimnqdhd/)
-- [金正恩：2027年更重视同中国关系](http://www.movie.hkepx.cn/movie/9614078.htm)
-- [《原神》特别EP -「雪落」MV](http://www.play.hengshemaoyi.cn/kongbu/5509722.htm)
-- [董子健评论区现状](http://www.play.hengshemaoyi.cn/kongbu/9393992.htm)
-- [《斗破苍穹》里萧炎的成功，是主要靠自己的努力和天赋，还是靠自己的主角光环和气运加身？](http://www.play.hengshemaoyi.cn/kongbu/0517308.htm)
-- [越来越接近源头了，不能让少部分人为了利益牺牲广大生态环境作为代价；地下水一旦污染治理很难](http://www.play.hengshemaoyi.cn/xiju/1782616.htm)
-- [港媒报道香港禁止尊界 V800 入境，召回完成后重启审批，具体是什么情况？](http://www.movie.hkepx.cn/xiju/1743642.htm)
-- [羊村第六季（1）](http://www.play.hengshemaoyi.cn/kongbu/9473879.htm)
-- [怎么看《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克爆粗回应？](http://www.movie.hkepx.cn/movie/7048621.htm)
-- [如果给自己颁一个 2026 年度大奖，奖项名称由你自己决定，你会给自己颁什么奖？](http://www.play.hengshemaoyi.cn/kongbu/7352088.htm)
-- [车主喊话李斌回应十年前承诺](http://www.movie.hkepx.cn/movie/9217518.htm)
-- [普京与特朗普通话又提起深圳会晤](http://www.daogukj.com/mmmeuyql/)
-- [时代少年团红包](http://www.movie.hkepx.cn/xiju/2283933.htm)
+- [湖南卫视跨年演唱会](http://www.daogukj.com/1906233)
+- [为什么我每次听《歌唱祖国》合唱的时候都会有哭的冲动？](http://www.movie.hkepx.cn/movie/8207551.htm)
+- [《原神》剧情PV-「不可追忆」](http://www.daogukj.com/dztmbdzh/)
+- [祝大家三阳开泰四时呈祥](http://www.play.hengshemaoyi.cn/xiju/8938178.htm)
+- [《猫咪代码详解》](http://www.movie.hkepx.cn/xiju/7262543.htm)
+- [明星红包](http://www.play.hengshemaoyi.cn/xiju/2968049.htm)
+- [网传腾讯“陆军”向“海军”开炮](http://www.movie.hkepx.cn/xiju/4947300.htm)
+- [八组数据感受中国经济脉动](http://www.movie.hkepx.cn/xiju/5761043.htm)
+- [在B站就能玩到的搜打撤，点击即玩！！【B站AI创造公开赛】](http://www.play.hengshemaoyi.cn/xiju/6262773.htm)
+- [欠银行十几万没还用9999手机号抵债](http://www.play.hengshemaoyi.cn/xiju/1312342.htm)
+- [霍启山手提四个袋子也要和娜然牵手](http://www.movie.hkepx.cn/movie/5688642.htm)
+- [把每一天的小日子都过成好日子](http://www.daogukj.com/jvdbiekb/)
+- [国防部：台湾的前途在于国家统一](http://www.play.hengshemaoyi.cn/xiju/5739203.htm)
+- [央视跨年晚会节目单公布，孙楠、易烊千玺、王鹤棣、白鹿、Knight 等在内，你最期待哪个节目？](http://www.movie.hkepx.cn/xiju/4016086.htm)
+- [格隆汇发布《中国名山负债额 TOP 10》，牛首山以 273.6 亿居首，名山是如何负债的？](http://www.movie.hkepx.cn/movie/2656990.htm)
+- [央视跨晚节目单堪比春晚](http://www.play.hengshemaoyi.cn/kongbu/7891766.htm)
+- [跨年晚会](http://www.movie.hkepx.cn/movie/6948720.htm)
+- [新闻联播](http://www.movie.hkepx.cn/movie/3077263.htm)
+- [浙江卫视跨年](http://www.movie.hkepx.cn/movie/1951037.htm)
+- [美国正式退出联合国教科文组织](http://www.daogukj.com/0012222)
+- [刚听还是2024 在听就快2027了 提前祝大家新年快乐！](http://www.movie.hkepx.cn/movie/6159585.htm)
+- [重庆解放碑跨年夜保障就位](http://www.movie.hkepx.cn/xiju/3354539.htm)
+- [醒醒 奥数](http://www.movie.hkepx.cn/movie/4882379.htm)
+- [中方回应“特朗普签署中国汽车禁令”](http://www.movie.hkepx.cn/movie/1975079.htm)
+- [央视跨年晚会节目单](http://www.play.hengshemaoyi.cn/xiju/7696476.htm)
+- [2026年马上要结束了，你今年的目标完成了吗？2027年又有什么计划呢？](http://www.movie.hkepx.cn/xiju/1921854.htm)
+- [新年贺词全文](http://www.daogukj.com/4901061)
+- [地球其实是蛋糕做的](http://www.daogukj.com/jetdabgu/)
+- [为什么中国人能占据着世界最好的一块土地？](http://www.daogukj.com/7091816)
+- [中高端机型调价 降价幅度部分达千元](http://www.movie.hkepx.cn/movie/5119801.htm)
+- [《绝区零》世界观PV | 旧都重建计划](http://www.daogukj.com/eozvjcki/)
+- [45岁班主任“让学生帮抢干拌面”走红](http://www.movie.hkepx.cn/movie/3647409.htm)
+- [老赖坐拥2000万房产欠600万不还获刑](http://www.daogukj.com/olnmglro/)
+- [A 股 2026 年收官，如何评价 2026 年的大 A 表现？有哪些惊喜和遗憾？](http://www.movie.hkepx.cn/movie/0305763.htm)
+- [《林冲：风雪山神庙》今日上映](http://www.movie.hkepx.cn/xiju/5270802.htm)
+- [31国发言仅一国完全支持美国](http://www.daogukj.com/novgnuvs/)
+- [让科技更好为业赋能为民造福](http://www.movie.hkepx.cn/movie/5479779.htm)
+- [浙江卫视跨年晚会](http://www.daogukj.com/pimnqdhd/)
+- [国防部回应南天门计划](http://www.movie.hkepx.cn/movie/9614078.htm)
+- [百人协力的大型团片！这次我们都做好了燃烧的准备！](http://www.play.hengshemaoyi.cn/kongbu/5509722.htm)
+- [美方再三确认“台湾是中国的一部分”](http://www.play.hengshemaoyi.cn/kongbu/9393992.htm)
+- [王腾称明年手机价格难以想象](http://www.play.hengshemaoyi.cn/kongbu/0517308.htm)
+- [下一站之前 | 年末度假方式](http://www.play.hengshemaoyi.cn/xiju/1782616.htm)
+- [校招 AI 相关岗位需求大量释放，非相关专业应届生如何才能进入 AI 行业？都有哪些可行路径？](http://www.movie.hkepx.cn/xiju/1743642.htm)
+- [深圳跑山赛第一名因没带充电宝的充电线被取消成绩，充电宝在比赛中起什么作用？不带数码配件取消成绩合理吗？](http://www.play.hengshemaoyi.cn/kongbu/9473879.htm)
+- [一对新人在海底捞办40桌婚宴只花2.2万元，酒店20桌就要16万元，年轻人的选择会改变婚宴行业吗？](http://www.movie.hkepx.cn/movie/7048621.htm)
+- [北京卫视跨年晚会](http://www.play.hengshemaoyi.cn/kongbu/7352088.htm)
+- [国防部：已向日方提出严正交涉](http://www.movie.hkepx.cn/movie/9217518.htm)
+- [多地禁烧冥币纸钱将被纠错](http://www.daogukj.com/mmmeuyql/)
+- [41岁男子回应要当外公了](http://www.movie.hkepx.cn/xiju/2283933.htm)
 
 </details>
 
 ## 原始来源
 
-- [孙怡之前发的手机壳写着远离男人](https://s.weibo.com/weibo?q=%E5%AD%99%E6%80%A1%E4%B9%8B%E5%89%8D%E5%8F%91%E7%9A%84%E6%89%8B%E6%9C%BA%E5%A3%B3%E5%86%99%E7%9D%80%E8%BF%9C%E7%A6%BB%E7%94%B7%E4%BA%BA)
+- [“跨年期间有人传播艾滋病”系谣言](https://www.baidu.com/s?wd=%E2%80%9C%E8%B7%A8%E5%B9%B4%E6%9C%9F%E9%97%B4%E6%9C%89%E4%BA%BA%E4%BC%A0%E6%92%AD%E8%89%BE%E6%BB%8B%E7%97%85%E2%80%9D%E7%B3%BB%E8%B0%A3%E8%A8%80&sa=fyb_news&rsv_dl=fyb_news)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 45e930376d6a74999bb4 -->
+<!-- content-fingerprint: 311acd2aa6ecee99df1b -->

@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 在这个小镇上，每个人都必须串康神
+# 你可以写下一个数字X，然后在X天后获得X万元，你会写下多少？
 
-> 来源：哔哩哔哩热门 · 排名：第 12 位 · 热度：1147395 · 分类：同人·手书 · 更新：2026-12-31T11:54:46+08:00
+> 来源：知乎热榜 · 排名：第 12 位 · 热度：103 万热度 · 分类：问答 · 更新：2026-12-31T20:00:09+08:00
 
 ## 热点正文
 
-根据哔哩哔哩热门当前公开榜单，“在这个小镇上，每个人都必须串康神”位列第 12 位，公开热度指标为 1147395，榜单分类为“同人·手书”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据知乎热榜当前公开榜单，“你可以写下一个数字X，然后在X天后获得X万元，你会写下多少？”位列第 12 位，公开热度指标为 103 万热度，榜单分类为“问答”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：模仿了：@唯理V_Lens
+来源公开摘要显示：大家好，我是橘子味的宵魅玫。 以下是我的问题详情： ≈≈≈≈≈≈≈≈≈≈ 你可以写下一个数字X，这个X是多少都行。 例如：如果你写下2，那么2天后你将得到2万元。如果你写下50，那么50天后你将得到50万元。如果你写下300，那么300天后你将得到300万元。 当然：你可以写0，但那没有意义，0天后你得到0元，即什么都得不到。你可以写下负数，但那还是没有意义，因为时光不能倒流，并且你得到负数钱，相当于负债，你肯定也不愿意。你可以写下小数，那么就是按比例算，但时间的最小分度是毫秒,钱的最小分度是分。分度有剩余时，最终时间会向上取整,钱会向下取整。 那么：你
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`哔哩哔哩热门` `实时热搜` `热点资讯` `同人·手书`
+`知乎热榜` `实时热搜` `热点资讯` `问答`
 
 ## 相关热点
 
-- [蒙淇淇：女生不该承担核实单身责任](sha-ji-qu-luan.md)
-- [GUCCI母公司CEO称客户为疯子后道歉](yin-zhen-zhi-ke.md)
-- [曝鲁比奥是美国袭击古巴主要策划者](ke-zhou-qiu-jian.md)
-- [如何评价周杰伦12月30日零点发布的新的单曲《摇滚圣徒》？](yan-er-dao-ling.md)
+- [羊村第六季（1）](sha-ji-qu-luan.md)
+- [浙江卫视跨年晚会](yin-zhen-zhi-ke.md)
+- [让科技更好为业赋能为民造福](ke-zhou-qiu-jian.md)
+- [欠银行十几万没还用9999手机号抵债](yan-er-dao-ling.md)
 
 ## 站内推荐
 
-- [金正恩：中国国际地位提升鼓舞朝鲜](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ba-mian-ling-long.md)
-- [怎么看《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克爆粗回应？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wei-wei-jiu-zhao.md)
-- [【奥德赛】马特·达蒙又要回家了](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/bei-gong-she-ying.md)
-- [县委书记爱打篮球 全县每天办比赛](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/bo-wen-qiang-ji.md)
-- [华为MateX8五色开运](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jian-wei-zhi-zhu.md)
+- [2026 年最后的夜晚，你在哪里度过？用什么方式和这一年说再见？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ba-mian-ling-long.md)
+- [一对新人在海底捞办40桌婚宴只花2.2万元，酒店20桌就要16万元，年轻人的选择会改变婚宴行业吗？](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wei-wei-jiu-zhao.md)
+- [全国住房城乡建设工作会议提出「努力稳住房地产市场」，2027 年哪些政策值得期待？](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/bei-gong-she-ying.md)
+- [[UT]在这个世界上，不是杀人，就是被杀！Opus5.6](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/bo-wen-qiang-ji.md)
+- [《林冲：风雪山神庙》今日上映](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/jian-wei-zhi-zhu.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [普京与特朗普通话又提起深圳会晤](http://www.daogukj.com/3439248)
-- [女生1天躺20小时刷视频分不清星期几](http://www.movie.hkepx.cn/xiju/5723356.htm)
-- [美议员：每任总统都坚持一个中国政策](http://www.daogukj.com/6000433)
-- [【原创国风动画】-《娘，别烧钱了》老娘烧了八年纸钱，才发现收钱的竟是偷走儿子脸的恶鬼！ #国风 #国漫 #原创动画](http://www.daogukj.com/7456083)
-- [2627赛季英超联赛第18轮曼联 2:0 桑德兰，如何评价这场比赛？](http://www.play.hengshemaoyi.cn/kongbu/4699248.htm)
-- [房产税和土地出让金为什么不能互相替代？](http://www.movie.hkepx.cn/movie/2238087.htm)
-- [上海虹桥站打车排队上千人，不少人想叫货拉拉载人走，平台明确禁止无货载人，抓到会有什么处罚？](http://www.play.hengshemaoyi.cn/kongbu/9783128.htm)
-- [这又是谁的高考对手](http://www.movie.hkepx.cn/xiju/4841059.htm)
-- [时代少年团红包](http://www.play.hengshemaoyi.cn/kongbu/1925111.htm)
-- [如何看待「大查理论」趋势？你认为对科研来说是好事还是坏事？](http://www.movie.hkepx.cn/xiju/8193455.htm)
-- [明星“公布病情”不该成流量生意](http://www.movie.hkepx.cn/xiju/1574035.htm)
-- [细品一下最近的评论区，完全绷不住](http://www.movie.hkepx.cn/xiju/0717269.htm)
-- [曝鲁比奥是美国袭击古巴主要策划者](http://www.daogukj.com/9326450)
-- [2027 你有哪些愿望](http://www.play.hengshemaoyi.cn/kongbu/7852715.htm)
-- [我们就要走进的2027是个怎样的年份](http://www.play.hengshemaoyi.cn/kongbu/9665411.htm)
-- [陈晓最长禁食72小时](http://www.play.hengshemaoyi.cn/xiju/0854720.htm)
-- [《斗破苍穹》里萧炎的成功，是主要靠自己的努力和天赋，还是靠自己的主角光环和气运加身？](http://www.play.hengshemaoyi.cn/xiju/1187408.htm)
-- [2027江苏卫视跨年节目单官宣](http://www.movie.hkepx.cn/xiju/7062133.htm)
-- [“湖南耒阳供水注入有害物质”系谣言](http://www.daogukj.com/amzovuov/)
-- [洪磊任外交部副部长](http://www.daogukj.com/2011735)
-- [[UT]在这个世界上，不是杀人，就是被杀！Opus5.6](http://www.movie.hkepx.cn/xiju/2237302.htm)
-- [如何看待演员孙怡回应与吴宜泽恋情，称「我承认对他有过好感，当小三我不认」？](http://www.movie.hkepx.cn/movie/3232131.htm)
-- [孙怡之前发的手机壳写着远离男人](http://www.play.hengshemaoyi.cn/xiju/8908617.htm)
-- [美国对古巴本土发起军事行动，传统避险货币日元反而大幅贬值，原因是啥？日本经济和产业结构发生了哪些变化？](http://www.play.hengshemaoyi.cn/kongbu/7126002.htm)
-- [华为MateX8五色开运](http://www.play.hengshemaoyi.cn/xiju/6613921.htm)
-- [【奥德赛】马特·达蒙又要回家了](http://www.movie.hkepx.cn/movie/7476543.htm)
-- [谭秦东妻子回应网友捐助](http://www.play.hengshemaoyi.cn/kongbu/6243416.htm)
-- [如果给自己颁一个 2026 年度大奖，奖项名称由你自己决定，你会给自己颁什么奖？](http://www.play.hengshemaoyi.cn/kongbu/3603107.htm)
-- [金正恩：2027年更重视同中国关系](http://www.daogukj.com/7278634)
-- [2026年最后一天](http://www.daogukj.com/kjritwpu/)
-- [如何看待上海九院华夏医学科技奖一等奖团队第一代表作Nature子刊论文遭PubPeer数十条质疑?](http://www.movie.hkepx.cn/movie/7092438.htm)
-- [2027“国补”政策更精准更有温度](http://www.movie.hkepx.cn/movie/3129013.htm)
-- [策划小米SU7对撞测试博主获刑](http://www.movie.hkepx.cn/xiju/7500457.htm)
-- [个税确认今日截止](http://www.play.hengshemaoyi.cn/xiju/5011129.htm)
-- [地球其实是蛋糕做的](http://www.daogukj.com/pgoxgqgc/)
-- [新年贺词里的中国](http://www.play.hengshemaoyi.cn/xiju/9930440.htm)
-- [地表最强“跨年CP”](http://www.daogukj.com/euynrtzl/)
-- [《明日方舟》SideStory「再造霸迩萨」活动宣传PV](http://www.play.hengshemaoyi.cn/kongbu/8009095.htm)
-- [网上下的盗版复仇者联盟4](http://www.movie.hkepx.cn/xiju/8147435.htm)
-- [【独家】《三体短篇集：平行之境》第3集 弥望塔【12月国创】](http://www.daogukj.com/soikllri/)
-- [金正恩：朝中关系发展目标“5个最”](http://www.daogukj.com/3156407)
-- [湖南跨年彩排节目单](http://www.play.hengshemaoyi.cn/kongbu/4453429.htm)
-- [【剧情】终极三国（2009）01【陈德修 / 胡宇威】](http://www.movie.hkepx.cn/xiju/1247424.htm)
-- [外卖员38年等来鲁迅文学奖](http://www.daogukj.com/urlgwtmt/)
-- [县委书记爱打篮球 全县每天办比赛](http://www.movie.hkepx.cn/movie/3044896.htm)
-- [31国发言仅一国完全支持美国](http://www.play.hengshemaoyi.cn/kongbu/6095420.htm)
-- [99%AI开发的国产独立游戏《装备大师》发售后卖了5w+份，对此你怎么看？](http://www.movie.hkepx.cn/xiju/3522057.htm)
-- [内塔尼亚胡拒搬官邸 新总理住酒店](http://www.daogukj.com/1068378)
-- [蒙淇淇：女生不该承担核实单身责任](http://www.movie.hkepx.cn/xiju/2722752.htm)
-- [马斯克称Grok5已超越所有公开模型](http://www.movie.hkepx.cn/xiju/6955801.htm)
+- [多地禁烧冥币纸钱将被纠错](http://www.daogukj.com/3439248)
+- [跨年晚会节目单](http://www.movie.hkepx.cn/xiju/5723356.htm)
+- [为什么我每次听《歌唱祖国》合唱的时候都会有哭的冲动？](http://www.daogukj.com/6000433)
+- [反诈老陈自曝辞职后亏损百万，现在直播就几十块钱打赏，他是怎么从反诈顶流到如今直播无人问津的地步的？](http://www.daogukj.com/7456083)
+- [中方回应“特朗普签署中国汽车禁令”](http://www.play.hengshemaoyi.cn/kongbu/4699248.htm)
+- [张水华不希望再被叫最快女护士](http://www.movie.hkepx.cn/movie/2238087.htm)
+- [金正恩：朝中关系发展目标“5个最”](http://www.play.hengshemaoyi.cn/kongbu/9783128.htm)
+- [国防部回应是否有计划在台岛周边演习](http://www.movie.hkepx.cn/xiju/4841059.htm)
+- [41岁男子回应要当外公了](http://www.play.hengshemaoyi.cn/kongbu/1925111.htm)
+- [华为Mate90系列降价，最高减一千元，你怎么看手机国补取消后厂家自行降价？其他厂商会跟进降价吗？](http://www.movie.hkepx.cn/xiju/8193455.htm)
+- [古驰高管将顶级客户比作「奶牛」，称要「一直挤到挤不出为止」，这样比喻合适吗？会给品牌带来哪些影响？](http://www.movie.hkepx.cn/xiju/1574035.htm)
+- [【机械动力版】什么叫万丈高楼平地起?!!](http://www.movie.hkepx.cn/xiju/0717269.htm)
+- [让科技更好为业赋能为民造福](http://www.daogukj.com/9326450)
+- [湖南卫视跨年演唱会](http://www.play.hengshemaoyi.cn/kongbu/7852715.htm)
+- [姑姑20年前旧衣被侄女穿火了](http://www.play.hengshemaoyi.cn/kongbu/9665411.htm)
+- [赵丽颖 浪琴](http://www.play.hengshemaoyi.cn/xiju/0854720.htm)
+- [王腾称明年手机价格难以想象](http://www.play.hengshemaoyi.cn/xiju/1187408.htm)
+- [把每一天的小日子都过成好日子](http://www.movie.hkepx.cn/xiju/7062133.htm)
+- [跨年节目单](http://www.daogukj.com/amzovuov/)
+- [2026硬核成绩单](http://www.daogukj.com/2011735)
+- [网友因口渴怀疑自己有胰岛素抵抗，此后满屏都是这种病，如何避免这种「算法确诊」的情况呢？](http://www.movie.hkepx.cn/xiju/2237302.htm)
+- [31国发言仅一国完全支持美国](http://www.movie.hkepx.cn/movie/3232131.htm)
+- [“跨年期间有人传播艾滋病”系谣言](http://www.play.hengshemaoyi.cn/xiju/8908617.htm)
+- [A 股 2026 年收官，如何评价 2026 年的大 A 表现？有哪些惊喜和遗憾？](http://www.play.hengshemaoyi.cn/kongbu/7126002.htm)
+- [《林冲：风雪山神庙》今日上映](http://www.play.hengshemaoyi.cn/xiju/6613921.htm)
+- [全国住房城乡建设工作会议提出「努力稳住房地产市场」，2027 年哪些政策值得期待？](http://www.movie.hkepx.cn/movie/7476543.htm)
+- [浙江卫视跨年](http://www.play.hengshemaoyi.cn/kongbu/6243416.htm)
+- [北京卫视跨年晚会](http://www.play.hengshemaoyi.cn/kongbu/3603107.htm)
+- [国防部回应南天门计划](http://www.daogukj.com/7278634)
+- [真正的埃及人怎么看《替法老疼的人》](http://www.daogukj.com/kjritwpu/)
+- [老赖坐拥2000万房产欠600万不还获刑](http://www.movie.hkepx.cn/movie/7092438.htm)
+- [带上2026的底气奔向2027](http://www.movie.hkepx.cn/movie/3129013.htm)
+- [跨年文案](http://www.movie.hkepx.cn/xiju/7500457.htm)
+- [江苏卫视跨年](http://www.play.hengshemaoyi.cn/xiju/5011129.htm)
+- [中国人的文化生活蒸蒸日上](http://www.daogukj.com/pgoxgqgc/)
+- [2027年1月1日起一批国家标准将实施](http://www.play.hengshemaoyi.cn/xiju/9930440.htm)
+- [新年贺词金句来了](http://www.daogukj.com/euynrtzl/)
+- [一条视频看2026：中美要“独立”，小国争列强，AI解放谁？【王骁年度分享丨存档2026】](http://www.play.hengshemaoyi.cn/kongbu/8009095.htm)
+- [央视跨年晚会节目单公布，孙楠、易烊千玺、王鹤棣、白鹿、Knight 等在内，你最期待哪个节目？](http://www.movie.hkepx.cn/xiju/8147435.htm)
+- [好日子不仅要物质富足 还要精神富有](http://www.daogukj.com/soikllri/)
+- [美国正式退出联合国教科文组织](http://www.daogukj.com/3156407)
+- [央视跨年晚会节目单](http://www.play.hengshemaoyi.cn/kongbu/4453429.htm)
+- [国防部：以崭新面貌迎接建军100周年](http://www.movie.hkepx.cn/xiju/1247424.htm)
+- [卡芙卡的新艾利都奇遇：等等，你们这儿挨打的时候还能躲？！妈妈可爱捏~](http://www.daogukj.com/urlgwtmt/)
+- [[UT]在这个世界上，不是杀人，就是被杀！Opus5.6](http://www.movie.hkepx.cn/movie/3044896.htm)
+- [为什么中国人能占据着世界最好的一块土地？](http://www.play.hengshemaoyi.cn/kongbu/6095420.htm)
+- [我们讨厌的，到底是酒桌，还是那种身不由己？](http://www.movie.hkepx.cn/xiju/3522057.htm)
+- [国防部：台湾的前途在于国家统一](http://www.daogukj.com/1068378)
+- [羊村第六季（1）](http://www.movie.hkepx.cn/xiju/2722752.htm)
+- [在B站就能玩到的搜打撤，点击即玩！！【B站AI创造公开赛】](http://www.movie.hkepx.cn/xiju/6955801.htm)
 
 </details>
 
 ## 原始来源
 
-- [在这个小镇上，每个人都必须串康神](https://b23.tv/BV1q22uzRE6V)
+- [你可以写下一个数字X，然后在X天后获得X万元，你会写下多少？](https://www.zhihu.com/question/2098977276276883571)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: e710cb309b9caf04dd1e -->
+<!-- content-fingerprint: 69499aac658518ca3c19 -->
