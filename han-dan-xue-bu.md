@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 明星假唱演都不演了
+# 张凌赫摘面纱已经成神了
 
-> 来源：百度热搜 · 排名：第 11 位 · 热度：6763187 · 更新：2027-01-01T03:45:56+08:00
+> 来源：微博热搜 · 排名：第 12 位 · 热度：639677 · 分类：综艺 · 更新：2027-01-01T09:03:00+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“明星假唱演都不演了”位列第 11 位，公开热度指标为 6763187。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据微博热搜当前公开榜单，“张凌赫摘面纱已经成神了”位列第 12 位，公开热度指标为 639677，榜单分类为“综艺”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：12月31日各台举办跨年演唱会，假唱现象频出。七季浪姐合体《无价之姐》被指全闭麦假唱；青稚演唱时放下话筒声音仍在继续，自己尴尬笑；厉娜也因明显假唱惹人无语。网友调侃：“孩子第一次假唱没经验”。
+微博热搜本次榜单数据只提供了热点标题和热度信息，没有提供可独立发布的完整正文。本页因此保留来源边界，不根据标题补写未经证实的时间、人物、地点或事件经过。
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯`
+`微博热搜` `实时热搜` `热点资讯` `综艺`
 
 ## 相关热点
 
-- [阿信 假唱](qi-ren-you-tian.md)
-- [美国正式退出联合国教科文组织](chao-san-mu-si.md)
-- [反诈老陈自曝辞职后亏损百万，现在直播就几十块钱打赏，他是怎么从反诈顶流到如今直播无人问津的地步的？](dui-niu-tan-qin.md)
-- [第一篇章完结：往前走，别回头](mang-ren-mo-xiang.md)
+- [你可以写下一个数字X，然后在X天后获得X万元，你会写下多少？](qi-ren-you-tian.md)
+- [爆笑盘点2026最火智商税！让医生来卖，谁会是销冠？](chao-san-mu-si.md)
+- [山东夫妻把3800斤苹果送给了摆摊女孩](dui-niu-tan-qin.md)
+- [王楚然穿这么美也跟陶喆怪叫吗](mang-ren-mo-xiang.md)
 
 ## 站内推荐
 
-- [听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？](https://github.com/vlo808155/hua-she-tian-zu/blob/main/san-xin-er-yi.md)
-- [《猫咪代码详解》](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wen-ji-qi-wu.md)
-- [把每一天的小日子都过成好日子](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/nan-yuan-bei-zhe.md)
-- [张凌赫耍帅忘了流程](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zao-bi-tou-guang.md)
-- [田曦薇好美萌](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/gao-zhan-yuan-zhu.md)
+- [新年贺词金句来了](https://github.com/vlo808155/hua-she-tian-zu/blob/main/san-xin-er-yi.md)
+- [六大跨年晚会收视出炉](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/wen-ji-qi-wu.md)
+- [大学生对着楼下开强光手电 全网点赞](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/nan-yuan-bei-zhe.md)
+- [中国股市的春天要来了吗](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/zao-bi-tou-guang.md)
+- [南方小姐姐零下20多度穿艾莎裙拍照](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/gao-zhan-yuan-zhu.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [好日子不仅要物质富足还要精神富有](http://www.movie.hkepx.cn/xiju/5724796.htm)
-- [反诈老陈自曝辞职后亏损百万，现在直播就几十块钱打赏，他是怎么从反诈顶流到如今直播无人问津的地步的？](http://www.play.hengshemaoyi.cn/kongbu/9332705.htm)
-- [31国发言仅一国完全支持美国](http://www.movie.hkepx.cn/xiju/9704910.htm)
-- [【独家】《第一序列 第二季》第4集 壁垒之内【12月国创】](http://www.movie.hkepx.cn/movie/6633099.htm)
-- [关晓彤回应穿露肩裙](http://www.daogukj.com/qaspagub/)
-- [跨年 吃葡萄](http://www.daogukj.com/vbdopqig/)
-- [《绝区零》世界观PV | 旧都重建计划](http://www.daogukj.com/gkqacstr/)
-- [“出生那年，我80岁”——《如果人生反着过》](http://www.play.hengshemaoyi.cn/xiju/9242425.htm)
-- [每天吃一个苹果会升高血糖吗](http://www.movie.hkepx.cn/xiju/7400834.htm)
-- [怎样评价 2027 央视跨年晚会？你最喜欢哪个节目？](http://www.movie.hkepx.cn/movie/0023586.htm)
-- [《蓝色星原：旅谣》1.1版本PV | 吹向未来的风](http://www.daogukj.com/qkmfzgih/)
-- [新年红包](http://www.movie.hkepx.cn/xiju/3554870.htm)
-- [陆毅女儿贝儿首秀 台风好稳](http://www.movie.hkepx.cn/movie/3762082.htm)
-- [【4K 60帧】Chevy×于梓贝梦幻合唱启动的小曲，《______，启动！》【2026B站跨年晚会单品】](http://www.daogukj.com/pgcqzahm/)
-- [南方小姐姐零下20多度穿艾莎裙拍照](http://www.play.hengshemaoyi.cn/xiju/8334427.htm)
-- [你可以写下一个数字X，然后在X天后获得X万元，你会写下多少？](http://www.play.hengshemaoyi.cn/kongbu/1028259.htm)
-- [为什么中国人能占据着世界最好的一块土地？](http://www.play.hengshemaoyi.cn/kongbu/5026604.htm)
+- [2027年「两新」政策公布，手机、电脑等数码补贴退出，如何解读该调整？哪些行业将迎来新机会？](http://www.movie.hkepx.cn/xiju/5724796.htm)
+- [山东夫妻把3800斤苹果送给了摆摊女孩](http://www.play.hengshemaoyi.cn/kongbu/9332705.htm)
+- [怎样看待腾讯「新年全员信」表扬各大事业群，唯独 PCG 缺席，强调AI 时代将组织重构、减少管理层级？](http://www.movie.hkepx.cn/xiju/9704910.htm)
+- [2027好好照顾自己 从这6件小事开始](http://www.movie.hkepx.cn/movie/6633099.htm)
+- [有手机厂商补贴优惠近2000元](http://www.daogukj.com/qaspagub/)
+- [欠银行十几万没还用9999手机号抵债](http://www.daogukj.com/vbdopqig/)
+- [【完整版】2027年天安门广场第一场升国旗仪式](http://www.daogukj.com/gkqacstr/)
+- [幸福需要大家一起创造和守护](http://www.play.hengshemaoyi.cn/xiju/9242425.htm)
+- [一对新人在海底捞办40桌婚宴只花2.2万元，酒店20桌就要16万元，年轻人的选择会改变婚宴行业吗？](http://www.movie.hkepx.cn/xiju/7400834.htm)
+- [🔔他予回声StarToU |「PH:X」实机舞台](http://www.movie.hkepx.cn/movie/0023586.htm)
+- [国旗护卫队迈着铿锵步伐唱《歌唱祖国》](http://www.daogukj.com/qkmfzgih/)
+- [跨年演唱会各卫视收视率](http://www.movie.hkepx.cn/xiju/3554870.htm)
+- [特朗普大晒“成绩单”](http://www.movie.hkepx.cn/movie/3762082.htm)
+- [湖南跨晚封神舞台来了](http://www.daogukj.com/pgcqzahm/)
+- [如何评价陈建斌、刘德华主演的电影《无名之辈：意义非凡》？](http://www.play.hengshemaoyi.cn/xiju/8334427.htm)
+- [异世界万族风情录-第十年·上](http://www.play.hengshemaoyi.cn/kongbu/1028259.htm)
+- [“出生那年，我80岁”——《如果人生反着过》](http://www.play.hengshemaoyi.cn/kongbu/5026604.htm)
 - [中华儿女血脉相连](http://www.daogukj.com/5083848)
-- [2027新年快乐](http://www.play.hengshemaoyi.cn/kongbu/2968366.htm)
-- [【原创国风动画】-《娘，别烧钱了》老娘烧了八年纸钱，才发现收钱的竟是偷走儿子脸的恶鬼！ #国风 #国漫 #原创动画](http://www.movie.hkepx.cn/xiju/6267009.htm)
-- [陈吉宁等全国人大代表职务被罢免](http://www.movie.hkepx.cn/movie/3929349.htm)
-- [王楚然穿这么美也跟陶喆怪叫吗](http://www.movie.hkepx.cn/xiju/3944087.htm)
-- [周传雄唱《花香》 DNA动了](http://www.daogukj.com/5655258)
-- [多地禁烧冥币纸钱将被纠错](http://www.daogukj.com/5414627)
-- [带着热爱和期许一起奔赴2027](http://www.play.hengshemaoyi.cn/kongbu/5985910.htm)
-- [新年快乐](http://www.daogukj.com/4208506)
-- [这又是谁的高考对手](http://www.movie.hkepx.cn/movie/7582088.htm)
-- [2026 年最后的夜晚，你在哪里度过？用什么方式和这一年说再见？](http://www.daogukj.com/7752186)
-- [多家手机厂商宣布降价](http://www.movie.hkepx.cn/xiju/4333023.htm)
+- [【4K 60帧】战歌响起！五月天阿信×BLG战队惊喜联动，《倔强》唱出永不服输的热血【2026B站跨年晚会单品】](http://www.play.hengshemaoyi.cn/kongbu/2968366.htm)
+- [法院裁定：恒大地产集团破产](http://www.movie.hkepx.cn/xiju/6267009.htm)
+- [怎样评价 2027 央视跨年晚会？你最喜欢哪个节目？](http://www.movie.hkepx.cn/movie/3929349.htm)
+- [跨年夜特警守护武汉街头](http://www.movie.hkepx.cn/xiju/3944087.htm)
+- [湖南卫视杀疯了](http://www.daogukj.com/5655258)
+- [卡芙卡的新艾利都奇遇：等等，你们这儿挨打的时候还能躲？！妈妈可爱捏~](http://www.daogukj.com/5414627)
+- [回望 2026 ，展望 2027 ，你的新年愿望是什么？](http://www.play.hengshemaoyi.cn/kongbu/5985910.htm)
+- [车厘子自由了但不好吃了](http://www.daogukj.com/4208506)
+- [【独家】《第一序列 第二季》第4集 壁垒之内【12月国创】](http://www.movie.hkepx.cn/movie/7582088.htm)
+- [【石流龙无伤宿傩】你这家伙……也太过甜美了吧！！！【B站AI创造公开赛】](http://www.daogukj.com/7752186)
+- [宁夏原州区启动地震四级应急响应](http://www.movie.hkepx.cn/xiju/4333023.htm)
 - [全国住房城乡建设工作会议提出「努力稳住房地产市场」，2027 年哪些政策值得期待？](http://www.movie.hkepx.cn/movie/1247606.htm)
-- [卡芙卡的新艾利都奇遇：等等，你们这儿挨打的时候还能躲？！妈妈可爱捏~](http://www.movie.hkepx.cn/movie/7511479.htm)
-- [李在明突然反应过来：明天不用上班](http://www.play.hengshemaoyi.cn/kongbu/6047889.htm)
-- [伊利携周深独家共创歌曲《Yilili！一起干杯》](http://www.movie.hkepx.cn/movie/4507886.htm)
-- [听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？](http://www.movie.hkepx.cn/movie/4528248.htm)
-- [马天宇晒后会友期合照](http://www.play.hengshemaoyi.cn/xiju/0471860.htm)
-- [【4K 60帧】战歌响起！五月天阿信×BLG战队惊喜联动，《倔强》唱出永不服输的热血【2026B站跨年晚会单品】](http://www.daogukj.com/plfvnmnj/)
-- [美国正式退出联合国教科文组织](http://www.movie.hkepx.cn/xiju/7539806.htm)
-- [湖南卫视30年母带](http://www.daogukj.com/5346308)
-- [田曦薇好美萌](http://www.daogukj.com/mwxqddka/)
-- [如何看待《林冲：风雪山神庙》预售票房依旧惨淡，热度还是起不来？追光动画如何才能逆袭？](http://www.play.hengshemaoyi.cn/xiju/4058318.htm)
-- [《猫咪代码详解》](http://www.play.hengshemaoyi.cn/xiju/4722727.htm)
-- [张凌赫戴个苹果网套就出场了](http://www.play.hengshemaoyi.cn/kongbu/3811886.htm)
-- [闫妮微醺 孟子义更是喝大了](http://www.play.hengshemaoyi.cn/xiju/3487877.htm)
-- [幸福需要大家一起创造和守护](http://www.movie.hkepx.cn/xiju/8520841.htm)
-- [把每一天的小日子都过成好日子](http://www.movie.hkepx.cn/xiju/7769163.htm)
-- [DeepSeek 比Kimi 好在哪里？](http://www.play.hengshemaoyi.cn/xiju/1898374.htm)
-- [GUCCI母公司CEO称客户为疯子后道歉](http://www.daogukj.com/ictnjmqu/)
-- [爆笑盘点2026最火智商税！让医生来卖，谁会是销冠？](http://www.movie.hkepx.cn/xiju/2398550.htm)
-- [湖南跨晚封神舞台来了](http://www.play.hengshemaoyi.cn/kongbu/2975593.htm)
-- [多国因网络攻击频发提醒民众储备现金，网络攻击为何可能影响整个金融系统？普通人该如何做好这类应急准备？](http://www.movie.hkepx.cn/xiju/6233863.htm)
+- [吴宜泽因身体不适退赛](http://www.movie.hkepx.cn/movie/7511479.htm)
+- [张雨霏晒男友背影照](http://www.play.hengshemaoyi.cn/kongbu/6047889.htm)
+- [明星假唱演都不演了](http://www.movie.hkepx.cn/movie/4507886.htm)
+- [新年贺词金句来了](http://www.movie.hkepx.cn/movie/4528248.htm)
+- [美国正式退出联合国教科文组织](http://www.play.hengshemaoyi.cn/xiju/0471860.htm)
+- [听完国家主席习近平发表的二〇二七年新年贺词，你有怎样的感触？对于自己的二〇二七年有什么期待？](http://www.daogukj.com/plfvnmnj/)
+- [爆笑盘点2026最火智商税！让医生来卖，谁会是销冠？](http://www.movie.hkepx.cn/xiju/7539806.htm)
+- [新年贺词完整视频](http://www.daogukj.com/5346308)
+- [南方小姐姐零下20多度穿艾莎裙拍照](http://www.daogukj.com/mwxqddka/)
+- [沈腾贾玲cos动力火车](http://www.play.hengshemaoyi.cn/xiju/4058318.htm)
+- [六大跨年晚会收视出炉](http://www.play.hengshemaoyi.cn/xiju/4722727.htm)
+- [孙怡](http://www.play.hengshemaoyi.cn/kongbu/3811886.htm)
+- [斋藤飞鸟结婚](http://www.play.hengshemaoyi.cn/xiju/3487877.htm)
+- [新年贺词的暖心话](http://www.movie.hkepx.cn/xiju/8520841.htm)
+- [大学生对着楼下开强光手电 全网点赞](http://www.movie.hkepx.cn/xiju/7769163.htm)
+- [《Fix you》](http://www.play.hengshemaoyi.cn/xiju/1898374.htm)
+- [在亲密关系里，被理解和被坚定地选择，哪一个更接近被爱？](http://www.daogukj.com/ictnjmqu/)
+- [手机降价潮来了](http://www.movie.hkepx.cn/xiju/2398550.htm)
+- [肖战让镜头](http://www.play.hengshemaoyi.cn/kongbu/2975593.htm)
+- [伊利携周深独家共创歌曲《Yilili！一起干杯》](http://www.movie.hkepx.cn/xiju/6233863.htm)
 
 </details>
 
 ## 原始来源
 
-- [明星假唱演都不演了](https://www.baidu.com/s?wd=%E6%98%8E%E6%98%9F%E5%81%87%E5%94%B1%E6%BC%94%E9%83%BD%E4%B8%8D%E6%BC%94%E4%BA%86&sa=fyb_news&rsv_dl=fyb_news)
+- [张凌赫摘面纱已经成神了](https://s.weibo.com/weibo?q=%E5%BC%A0%E5%87%8C%E8%B5%AB%E6%91%98%E9%9D%A2%E7%BA%B1%E5%B7%B2%E7%BB%8F%E6%88%90%E7%A5%9E%E4%BA%86)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 1482d4320fe7debb2c5b -->
+<!-- content-fingerprint: be7ea1826b3423a6bdf1 -->
