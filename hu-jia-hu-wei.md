@@ -1,98 +1,98 @@
 [热点索引](README.md)
 
-# 新年启新程 开篇先清朗
+# 【独家】《镇魂街 第五季》第5集 鬼王弑神【12月国创】
 
-> 来源：百度热搜 · 排名：第 10 位 · 热度：6850880 · 分类：辟谣 · 更新：2027-01-01T16:07:52+08:00
+> 来源：哔哩哔哩热门 · 排名：第 10 位 · 热度：894308 · 分类：国产动画 · 更新：2027-01-02T00:44:03+08:00
 
 ## 热点正文
 
-根据百度热搜当前公开榜单，“新年启新程 开篇先清朗”位列第 10 位，公开热度指标为 6850880，榜单分类为“辟谣”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
+根据哔哩哔哩热门当前公开榜单，“【独家】《镇魂街 第五季》第5集 鬼王弑神【12月国创】”位列第 10 位，公开热度指标为 894308，榜单分类为“国产动画”。这些数据说明该话题正在获得集中关注，但榜单位置只代表阶段性热度，不等同于对事件事实或观点的确认。
 
-来源公开摘要显示：2026网络空间热闹的同时，部分虚假信息也伺机冒头。伪造车企召回短信骗局、P图编造骑手封号热搜、社保断缴清零……这些谣言容易误导大家、牵动情绪。京小清、京小澄提示：再逼真的图文，也要核实信息源头。
+来源公开摘要显示：召唤冰武神，使用鬼王力，兄弟联手弑神！
 
 阅读这一话题时，可继续关注原始页面中的最新报道、当事方回应和权威机构发布。若榜单排名、公开摘要或来源信息发生变化，本页会在后续采集周期中同步更新。
 
 ## 相关标签
 
-`百度热搜` `实时热搜` `热点资讯` `辟谣`
+`哔哩哔哩热门` `实时热搜` `热点资讯` `国产动画`
 
 ## 相关热点
 
-- [肖战羞羞答答勾勾搭搭](yu-mu-hun-zhu.md)
-- [国防部回应「中国航母已有远离本土作战部署能力」，称辽宁舰编队远海实战化训练是年度例行性安排，怎样解读？](dong-shi-xiao-pin.md)
-- [2026年度最令人讨厌歌曲TOP10！](han-dan-xue-bu.md)
-- [特斯拉机器人无遥控踢足球](qi-ren-you-tian.md)
+- [新年启新程 开篇先清朗](yu-mu-hun-zhu.md)
+- [张一山方声明](dong-shi-xiao-pin.md)
+- [原主人否认虐待「宫百万」，称「保护组织负责人经常撒谎」，双方各执一词，真相究竟如何？你相信哪一方说辞？](han-dan-xue-bu.md)
+- [拷打隐身女鸣人？大战三挡武装色路飞？还得是官方会整活啊！](qi-ren-you-tian.md)
 
 ## 站内推荐
 
-- [3.5亿台iPhone有危险？研究人员警告](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ri-xin-yue-yi.md)
-- [“把身边人牵紧一点”](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-jian-shuang-diao.md)
-- [邓超 新浪微博啥意思嘛](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yin-zhen-zhi-ke.md)
-- [蔡磊称实际生命年龄已61岁](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/fen-fa-tu-qiang.md)
-- [手机国补退出多家厂商降价](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yin-ren-ru-sheng.md)
+- [第二篇章：月升 精彩全程回顾【2026最美的夜 bilibili跨年晚会】](https://github.com/vlo808155/hua-she-tian-zu/blob/main/ri-xin-yue-yi.md)
+- [🔔他予回声StarToU |「PH:X」实机舞台](https://github.com/vlo808155/shou-zhu-dai-tu/blob/main/yi-jian-shuang-diao.md)
+- [张一山工作室发布声明](https://github.com/vlo808155/ke-zhou-qiu-jian/blob/main/yin-zhen-zhi-ke.md)
+- [中国最高薪本科专业已易主](https://github.com/vlo808155/wang-yang-bu-lao/blob/main/fen-fa-tu-qiang.md)
+- [黄轩刘浩存牵手亮相湖南跨晚](https://github.com/vlo808155/jing-di-zhi-wa/blob/main/yin-ren-ru-sheng.md)
 
 ## 相关资讯
 
 <details>
 <summary>展开更多相关内容</summary>
 
-- [现在就出发](http://www.daogukj.com/1906233)
-- [法院裁定恒大地产集团破产，哪些信息值得关注？那些欠下的债款该怎么办？](http://www.movie.hkepx.cn/movie/8207551.htm)
-- [在高中元旦联欢会上跳宅舞是什么感觉？](http://www.daogukj.com/dztmbdzh/)
-- [一诺给暖阳送皮肤](http://www.play.hengshemaoyi.cn/xiju/8938178.htm)
-- [第一篇章：日落 精彩全程回顾【2026最美的夜 bilibili跨年晚会】](http://www.movie.hkepx.cn/xiju/7262543.htm)
-- [邓超回应“舞台疯了”](http://www.play.hengshemaoyi.cn/xiju/2968049.htm)
-- [私行黑卡 VS 普通银行卡！0元VS 600万门槛！都有些什么待遇？到底多大区别？](http://www.movie.hkepx.cn/xiju/4947300.htm)
-- [平陆运河，新年贺词为何提到这项工程](http://www.movie.hkepx.cn/xiju/5761043.htm)
-- [年末收官冲刺期，忙碌的打工人如何为自己的心脏健康多加一道「保障」？](http://www.play.hengshemaoyi.cn/xiju/6262773.htm)
-- [固态电池“2027年量产”恐难兑现](http://www.play.hengshemaoyi.cn/xiju/1312342.htm)
-- [美国正在撤侨](http://www.movie.hkepx.cn/movie/5688642.htm)
-- [我们追逐时代 也创造时代](http://www.daogukj.com/jvdbiekb/)
-- [特朗普跨年夜称和中国关系非常好](http://www.play.hengshemaoyi.cn/xiju/5739203.htm)
-- [2026年度最令人讨厌歌曲TOP10！](http://www.movie.hkepx.cn/xiju/4016086.htm)
-- [为什么穿越剧几乎没看到造无线电这么重要的物件的？](http://www.movie.hkepx.cn/movie/2656990.htm)
-- [张萌回复马天宇](http://www.play.hengshemaoyi.cn/kongbu/7891766.htm)
-- [“出生那年，我80岁”——《如果人生反着过》](http://www.movie.hkepx.cn/movie/6948720.htm)
-- [伊朗外长称已准备好应对战争](http://www.movie.hkepx.cn/movie/3077263.htm)
-- [七旬香港夫妇第一次到北京看升旗](http://www.movie.hkepx.cn/movie/1951037.htm)
-- [四川126岁老人庆生六代同堂](http://www.daogukj.com/0012222)
-- [特斯拉机器人无遥控踢足球](http://www.movie.hkepx.cn/movie/6159585.htm)
-- [拓竹CEO晒大疆202家竞业名单，影石高管炮轰其上亿水军营销，为啥一起员工维权案能让同行下场手撕大疆？](http://www.movie.hkepx.cn/xiju/3354539.htm)
-- [被税务部门点名催税的潘张欣现身了](http://www.movie.hkepx.cn/movie/4882379.htm)
-- [蔡磊新年公开信：除了胜利别无选择](http://www.movie.hkepx.cn/movie/1975079.htm)
-- [鸿蒙智行12月交付量](http://www.play.hengshemaoyi.cn/xiju/7696476.htm)
-- [特斯拉第三代人形机器人Optimus亮相，能全自动踢球、抬沙发，这一代机器人属于什么水平的？](http://www.movie.hkepx.cn/xiju/1921854.htm)
-- [白小纯和平精英梦男](http://www.daogukj.com/4901061)
-- [一万个梗的2026！越到后面越夸张！](http://www.daogukj.com/jetdabgu/)
-- [新年贺词金句来了](http://www.daogukj.com/7091816)
-- [最遵守交通规则的小朋友出现了](http://www.movie.hkepx.cn/movie/5119801.htm)
-- [海南，为什么没有变成第二个台湾？【历史调研室113】](http://www.daogukj.com/eozvjcki/)
-- [【三国第一部：争洛阳】人中吕布，专捅义父](http://www.movie.hkepx.cn/movie/3647409.htm)
-- [姑姑20年前旧衣被侄女穿火了](http://www.daogukj.com/olnmglro/)
-- [怎样看待腾讯「新年全员信」表扬各大事业群，唯独 PCG 缺席，强调AI 时代将组织重构、减少管理层级？](http://www.movie.hkepx.cn/movie/0305763.htm)
-- [蚁人去哪了？【bilibilionly同人扶持计划】](http://www.movie.hkepx.cn/xiju/5270802.htm)
-- [国防部回应「中国航母已有远离本土作战部署能力」，称辽宁舰编队远海实战化训练是年度例行性安排，怎样解读？](http://www.daogukj.com/novgnuvs/)
-- [新新三样擦亮中国名片](http://www.movie.hkepx.cn/movie/5479779.htm)
-- [邓超 新浪微博啥意思嘛](http://www.daogukj.com/pimnqdhd/)
-- [蔡磊称实际生命年龄已61岁](http://www.movie.hkepx.cn/movie/9614078.htm)
-- [如何评价SpaceX刚发布的 Grok 5？](http://www.play.hengshemaoyi.cn/kongbu/5509722.htm)
-- [特朗普：我们与中国的关系非常好](http://www.play.hengshemaoyi.cn/kongbu/9393992.htm)
-- [汪文斌用12种语言祝新年快乐](http://www.play.hengshemaoyi.cn/kongbu/0517308.htm)
-- [2027 年新购新能源乘用车补贴加码，国内市场能好起来吗？](http://www.play.hengshemaoyi.cn/xiju/1782616.htm)
-- [比亚迪李慧称腾势Z研发难度堪比C919](http://www.movie.hkepx.cn/xiju/1743642.htm)
-- [如何评价DeepSeek Harness理科学习插件DSH-Grind？](http://www.play.hengshemaoyi.cn/kongbu/9473879.htm)
-- [如何看待12月31日长江存储科创板IPO中止审核？](http://www.movie.hkepx.cn/movie/7048621.htm)
-- [金正恩希望古巴坚定维护主权](http://www.play.hengshemaoyi.cn/kongbu/7352088.htm)
-- [“把身边人牵紧一点”](http://www.movie.hkepx.cn/movie/9217518.htm)
-- [贾玲问关晓彤巡演定在鸟巢还是KTV](http://www.daogukj.com/mmmeuyql/)
-- [蔡磊已近两年没尝过饭菜的味道](http://www.movie.hkepx.cn/xiju/2283933.htm)
+- [中方：深切哀悼 将向秘鲁提供紧急援助](http://www.daogukj.com/1906233)
+- [129万抗癌针纳入医保后降价超100万](http://www.movie.hkepx.cn/movie/8207551.htm)
+- [为什么「一看就是 AI 写的」就能让人失去阅读兴趣？大家究竟在嫌弃什么？](http://www.daogukj.com/dztmbdzh/)
+- [“不倒翁小姐姐”正式演出 年薪50万](http://www.play.hengshemaoyi.cn/xiju/8938178.htm)
+- [智元发布超拟人机器人，定位「全球首个具身偶像」，全身自由度突破 100，如何评价这一新品？](http://www.movie.hkepx.cn/xiju/7262543.htm)
+- [曝张元英晒荞麦面照在金泰亨家里](http://www.play.hengshemaoyi.cn/xiju/2968049.htm)
+- [女摊主一句“我给你烙饼吃”感动全网](http://www.movie.hkepx.cn/xiju/4947300.htm)
+- [2027万事可期](http://www.movie.hkepx.cn/xiju/5761043.htm)
+- [2026年度最令人讨厌歌曲TOP10！](http://www.play.hengshemaoyi.cn/xiju/6262773.htm)
+- [哈利波特剧版](http://www.play.hengshemaoyi.cn/xiju/1312342.htm)
+- [国足终于不是养老院了](http://www.movie.hkepx.cn/movie/5688642.htm)
+- [【4K 60帧】千年乡音指引归途！燕云十六声携手方锦龙、刘迦演绎《归》，一曲琵琶此夜共归家【2026B站跨年晚会单品】](http://www.daogukj.com/jvdbiekb/)
+- [大爷爆米花机崩咖啡豆崩上瘾](http://www.play.hengshemaoyi.cn/xiju/5739203.htm)
+- [原主人否认虐待「宫百万」，称「保护组织负责人经常撒谎」，双方各执一词，真相究竟如何？你相信哪一方说辞？](http://www.movie.hkepx.cn/xiju/4016086.htm)
+- [【炎拳/AI动画】耗时一年！藤本树最为精神病的作品动画化！！【年度动画巡礼】](http://www.movie.hkepx.cn/movie/2656990.htm)
+- [安徽卫视跨年主持人演员观众都是AI](http://www.play.hengshemaoyi.cn/kongbu/7891766.htm)
+- [替法老疼的人，是怎么做出来的？设计思路分享](http://www.movie.hkepx.cn/movie/6948720.htm)
+- [2027全球股市推演](http://www.movie.hkepx.cn/movie/3077263.htm)
+- [酒店跨年为什么突然这么火](http://www.movie.hkepx.cn/movie/1951037.htm)
+- [张镇麟隔扣周琦](http://www.daogukj.com/0012222)
+- [拷打隐身女鸣人？大战三挡武装色路飞？还得是官方会整活啊！](http://www.movie.hkepx.cn/movie/6159585.htm)
+- [邓超拄拐现身上海](http://www.movie.hkepx.cn/xiju/3354539.htm)
+- [港迪偶遇赵丽颖](http://www.movie.hkepx.cn/movie/4882379.htm)
+- [福建一男子为讨吉利在新房点燃烟花，如果出事后果将多严重？为啥明知室内燃放烟花存在危险，仍抱着侥幸心理？](http://www.movie.hkepx.cn/movie/1975079.htm)
+- [曝林更新与85花女演员曾同游](http://www.play.hengshemaoyi.cn/xiju/7696476.htm)
+- [微信官宣新功能](http://www.movie.hkepx.cn/xiju/1921854.htm)
+- [沈腾贾玲时隔四年再合体](http://www.daogukj.com/4901061)
+- [《真正の信息位》](http://www.daogukj.com/jetdabgu/)
+- [在北京站听见2027新年愿望](http://www.daogukj.com/7091816)
+- [白小纯句句不离后会友期](http://www.movie.hkepx.cn/movie/5119801.htm)
+- [2027首个生娃红包：无痛分娩全国报销](http://www.daogukj.com/eozvjcki/)
+- [上海酒店套房元旦夜价格飙至13万](http://www.movie.hkepx.cn/movie/3647409.htm)
+- [如何评价张子枫、马嘉祺主演的科幻剧《我们生活在南京》？](http://www.daogukj.com/olnmglro/)
+- [专家：美方“弃台”路线越来越清晰](http://www.movie.hkepx.cn/movie/0305763.htm)
+- [多个景区宣布对这些游客免费开放](http://www.movie.hkepx.cn/xiju/5270802.htm)
+- [张一山方声明](http://www.daogukj.com/novgnuvs/)
+- [深圳水贝人多到像“菜市场”](http://www.movie.hkepx.cn/movie/5479779.htm)
+- [张一山工作室发布声明](http://www.daogukj.com/pimnqdhd/)
+- [中国最高薪本科专业已易主](http://www.movie.hkepx.cn/movie/9614078.htm)
+- [扔飞镖决定旅行目的地，结果扎中无人区深处，走到一半进退两难！](http://www.play.hengshemaoyi.cn/kongbu/5509722.htm)
+- [3c](http://www.play.hengshemaoyi.cn/kongbu/9393992.htm)
+- [陶喆晒与王楚然张凌赫合照](http://www.play.hengshemaoyi.cn/kongbu/0517308.htm)
+- [新年有喜](http://www.play.hengshemaoyi.cn/xiju/1782616.htm)
+- [怎么看待OpenAI宣称证伪了宇宙监督猜想？](http://www.movie.hkepx.cn/xiju/1743642.htm)
+- [126岁长寿奶奶作息表](http://www.play.hengshemaoyi.cn/kongbu/9473879.htm)
+- [《芳名三九》女主靠双手挣出30年人生](http://www.movie.hkepx.cn/movie/7048621.htm)
+- [蔡磊7年全年无休拼出20年工作量](http://www.play.hengshemaoyi.cn/kongbu/7352088.htm)
+- [🔔他予回声StarToU |「PH:X」实机舞台](http://www.movie.hkepx.cn/movie/9217518.htm)
+- [央视跨年晚会贵州节目双夺收视第一](http://www.daogukj.com/mmmeuyql/)
+- [邓超瘸了](http://www.movie.hkepx.cn/xiju/2283933.htm)
 
 </details>
 
 ## 原始来源
 
-- [新年启新程 开篇先清朗](https://www.baidu.com/s?wd=%E6%96%B0%E5%B9%B4%E5%90%AF%E6%96%B0%E7%A8%8B+%E5%BC%80%E7%AF%87%E5%85%88%E6%B8%85%E6%9C%97&sa=fyb_news&rsv_dl=fyb_news)
+- [【独家】《镇魂街 第五季》第5集 鬼王弑神【12月国创】](https://b23.tv/BV1yn2xzmEbX)
 
 完整信息及后续变化请以原始来源为准。
 
-<!-- content-fingerprint: 63ca5e797fb8f77c131a -->
+<!-- content-fingerprint: 7d9f49d21d46edbde8fa -->
